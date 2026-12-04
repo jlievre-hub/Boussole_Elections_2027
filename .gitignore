@@ -1,0 +1,21 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets & local OS files
+.env
+.env.local
+.dev.vars*
+.DS_Store
+
+# Cloudflare Wrangler
+.wrangler/
