@@ -9,6 +9,7 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "preview": "vite preview",
+    "preview:cf": "npm run build && wrangler preview",
     "migrate:split": "node scripts/migrate_v1_to_split.mjs"
   },
   "dependencies": {
@@ -23,6 +24,6 @@
     "typescript": "^5.7.2",
     "vite": "^6.0.5",
     "vitest": "^3.0.0",
-    "wrangler": "^4.0.0"
+    "wrangler": "^4.171.0"
   }
 }
