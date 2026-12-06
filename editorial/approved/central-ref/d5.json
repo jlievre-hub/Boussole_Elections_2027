@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d5",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d5_o2",
+  "optionScores": {
+    "d5_o1": 77,
+    "d5_o2": 100,
+    "d5_o3": 40,
+    "d5_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Opposition au Mercosur sans réciprocité, soutien aux accords équilibrés.",
+      "quote": "« Opposition au Mercosur sans réciprocité, soutien aux accords équilibrés. »",
+      "sourceTitle": "Cahier thématique 2027 · Europe · Commerce",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Application provisoire passée du CETA sans vote final immédiat.",
+      "quote": "Constat parlementaire : Application provisoire passée du CETA sans vote final immédiat.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "nuanced",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

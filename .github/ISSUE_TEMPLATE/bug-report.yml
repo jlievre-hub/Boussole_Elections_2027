@@ -1,0 +1,48 @@
+name: "Signaler un bug technique"
+description: "Signaler un dysfonctionnement de l'application web, un problème d'accessibilité (contraste, clavier, lecteur d'écran) ou un bug du pipeline Python."
+title: "[Bug] "
+labels:
+  - "bug"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de signaler ce problème technique.
+        - **Sécurité :** ne publiez jamais de faille de sécurité ici ; utilisez [SECURITY.md](https://github.com/jlievre-hub/Boussole_Elections_2027/blob/main/SECURITY.md).
+        - **Vie privée :** ne collez jamais vos réponses personnelles au questionnaire.
+  - type: dropdown
+    id: component
+    attributes:
+      label: "Composant concerné"
+      options:
+        - "Application web (web/)"
+        - "Accessibilité / Thèmes / Contraste / Clavier"
+        - "Export image PNG / SVG"
+        - "Pipeline Python (pipeline/)"
+        - "CI / Workflows (.github/)"
+        - "Autre"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "Environnement (Navigateur / OS / Version Node ou Python)"
+      placeholder: "ex. Firefox 133 sur macOS 15, ou Python 3.12 sur Ubuntu"
+    validations:
+      required: true
+  - type: textarea
+    id: stepsToReproduce
+    attributes:
+      label: "Étapes pour reproduire"
+      placeholder: |
+        1. Aller sur ...
+        2. Cliquer sur ...
+        3. Observer ...
+    validations:
+      required: true
+  - type: textarea
+    id: expectedVsActual
+    attributes:
+      label: "Comportement attendu vs comportement observé"
+    validations:
+      required: true

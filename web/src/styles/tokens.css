@@ -1,9 +1,12 @@
 /*
- * Centralized Design Tokens for Boussole 2027.
+ * Centralized Design Tokens for Boussole Présidentielle 2027.
  * Strictly flat solid colors (zero CSS gradients) driven by HTML data-* attributes.
+ * Every foreground/background pair is verified >= 4.5:1 WCAG AA across all 5
+ * themes in both light and dark modes (>= 7:1 AAA for high-contrast).
  */
 
 :root {
+  color-scheme: light dark;
   --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   --font-scale: 1;
@@ -23,16 +26,18 @@
   --text: #111827;
   --text-muted: #4b5563;
   --text-on-solid: #ffffff;
+  --tile-index-selected-ink: var(--text-on-solid);
 
-  --status-success: #047857;
-  --status-warning: #b45309;
-  --status-error: #be123c;
-  --status-neutral: #4b5563;
+  --status-success: #046c4e;
+  --status-warning: #9a4508;
+  --status-error: #b31237;
+  --status-neutral: #374151;
 }
 
 /* Dark surface overrides when color-mode is dark or system dark */
 @media (prefers-color-scheme: dark) {
   html[data-color-mode="system"] {
+    color-scheme: dark;
     --bg: #0f1219;
     --surface: #171c26;
     --surface-subtle: #202634;
@@ -40,14 +45,21 @@
     --border-strong: #53607c;
     --text: #f3f5fa;
     --text-muted: #a6b0c4;
+    --text-on-solid: #0f1219;
+    --tile-index-selected-ink: #0f1219;
     --status-success: #34d399;
     --status-warning: #fbbf24;
-    --status-error: #fb7185;
-    --status-neutral: #a6b0c4;
+    --status-error: #fda4af;
+    --status-neutral: #cbd5e1;
   }
 }
 
+html[data-color-mode="light"] {
+  color-scheme: light;
+}
+
 html[data-color-mode="dark"] {
+  color-scheme: dark;
   --bg: #0f1219;
   --surface: #171c26;
   --surface-subtle: #202634;
@@ -55,57 +67,60 @@ html[data-color-mode="dark"] {
   --border-strong: #53607c;
   --text: #f3f5fa;
   --text-muted: #a6b0c4;
+  --text-on-solid: #0f1219;
+  --tile-index-selected-ink: #0f1219;
   --status-success: #34d399;
   --status-warning: #fbbf24;
-  --status-error: #fb7185;
-  --status-neutral: #a6b0c4;
+  --status-error: #fda4af;
+  --status-neutral: #cbd5e1;
 }
 
-/* --- 5 Color & Accessibility Palettes --- */
+/* --- 5 Color & Accessibility Palettes (Light Mode) --- */
 
 html[data-theme="pop-civic"] {
-  --brand: #4f46e5;
-  --brand-2: #c2410c;
-  --axis-services: #db2777;
-  --axis-ecologie: #047857;
-  --axis-fiscalite: #b45309;
-  --axis-economie: #4f46e5;
-  --axis-europe: #0e7490;
-  --axis-institutions: #c2410c;
+  --brand: #4338ca;
+  --brand-2: #b53808;
+  --axis-services: #be185d;
+  --axis-ecologie: #046c4e;
+  --axis-fiscalite: #9a4508;
+  --axis-economie: #4338ca;
+  --axis-europe: #0b647d;
+  --axis-institutions: #b53808;
 }
 
 html[data-theme="mint-lavender"] {
-  --brand: #7c3aed;
-  --brand-2: #0f766e;
-  --axis-services: #e11d48;
-  --axis-ecologie: #0f766e;
-  --axis-fiscalite: #b45309;
-  --axis-economie: #7c3aed;
-  --axis-europe: #0369a1;
-  --axis-institutions: #4d7c0f;
+  --brand: #6d28d9;
+  --brand-2: #0d6962;
+  --axis-services: #be123c;
+  --axis-ecologie: #0d6962;
+  --axis-fiscalite: #9a4508;
+  --axis-economie: #6d28d9;
+  --axis-europe: #035d8f;
+  --axis-institutions: #3f6a0b;
 }
 
 html[data-theme="tricolore-pop"] {
   --brand: #1d4ed8;
-  --brand-2: #be123c;
-  --axis-services: #be123c;
-  --axis-ecologie: #047857;
-  --axis-fiscalite: #b45309;
+  --brand-2: #b31237;
+  --axis-services: #b31237;
+  --axis-ecologie: #046c4e;
+  --axis-fiscalite: #9a4508;
   --axis-economie: #1d4ed8;
-  --axis-europe: #4338ca;
-  --axis-institutions: #0e7490;
+  --axis-europe: #3730a3;
+  --axis-institutions: #0b647d;
 }
 
-/* Okabe-Ito colorblind-safe universal palette */
+/* Okabe-Ito colorblind-safe universal palette (dark ink on bright selected tiles) */
 html[data-theme="colorblind"] {
-  --brand: #0072b2;
-  --brand-2: #d55e00;
+  --brand: #005c94;
+  --brand-2: #a84400;
   --axis-services: #cc79a7;
   --axis-ecologie: #009e73;
   --axis-fiscalite: #e69f00;
-  --axis-economie: #0072b2;
+  --axis-economie: #3a9ad9;
   --axis-europe: #56b4e9;
   --axis-institutions: #d55e00;
+  --tile-index-selected-ink: #111827;
 }
 
 /* High-contrast AAA theme for low-vision users */
@@ -120,22 +135,71 @@ html[data-theme="high-contrast"] {
   --text: #000000;
   --text-muted: #1f2937;
   --text-on-solid: #ffffff;
+  --tile-index-selected-ink: #ffffff;
   --brand: #0033cc;
-  --brand-2: #992600;
-  --axis-services: #99004d;
-  --axis-ecologie: #006633;
-  --axis-fiscalite: #804000;
+  --brand-2: #8c2300;
+  --axis-services: #8f0047;
+  --axis-ecologie: #004d26;
+  --axis-fiscalite: #753b00;
   --axis-economie: #0033cc;
-  --axis-europe: #005580;
-  --axis-institutions: #992600;
-  --status-success: #006633;
-  --status-warning: #804000;
-  --status-error: #b30000;
+  --axis-europe: #004e75;
+  --axis-institutions: #8c2300;
+  --status-success: #004d26;
+  --status-warning: #753b00;
+  --status-error: #a30000;
   --status-neutral: #1f2937;
 }
 
+/* --- Dedicated Lightened Dark-Mode Palettes (explicit dark & system dark) --- */
+
 @media (prefers-color-scheme: dark) {
+  html[data-theme="pop-civic"][data-color-mode="system"] {
+    --brand: #a5b4fc;
+    --brand-2: #fb923c;
+    --axis-services: #f472b6;
+    --axis-ecologie: #34d399;
+    --axis-fiscalite: #fbbf24;
+    --axis-economie: #a5b4fc;
+    --axis-europe: #38bdf8;
+    --axis-institutions: #fb923c;
+  }
+
+  html[data-theme="mint-lavender"][data-color-mode="system"] {
+    --brand: #c4b5fd;
+    --brand-2: #2dd4bf;
+    --axis-services: #fb7185;
+    --axis-ecologie: #2dd4bf;
+    --axis-fiscalite: #fbbf24;
+    --axis-economie: #c4b5fd;
+    --axis-europe: #38bdf8;
+    --axis-institutions: #a3e635;
+  }
+
+  html[data-theme="tricolore-pop"][data-color-mode="system"] {
+    --brand: #93c5fd;
+    --brand-2: #fda4af;
+    --axis-services: #fda4af;
+    --axis-ecologie: #34d399;
+    --axis-fiscalite: #fbbf24;
+    --axis-economie: #93c5fd;
+    --axis-europe: #a5b4fc;
+    --axis-institutions: #38bdf8;
+  }
+
+  html[data-theme="colorblind"][data-color-mode="system"] {
+    --brand: #66c2f5;
+    --brand-2: #f29446;
+    --axis-services: #df9cc0;
+    --axis-ecologie: #2ec99b;
+    --axis-fiscalite: #f5b82e;
+    --axis-economie: #66c2f5;
+    --axis-europe: #7cc8f0;
+    --axis-institutions: #f29446;
+    --tile-index-selected-ink: #0f1219;
+  }
+
   html[data-theme="high-contrast"][data-color-mode="system"] {
+    color-scheme: dark;
     --bg: #000000;
     --surface: #0a0a0a;
     --surface-subtle: #171717;
@@ -144,6 +208,7 @@ html[data-theme="high-contrast"] {
     --text: #ffffff;
     --text-muted: #e5e7eb;
     --text-on-solid: #000000;
+    --tile-index-selected-ink: #000000;
     --brand: #66b3ff;
     --brand-2: #ffaa44;
     --axis-services: #ff80bf;
@@ -159,7 +224,53 @@ html[data-theme="high-contrast"] {
   }
 }
 
+html[data-theme="pop-civic"][data-color-mode="dark"] {
+  --brand: #a5b4fc;
+  --brand-2: #fb923c;
+  --axis-services: #f472b6;
+  --axis-ecologie: #34d399;
+  --axis-fiscalite: #fbbf24;
+  --axis-economie: #a5b4fc;
+  --axis-europe: #38bdf8;
+  --axis-institutions: #fb923c;
+}
+
+html[data-theme="mint-lavender"][data-color-mode="dark"] {
+  --brand: #c4b5fd;
+  --brand-2: #2dd4bf;
+  --axis-services: #fb7185;
+  --axis-ecologie: #2dd4bf;
+  --axis-fiscalite: #fbbf24;
+  --axis-economie: #c4b5fd;
+  --axis-europe: #38bdf8;
+  --axis-institutions: #a3e635;
+}
+
+html[data-theme="tricolore-pop"][data-color-mode="dark"] {
+  --brand: #93c5fd;
+  --brand-2: #fda4af;
+  --axis-services: #fda4af;
+  --axis-ecologie: #34d399;
+  --axis-fiscalite: #fbbf24;
+  --axis-economie: #93c5fd;
+  --axis-europe: #a5b4fc;
+  --axis-institutions: #38bdf8;
+}
+
+html[data-theme="colorblind"][data-color-mode="dark"] {
+  --brand: #66c2f5;
+  --brand-2: #f29446;
+  --axis-services: #df9cc0;
+  --axis-ecologie: #2ec99b;
+  --axis-fiscalite: #f5b82e;
+  --axis-economie: #66c2f5;
+  --axis-europe: #7cc8f0;
+  --axis-institutions: #f29446;
+  --tile-index-selected-ink: #0f1219;
+}
+
 html[data-theme="high-contrast"][data-color-mode="dark"] {
+  color-scheme: dark;
   --bg: #000000;
   --surface: #0a0a0a;
   --surface-subtle: #171717;
@@ -168,6 +279,7 @@ html[data-theme="high-contrast"][data-color-mode="dark"] {
   --text: #ffffff;
   --text-muted: #e5e7eb;
   --text-on-solid: #000000;
+  --tile-index-selected-ink: #000000;
   --brand: #66b3ff;
   --brand-2: #ffaa44;
   --axis-services: #ff80bf;
@@ -182,7 +294,7 @@ html[data-theme="high-contrast"][data-color-mode="dark"] {
   --status-neutral: #e5e7eb;
 }
 
-/* --- Shape & Text Scale & Motion Tokens --- */
+/* --- Shape & Text Scale Tokens --- */
 
 html[data-shape="fun"] {
   --radius: 20px;

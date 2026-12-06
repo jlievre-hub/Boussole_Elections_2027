@@ -1,0 +1,62 @@
+[
+  {
+    "id": "services",
+    "label": "Services publics",
+    "shortLabel": "Services",
+    "emoji": "🏥",
+    "colorVar": "--axis-services",
+    "description": "Santé, école publique, transports collectifs, sécurité et justice de proximité.",
+    "leftPole": "Incitations & privé",
+    "rightPole": "Pilotage public"
+  },
+  {
+    "id": "ecologie",
+    "label": "Écologie & Énergie",
+    "shortLabel": "Écologie",
+    "emoji": "⚡",
+    "colorVar": "--axis-ecologie",
+    "description": "Mix électrique, rénovation thermique, agriculture, eau et mobilités décarbonées.",
+    "leftPole": "Transition progressive",
+    "rightPole": "Planification rapide"
+  },
+  {
+    "id": "fiscalite",
+    "label": "Fiscalité & Finances",
+    "shortLabel": "Fiscalité",
+    "emoji": "💶",
+    "colorVar": "--axis-fiscalite",
+    "description": "Répartition de l'impôt, financement des retraites et trajectoire de la dette publique.",
+    "leftPole": "Redistribution & impôt progressif",
+    "rightPole": "Baisse d'impôts & rigueur"
+  },
+  {
+    "id": "economie",
+    "label": "Économie & Travail",
+    "shortLabel": "Économie",
+    "emoji": "💼",
+    "colorVar": "--axis-economie",
+    "description": "Salaires, compétitivité, réindustrialisation et assurance chômage.",
+    "leftPole": "Protection & encadrement",
+    "rightPole": "Compétitivité & liberté d'entreprendre"
+  },
+  {
+    "id": "europe",
+    "label": "Europe & Monde",
+    "shortLabel": "Europe",
+    "emoji": "🇪🇺",
+    "colorVar": "--axis-europe",
+    "description": "Politique commerciale, défense commune, règles budgétaires et souveraineté.",
+    "leftPole": "Souveraineté nationale",
+    "rightPole": "Intégration européenne"
+  },
+  {
+    "id": "institutions",
+    "label": "Institutions & Société",
+    "shortLabel": "Institutions",
+    "emoji": "⚖️",
+    "colorVar": "--axis-institutions",
+    "description": "Mode de scrutin, décentralisation, participation citoyenne et politique migratoire.",
+    "leftPole": "Exécutif stable & autorité",
+    "rightPole": "Participation & proportionnelle"
+  }
+]

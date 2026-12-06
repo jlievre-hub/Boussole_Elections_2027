@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d23",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d23_o1",
+  "optionScores": {
+    "d23_o1": 100,
+    "d23_o2": 69,
+    "d23_o3": 23,
+    "d23_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Sortie du marché européen de l'énergie et pôle public national.",
+      "quote": "« Sortie du marché européen de l'énergie et pôle public national. »",
+      "sourceTitle": "Cahier thématique 2027 · Europe · Électricité",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Votes contre la réforme européenne du marché électrique.",
+      "quote": "Constat parlementaire : Votes contre la réforme européenne du marché électrique.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

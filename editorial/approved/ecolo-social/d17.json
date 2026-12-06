@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d17",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d17_o4",
+  "optionScores": {
+    "d17_o1": 0,
+    "d17_o2": 76,
+    "d17_o3": 94,
+    "d17_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Capacité budgétaire européenne permanente pour le Pacte vert.",
+      "quote": "« Capacité budgétaire européenne permanente pour le Pacte vert. »",
+      "sourceTitle": "Cahier thématique 2027 · Europe · Investissement",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Soutien au Parlement européen aux ressources propres de l'UE.",
+      "quote": "Constat parlementaire : Soutien au Parlement européen aux ressources propres de l'UE.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

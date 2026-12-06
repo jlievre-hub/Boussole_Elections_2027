@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d29",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d29_o4",
+  "optionScores": {
+    "d29_o1": 27,
+    "d29_o2": 0,
+    "d29_o3": 5,
+    "d29_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Budget voté à Paris sans aucune tutelle de la Commission UE.",
+      "quote": "« Budget voté à Paris sans aucune tutelle de la Commission UE. »",
+      "sourceTitle": "Cahier thématique 2027 · Europe · Déficits",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Votes contre le Pacte de stabilité et le Semestre européen.",
+      "quote": "Constat parlementaire : Votes contre le Pacte de stabilité et le Semestre européen.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

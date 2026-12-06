@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d29",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d29_o2",
+  "optionScores": {
+    "d29_o1": 73,
+    "d29_o2": 100,
+    "d29_o3": 95,
+    "d29_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Respect du Pacte réformé sur une trajectoire pluriannuelle à 7 ans.",
+      "quote": "« Respect du Pacte réformé sur une trajectoire pluriannuelle à 7 ans. »",
+      "sourceTitle": "Cahier thématique 2027 · Europe · Déficits",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Vote favorable au Pacte de stabilité réformé à Bruxelles.",
+      "quote": "Constat parlementaire : Vote favorable au Pacte de stabilité réformé à Bruxelles.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

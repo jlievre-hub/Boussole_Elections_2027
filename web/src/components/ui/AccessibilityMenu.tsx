@@ -1,4 +1,14 @@
+/**
+ * Header accessibility and visual theme dialog.
+ *
+ * Applies every preference change instantaneously without a redundant
+ * "Appliquer" button; provides clean palette switching (including Okabe-Ito
+ * colorblind mode with pattern overlays and AAA high-contrast mode), color
+ * scheme, text scaling, shape radius, and reduced motion.
+ */
+
 import { useEffect, useRef, useState } from "react";
+import { isDialogBackdropClick } from "./dialogUtils";
 import {
   THEMES,
   type ColorMode,
@@ -15,9 +25,7 @@ interface AccessibilityMenuProps {
 }
 
 /**
- * Header button + native modal dialog enabling instant switching across color
- * themes, colorblind-safe Okabe-Ito, high-contrast AAA, light/dark mode, text
- * scaling, shape radius, and reduced motion.
+ * Header trigger and native modal dialog for visual accessibility controls.
  */
 export function AccessibilityMenu({
   preferences,
@@ -96,18 +104,20 @@ export function AccessibilityMenu({
         className="btn-secondary"
         onClick={() => setIsOpen(true)}
         aria-haspopup="dialog"
+        aria-label="Accessibilité et thèmes visuels"
       >
         <span aria-hidden="true">🎨</span>
-        <span>Accessibilité &amp; Thèmes</span>
+        <span className="hide-on-xs">Thèmes &amp; A11y</span>
       </button>
 
       <dialog
         ref={dialogRef}
         className="app-dialog"
         aria-labelledby="a11y-dialog-title"
+        {...({ closedby: "any" } as Record<string, string>)}
         onClose={() => setIsOpen(false)}
         onClick={(e) => {
-          if (e.target === e.currentTarget) setIsOpen(false);
+          if (isDialogBackdropClick(e)) setIsOpen(false);
         }}
       >
         <div style={{ padding: "1.25rem", display: "flex", flexDirection: "column", gap: "1.15rem" }}>
@@ -126,7 +136,7 @@ export function AccessibilityMenu({
                 Accessibilité &amp; Thèmes visuels
               </h2>
               <p style={{ margin: "0.2rem 0 0", fontSize: "0.78rem", color: "var(--text-muted)" }}>
-                Réglages enregistrés uniquement sur votre navigateur.
+                Réglages appliqués immédiatement et enregistrés uniquement sur votre navigateur.
               </p>
             </div>
             <button
@@ -159,15 +169,9 @@ export function AccessibilityMenu({
             <label style={{ display: "flex", flexDirection: "column", gap: "0.3rem", fontSize: "0.78rem", fontWeight: 700 }}>
               Mode clair / sombre
               <select
+                className="form-control"
                 value={preferences.colorMode}
                 onChange={(e) => onUpdate("colorMode", e.target.value as ColorMode)}
-                style={{
-                  padding: "0.45rem 0.6rem",
-                  borderRadius: "var(--radius-sm)",
-                  border: "var(--border-width) solid var(--border)",
-                  backgroundColor: "var(--surface)",
-                  color: "var(--text)",
-                }}
               >
                 <option value="system">Automatique (système)</option>
                 <option value="light">Clair</option>
@@ -178,15 +182,9 @@ export function AccessibilityMenu({
             <label style={{ display: "flex", flexDirection: "column", gap: "0.3rem", fontSize: "0.78rem", fontWeight: 700 }}>
               Taille du texte
               <select
+                className="form-control"
                 value={preferences.textScale}
                 onChange={(e) => onUpdate("textScale", e.target.value as TextScale)}
-                style={{
-                  padding: "0.45rem 0.6rem",
-                  borderRadius: "var(--radius-sm)",
-                  border: "var(--border-width) solid var(--border)",
-                  backgroundColor: "var(--surface)",
-                  color: "var(--text)",
-                }}
               >
                 <option value="normal">Standard (100 %)</option>
                 <option value="large">Agrandie (+12 %)</option>
@@ -197,15 +195,9 @@ export function AccessibilityMenu({
             <label style={{ display: "flex", flexDirection: "column", gap: "0.3rem", fontSize: "0.78rem", fontWeight: 700 }}>
               Style des formes
               <select
+                className="form-control"
                 value={preferences.shapeStyle}
                 onChange={(e) => onUpdate("shapeStyle", e.target.value as ShapeStyle)}
-                style={{
-                  padding: "0.45rem 0.6rem",
-                  borderRadius: "var(--radius-sm)",
-                  border: "var(--border-width) solid var(--border)",
-                  backgroundColor: "var(--surface)",
-                  color: "var(--text)",
-                }}
               >
                 <option value="fun">Arrondi Fun</option>
                 <option value="soft">Doux</option>
@@ -216,15 +208,9 @@ export function AccessibilityMenu({
             <label style={{ display: "flex", flexDirection: "column", gap: "0.3rem", fontSize: "0.78rem", fontWeight: 700 }}>
               Animations
               <select
+                className="form-control"
                 value={preferences.reducedMotion}
                 onChange={(e) => onUpdate("reducedMotion", e.target.value as MotionPreference)}
-                style={{
-                  padding: "0.45rem 0.6rem",
-                  borderRadius: "var(--radius-sm)",
-                  border: "var(--border-width) solid var(--border)",
-                  backgroundColor: "var(--surface)",
-                  color: "var(--text)",
-                }}
               >
                 <option value="system">Selon le système</option>
                 <option value="reduce">Animations réduites</option>
@@ -245,8 +231,8 @@ export function AccessibilityMenu({
             <button type="button" className="btn-ghost" onClick={onReset}>
               Réinitialiser (Pop Civique)
             </button>
-            <button type="button" className="btn-solid" onClick={() => setIsOpen(false)}>
-              Appliquer
+            <button type="button" className="btn-secondary" onClick={() => setIsOpen(false)}>
+              Terminer
             </button>
           </div>
         </div>

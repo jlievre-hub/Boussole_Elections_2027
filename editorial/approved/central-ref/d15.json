@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d15",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d15_o3",
+  "optionScores": {
+    "d15_o1": 0,
+    "d15_o2": 33,
+    "d15_o3": 100,
+    "d15_o4": 70
+  },
+  "promises": [
+    {
+      "summary": "Maintien de l'IFI pour encourager l'investissement productif.",
+      "quote": "« Maintien de l'IFI pour encourager l'investissement productif. »",
+      "sourceTitle": "Cahier thématique 2027 · Fiscalité · Patrimoine",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Rejet régulier du rétablissement de l'ISF en loi de finances.",
+      "quote": "Constat parlementaire : Rejet régulier du rétablissement de l'ISF en loi de finances.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

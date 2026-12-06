@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d7",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d7_o3",
+  "optionScores": {
+    "d7_o1": 0,
+    "d7_o2": 42,
+    "d7_o3": 100,
+    "d7_o4": 62
+  },
+  "promises": [
+    {
+      "summary": "Priorité budgétaire à l'hôpital public et encadrement des dépassements.",
+      "quote": "« Priorité budgétaire à l'hôpital public et encadrement des dépassements. »",
+      "sourceTitle": "Cahier thématique 2027 · Services publics · Hôpital",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Votes pour sanctuariser les crédits hospitaliers publics.",
+      "quote": "Constat parlementaire : Votes pour sanctuariser les crédits hospitaliers publics.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d28",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d28_o3",
+  "optionScores": {
+    "d28_o1": 0,
+    "d28_o2": 73,
+    "d28_o3": 100,
+    "d28_o4": 73
+  },
+  "promises": [
+    {
+      "summary": "Maintien des 35 heures et travail supplémentaire mieux payé net.",
+      "quote": "« Maintien des 35 heures et travail supplémentaire mieux payé net. »",
+      "sourceTitle": "Cahier thématique 2027 · Économie · Travail",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Votes favorables à la défiscalisation totale des heures sup.",
+      "quote": "Constat parlementaire : Votes favorables à la défiscalisation totale des heures sup.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

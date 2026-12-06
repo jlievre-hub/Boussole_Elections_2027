@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d3",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d3_o2",
+  "optionScores": {
+    "d3_o1": 58,
+    "d3_o2": 100,
+    "d3_o3": 31,
+    "d3_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Promesse d'abroger les 64 ans vers 60–62 ans dès 2027.",
+      "quote": "« Promesse d'abroger les 64 ans vers 60–62 ans dès 2027. »",
+      "sourceTitle": "Cahier thématique 2027 · Fiscalité · Retraites",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Déclarations et votes réservés sur l'abrogation immédiate sans coût.",
+      "quote": "Constat parlementaire : Déclarations et votes réservés sur l'abrogation immédiate sans coût.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "gap_detected",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

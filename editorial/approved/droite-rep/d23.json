@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d23",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d23_o2",
+  "optionScores": {
+    "d23_o1": 56,
+    "d23_o2": 100,
+    "d23_o3": 33,
+    "d23_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Critique du marché européen indexé sur le prix du gaz.",
+      "quote": "« Critique du marché européen indexé sur le prix du gaz. »",
+      "sourceTitle": "Cahier thématique 2027 · Europe · Électricité",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Vote du compromis européen de réforme électrique en plénière.",
+      "quote": "Constat parlementaire : Vote du compromis européen de réforme électrique en plénière.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "nuanced",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

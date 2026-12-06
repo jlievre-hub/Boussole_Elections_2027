@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d25",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d25_o4",
+  "optionScores": {
+    "d25_o1": 0,
+    "d25_o2": 42,
+    "d25_o3": 83,
+    "d25_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Tolérance zéro et exécution immédiate de toute peine ferme.",
+      "quote": "« Tolérance zéro et exécution immédiate de toute peine ferme. »",
+      "sourceTitle": "Cahier thématique 2027 · Services publics · Justice",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Votes pour supprimer les aménagements automatiques de peine.",
+      "quote": "Constat parlementaire : Votes pour supprimer les aménagements automatiques de peine.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

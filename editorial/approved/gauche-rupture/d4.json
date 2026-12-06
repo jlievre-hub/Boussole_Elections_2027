@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d4",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d4_o4",
+  "optionScores": {
+    "d4_o1": 0,
+    "d4_o2": 23,
+    "d4_o3": 60,
+    "d4_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Hausse immédiate du SMIC net à 1 600 € par décret.",
+      "quote": "« Hausse immédiate du SMIC net à 1 600 € par décret. »",
+      "sourceTitle": "Cahier thématique 2027 · Économie · Salaires",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Soutien systématique aux amendements de coup de pouce SMIC.",
+      "quote": "Constat parlementaire : Soutien systématique aux amendements de coup de pouce SMIC.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

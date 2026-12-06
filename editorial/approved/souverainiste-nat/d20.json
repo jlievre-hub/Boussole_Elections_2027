@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d20",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d20_o1",
+  "optionScores": {
+    "d20_o1": 100,
+    "d20_o2": 63,
+    "d20_o3": 37,
+    "d20_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Abrogation immédiate de toutes les ZFE en France.",
+      "quote": "« Abrogation immédiate de toutes les ZFE en France. »",
+      "sourceTitle": "Cahier thématique 2027 · Écologie · ZFE",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Soutien systématique aux amendements supprimant les ZFE.",
+      "quote": "Constat parlementaire : Soutien systématique aux amendements supprimant les ZFE.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

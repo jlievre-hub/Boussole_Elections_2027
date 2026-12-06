@@ -1,0 +1,67 @@
+name: "Droit de réponse équipe de campagne"
+description: "Demande officielle de précision ou de droit de réponse par un·e candidat·e, un parti ou une équipe de campagne (traitement sous 24h en période électorale)."
+title: "[Droit de réponse] "
+labels:
+  - "droit-de-réponse"
+  - "prioritaire"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ce canal est réservé aux **équipes de campagne, candidat·es et formations politiques** souhaitant exercer un droit de réponse ou apporter une précision officielle sur leur fiche.
+        - **Délai de traitement :** **24 heures maximum** en période électorale officielle (hors gel prévu par l'art. L.49 du Code électoral).
+        - **Modalité de publication :** le texte officiel est publié **verbatim** dans la section `rightOfReply` de la fiche candidat, avec lien vers le communiqué source. Les votes parlementaires publics sourcés restent conservés à des fins de transparence historique.
+        - Consultez [METHODOLOGY.md](https://github.com/jlievre-hub/Boussole_Elections_2027/blob/main/METHODOLOGY.md) pour les détails de procédure.
+  - type: input
+    id: candidateId
+    attributes:
+      label: "Candidat·e ou parti représenté (ID ou nom)"
+      placeholder: "Nom complet ou identifiant du/de la candidat·e ou du parti"
+    validations:
+      required: true
+  - type: input
+    id: representative
+    attributes:
+      label: "Identité et fonction du mandataire / porte-parole"
+      description: "Indiquez un moyen de vérification (adresse e-mail institutionnelle ou domaine officiel de campagne, sans exposer de données personnelles sensibles)."
+      placeholder: "Nom, fonction (ex. Directeur de communication — contact@domaine-campagne.fr)"
+    validations:
+      required: true
+  - type: input
+    id: dilemmaId
+    attributes:
+      label: "Situation concernée (dilemmaId) ou fiche générale"
+      placeholder: "ex. d7 ou fiche générale"
+    validations:
+      required: false
+  - type: input
+    id: datasetVersion
+    attributes:
+      label: "Version du jeu de données concernée"
+      placeholder: "ex. 2027.0-pilot.1"
+    validations:
+      required: false
+  - type: textarea
+    id: replyText
+    attributes:
+      label: "Texte du droit de réponse officiel (publié verbatim)"
+      description: "Formulez la mise au point officielle de manière factuelle et concise."
+    validations:
+      required: true
+  - type: input
+    id: officialSourceUrl
+    attributes:
+      label: "Lien officiel confirmant le droit de réponse (https://)"
+      description: "Communiqué publié sur le site officiel de campagne, compte certifié ou document officiel."
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: checkboxes
+    id: verificationAck
+    attributes:
+      label: "Attestation"
+      options:
+        - label: "Je certifie être dûment mandaté·e pour représenter le/la candidat·e ou le parti mentionné ci-dessus."
+          required: true
+        - label: "Je comprends que ce droit de réponse sera publié publiquement avec sa date et sa source, en regard des sources primaires déjà archivées."
+          required: true

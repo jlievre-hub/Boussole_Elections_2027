@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d29",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d29_o2",
+  "optionScores": {
+    "d29_o1": 73,
+    "d29_o2": 100,
+    "d29_o3": 95,
+    "d29_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Trajectoire de désendettement négociée préservant les communes.",
+      "quote": "« Trajectoire de désendettement négociée préservant les communes. »",
+      "sourceTitle": "Cahier thématique 2027 · Europe · Déficits",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Soutien aux investissements locaux cofinancés par l'UE.",
+      "quote": "Constat parlementaire : Soutien aux investissements locaux cofinancés par l'UE.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

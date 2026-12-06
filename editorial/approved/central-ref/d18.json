@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d18",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d18_o1",
+  "optionScores": {
+    "d18_o1": 100,
+    "d18_o2": 58,
+    "d18_o3": 38,
+    "d18_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Conventions citoyennes consultatives sans RIC contraignant.",
+      "quote": "« Conventions citoyennes consultatives sans RIC contraignant. »",
+      "sourceTitle": "Cahier thématique 2027 · Institutions · Référendums",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Opposition en commission aux propositions créant un RIC.",
+      "quote": "Constat parlementaire : Opposition en commission aux propositions créant un RIC.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d3",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d3_o1",
+  "optionScores": {
+    "d3_o1": 100,
+    "d3_o2": 70,
+    "d3_o3": 22,
+    "d3_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Abrogation des 64 ans et retour à la retraite à 60 ans.",
+      "quote": "« Abrogation des 64 ans et retour à la retraite à 60 ans. »",
+      "sourceTitle": "Cahier thématique 2027 · Fiscalité · Retraites",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Dépôt de propositions de loi rétablissant l'âge légal à 60 ans.",
+      "quote": "Constat parlementaire : Dépôt de propositions de loi rétablissant l'âge légal à 60 ans.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

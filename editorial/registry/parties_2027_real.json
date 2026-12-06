@@ -1,0 +1,162 @@
+[
+  {
+    "id": "lutte-ouvriere",
+    "name": "Lutte ouvrière",
+    "acronym": "LO",
+    "colorHex": "#991B1B",
+    "officialUrl": "https://www.lutte-ouvriere.org/"
+  },
+  {
+    "id": "la-france-insoumise",
+    "name": "La France insoumise",
+    "acronym": "LFI",
+    "colorHex": "#CC2443",
+    "officialUrl": "https://lafranceinsoumise.fr/",
+    "parliamentaryGroups": {
+      "an": "LFI-NFP",
+      "ep": "The Left"
+    }
+  },
+  {
+    "id": "place-publique",
+    "name": "Place publique",
+    "acronym": "PP",
+    "colorHex": "#E11D48",
+    "officialUrl": "https://place-publique.eu/",
+    "parliamentaryGroups": {
+      "ep": "S&D"
+    },
+    "coalitionIds": ["parti-socialiste"]
+  },
+  {
+    "id": "parti-socialiste",
+    "name": "Parti socialiste",
+    "acronym": "PS",
+    "colorHex": "#FF8080",
+    "officialUrl": "https://www.parti-socialiste.fr/",
+    "parliamentaryGroups": {
+      "an": "SOC",
+      "senat": "SER",
+      "ep": "S&D"
+    },
+    "coalitionIds": ["place-publique"]
+  },
+  {
+    "id": "parti-communiste-francais",
+    "name": "Parti communiste français",
+    "acronym": "PCF",
+    "colorHex": "#DD0000",
+    "officialUrl": "https://www.pcf.fr/",
+    "parliamentaryGroups": {
+      "an": "GDR",
+      "senat": "CRCE-K"
+    }
+  },
+  {
+    "id": "generation-ecologie",
+    "name": "Génération Écologie",
+    "acronym": "GE",
+    "colorHex": "#16A34A",
+    "officialUrl": "https://generationecologie.fr/",
+    "parliamentaryGroups": {
+      "an": "EcoS"
+    }
+  },
+  {
+    "id": "les-ecologistes",
+    "name": "Les Écologistes – EELV",
+    "acronym": "EELV",
+    "colorHex": "#00A859",
+    "officialUrl": "https://lesecologistes.fr/",
+    "parliamentaryGroups": {
+      "an": "EcoS",
+      "senat": "GEST",
+      "ep": "Verts/ALE"
+    }
+  },
+  {
+    "id": "horizons",
+    "name": "Horizons",
+    "acronym": "HOR",
+    "colorHex": "#0284C7",
+    "officialUrl": "https://horizonsleparti.fr/",
+    "parliamentaryGroups": {
+      "an": "HOR",
+      "senat": "LIRT",
+      "ep": "Renew Europe"
+    }
+  },
+  {
+    "id": "renaissance",
+    "name": "Renaissance",
+    "acronym": "RE",
+    "colorHex": "#D97706",
+    "officialUrl": "https://parti-renaissance.fr/",
+    "parliamentaryGroups": {
+      "an": "EPR",
+      "senat": "RDPI",
+      "ep": "Renew Europe"
+    }
+  },
+  {
+    "id": "les-republicains",
+    "name": "Les Républicains",
+    "acronym": "LR",
+    "colorHex": "#0066CC",
+    "officialUrl": "https://republicains.fr/",
+    "parliamentaryGroups": {
+      "an": "DR",
+      "senat": "REP",
+      "ep": "PPE"
+    }
+  },
+  {
+    "id": "nouvelle-energie",
+    "name": "Nouvelle Énergie",
+    "acronym": "NE",
+    "colorHex": "#2563EB",
+    "officialUrl": "https://www.nouvelle-energie.fr/"
+  },
+  {
+    "id": "la-france-humaniste",
+    "name": "La France humaniste",
+    "acronym": "LFH",
+    "colorHex": "#4F46E5",
+    "officialUrl": "https://www.lafrancehumaniste.fr/"
+  },
+  {
+    "id": "debout-la-france",
+    "name": "Debout la France",
+    "acronym": "DLF",
+    "colorHex": "#1E3A8A",
+    "officialUrl": "https://www.debout-la-france.fr/"
+  },
+  {
+    "id": "union-populaire-republicaine",
+    "name": "Union populaire républicaine",
+    "acronym": "UPR",
+    "colorHex": "#0F766E",
+    "officialUrl": "https://www.upr.fr/"
+  },
+  {
+    "id": "rassemblement-national",
+    "name": "Rassemblement national",
+    "acronym": "RN",
+    "colorHex": "#0D378A",
+    "officialUrl": "https://rassemblementnational.fr/",
+    "parliamentaryGroups": {
+      "an": "RN",
+      "ep": "PfE"
+    }
+  },
+  {
+    "id": "reconquete",
+    "name": "Reconquête",
+    "acronym": "REC",
+    "colorHex": "#312E81",
+    "officialUrl": "https://www.parti-reconquete.fr/",
+    "parliamentaryGroups": {
+      "ep": "ESN"
+    }
+  }
+]

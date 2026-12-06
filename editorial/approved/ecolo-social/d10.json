@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d10",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d10_o4",
+  "optionScores": {
+    "d10_o1": 0,
+    "d10_o2": 23,
+    "d10_o3": 63,
+    "d10_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Critères climatiques et de maintien d'emploi contraignants.",
+      "quote": "« Critères climatiques et de maintien d'emploi contraignants. »",
+      "sourceTitle": "Cahier thématique 2027 · Économie · Entreprises",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Votes pour l'éco-conditionnalité des crédits d'impôt.",
+      "quote": "Constat parlementaire : Votes pour l'éco-conditionnalité des crédits d'impôt.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

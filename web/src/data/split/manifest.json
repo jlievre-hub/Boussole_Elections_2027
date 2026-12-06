@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "2",
+  "datasetVersion": "2027.0-pilot.1",
+  "generatedAt": "2026-12-06",
+  "periodAnalyzed": "2022–2027",
+  "candidateIds": [
+    "gauche-rupture",
+    "ecolo-social",
+    "central-ref",
+    "droite-rep",
+    "souverainiste-nat",
+    "territoires-indep"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d5",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d5_o3",
+  "optionScores": {
+    "d5_o1": 0,
+    "d5_o2": 28,
+    "d5_o3": 100,
+    "d5_o4": 52
+  },
+  "promises": [
+    {
+      "summary": "Suspension des traités de libre-échange et protectionnisme solidaire.",
+      "quote": "« Suspension des traités de libre-échange et protectionnisme solidaire. »",
+      "sourceTitle": "Cahier thématique 2027 · Europe · Commerce",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Votes contre CETA et résolutions anti-Mercosur.",
+      "quote": "Constat parlementaire : Votes contre CETA et résolutions anti-Mercosur.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

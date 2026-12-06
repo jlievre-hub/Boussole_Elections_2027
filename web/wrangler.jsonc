@@ -1,8 +1,13 @@
 {
+  // Cloudflare Workers Static Assets / Pages production configuration.
+  // Deploy after running `npm run build` in `web/` (outputs into `./dist`).
+  // Security headers and strict CSP (`connect-src 'none'`) live in `public/_headers`.
   "name": "boussole-elections-2027",
-  "compatibility_date": "2026-12-04",
+  "compatibility_date": "2026-12-06",
   "assets": {
     "directory": "./dist",
     "not_found_handling": "single-page-application"
-  }
+  },
+  // Enables isolated Cloudflare Worker Previews (`npx wrangler preview`) per PR/branch.
+  "previews": {}
 }

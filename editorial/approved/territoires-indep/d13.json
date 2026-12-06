@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d13",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d13_o3",
+  "optionScores": {
+    "d13_o1": 0,
+    "d13_o2": 38,
+    "d13_o3": 100,
+    "d13_o4": 54
+  },
+  "promises": [
+    {
+      "summary": "Maintien du maillage public et privé dans les territoires ruraux.",
+      "quote": "« Maintien du maillage public et privé dans les territoires ruraux. »",
+      "sourceTitle": "Cahier thématique 2027 · Services publics · École",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Soutien à la complémentarité locale sans fermeture d'écoles.",
+      "quote": "Constat parlementaire : Soutien à la complémentarité locale sans fermeture d'écoles.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

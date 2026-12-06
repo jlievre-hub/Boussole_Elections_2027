@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d24",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d24_o2",
+  "optionScores": {
+    "d24_o1": 24,
+    "d24_o2": 100,
+    "d24_o3": 35,
+    "d24_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Déconcentration vers les préfets et simplification sans fiscalité locale.",
+      "quote": "« Déconcentration vers les préfets et simplification sans fiscalité locale. »",
+      "sourceTitle": "Cahier thématique 2027 · Institutions · Territoires",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Rejet d'un transfert massif d'autonomie fiscale aux régions.",
+      "quote": "Constat parlementaire : Rejet d'un transfert massif d'autonomie fiscale aux régions.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

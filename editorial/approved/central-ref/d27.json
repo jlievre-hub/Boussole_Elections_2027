@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d27",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d27_o2",
+  "optionScores": {
+    "d27_o1": 66,
+    "d27_o2": 100,
+    "d27_o3": 45,
+    "d27_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Maîtrise des dépenses publiques sans hausse générale d'impôt.",
+      "quote": "« Maîtrise des dépenses publiques sans hausse générale d'impôt. »",
+      "sourceTitle": "Cahier thématique 2027 · Fiscalité · Budget",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Dérapage du déficit au-delà de 5 % suivi de hausses fiscales ciblées.",
+      "quote": "Constat parlementaire : Dérapage du déficit au-delà de 5 % suivi de hausses fiscales ciblées.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "gap_detected",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d2",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d2_o3",
+  "optionScores": {
+    "d2_o1": 12,
+    "d2_o2": 71,
+    "d2_o3": 100,
+    "d2_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Construction de 6 à 14 EPR et accélération des énergies renouvelables.",
+      "quote": "« Construction de 6 à 14 EPR et accélération des énergies renouvelables. »",
+      "sourceTitle": "Cahier thématique 2027 · Écologie · Nucléaire",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Adoption en commission de restrictions sur l'éolien et le solaire.",
+      "quote": "Constat parlementaire : Adoption en commission de restrictions sur l'éolien et le solaire.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "gap_detected",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

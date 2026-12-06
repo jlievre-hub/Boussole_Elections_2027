@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d29",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d29_o3",
+  "optionScores": {
+    "d29_o1": 77,
+    "d29_o2": 94,
+    "d29_o3": 100,
+    "d29_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Règle d'or verte excluant les investissements climatiques des 3 %.",
+      "quote": "« Règle d'or verte excluant les investissements climatiques des 3 %. »",
+      "sourceTitle": "Cahier thématique 2027 · Europe · Déficits",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Amendements européens pour sortir la transition du déficit.",
+      "quote": "Constat parlementaire : Amendements européens pour sortir la transition du déficit.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

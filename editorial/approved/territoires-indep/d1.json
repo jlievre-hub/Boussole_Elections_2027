@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d1",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d1_o2",
+  "optionScores": {
+    "d1_o1": 60,
+    "d1_o2": 100,
+    "d1_o3": 60,
+    "d1_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Stages obligatoires et incitations pilotés avec les départements.",
+      "quote": "« Stages obligatoires et incitations pilotés avec les départements. »",
+      "sourceTitle": "Cahier thématique 2027 · Services publics · Santé",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Soutien transpartisan aux mesures ciblées pour zones rurales.",
+      "quote": "Constat parlementaire : Soutien transpartisan aux mesures ciblées pour zones rurales.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d26",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d26_o3",
+  "optionScores": {
+    "d26_o1": 0,
+    "d26_o2": 57,
+    "d26_o3": 100,
+    "d26_o4": 67
+  },
+  "promises": [
+    {
+      "summary": "Report de l'échéance 2035 pour préserver la filière automobile.",
+      "quote": "« Report de l'échéance 2035 pour préserver la filière automobile. »",
+      "sourceTitle": "Cahier thématique 2027 · Écologie · Automobile",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Demande de révision de la clause 2035 au Parlement européen.",
+      "quote": "Constat parlementaire : Demande de révision de la clause 2035 au Parlement européen.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

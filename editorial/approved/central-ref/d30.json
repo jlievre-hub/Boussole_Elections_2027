@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d30",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d30_o2",
+  "optionScores": {
+    "d30_o1": 0,
+    "d30_o2": 100,
+    "d30_o3": 50,
+    "d30_o4": 25
+  },
+  "promises": [
+    {
+      "summary": "Pacte asile-migration européen et intégration par le travail et le français.",
+      "quote": "« Pacte asile-migration européen et intégration par le travail et le français. »",
+      "sourceTitle": "Cahier thématique 2027 · Institutions · Immigration",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Adoption d'une loi immigration durcie en 2023.",
+      "quote": "Constat parlementaire : Adoption d'une loi immigration durcie en 2023.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "nuanced",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

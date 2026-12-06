@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d13",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d13_o1",
+  "optionScores": {
+    "d13_o1": 100,
+    "d13_o2": 74,
+    "d13_o3": 31,
+    "d13_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Réserver l'argent public exclusivement à l'école publique.",
+      "quote": "« Réserver l'argent public exclusivement à l'école publique. »",
+      "sourceTitle": "Cahier thématique 2027 · Services publics · École",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Dépôt d'amendements réduisant les dotations aux établissements privés.",
+      "quote": "Constat parlementaire : Dépôt d'amendements réduisant les dotations aux établissements privés.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

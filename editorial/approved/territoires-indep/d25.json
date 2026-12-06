@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d25",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d25_o2",
+  "optionScores": {
+    "d25_o1": 29,
+    "d25_o2": 100,
+    "d25_o3": 29,
+    "d25_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Justice de proximité rapide et travaux d'intérêt général locaux.",
+      "quote": "« Justice de proximité rapide et travaux d'intérêt général locaux. »",
+      "sourceTitle": "Cahier thématique 2027 · Services publics · Justice",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Maintien des tribunaux de proximité et moyens de gendarmerie.",
+      "quote": "Constat parlementaire : Maintien des tribunaux de proximité et moyens de gendarmerie.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

@@ -1,0 +1,153 @@
+name: Links Check
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-source-urls:
+    name: Check Non-Pilot Source URLs (Non-Blocking)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Check HTTP status of sourceUrl links across non-pilot data
+        run: |
+          python3 - <<'PY'
+          from concurrent.futures import ThreadPoolExecutor, as_completed
+          import json
+          import os
+          from pathlib import Path
+          import urllib.error
+          import urllib.request
+
+          USER_AGENT = "BoussolePresidentielle2027-LinkChecker/1.0 (+https://github.com/jlievre-hub/Boussole_Elections_2027)"
+          TIMEOUT_SECONDS = 12
+
+          # Identify pilot_sample candidates so demo placeholders do not pollute link-rot reports.
+          pilot_ids = set()
+          for candidate_file in [
+              Path("web/src/data/split/core.json"),
+              Path("editorial/registry/candidates.json"),
+          ]:
+              if candidate_file.exists():
+                  try:
+                      data = json.loads(candidate_file.read_text(encoding="utf-8"))
+                      candidates = data.get("candidates", data) if isinstance(data, dict) else data
+                      if isinstance(candidates, list):
+                          for c in candidates:
+                              if isinstance(c, dict) and c.get("candidacyStatus") == "pilot_sample":
+                                  cid = c.get("id")
+                                  if cid:
+                                      pilot_ids.add(cid)
+                  except Exception as exc:
+                      print(f"::warning::Failed to parse {candidate_file}: {exc}")
+
+          url_locations: dict[str, list[str]] = {}
+
+          def collect_urls(obj, source_label: str) -> None:
+              if isinstance(obj, dict):
+                  for key in ("sourceUrl", "officialUrl", "officialProgramUrl"):
+                      val = obj.get(key)
+                      if isinstance(val, str) and val.startswith("http"):
+                          url_locations.setdefault(val, []).append(f"{source_label}:{key}")
+                  for v in obj.values():
+                      collect_urls(v, source_label)
+              elif isinstance(obj, list):
+                  for item in obj:
+                      collect_urls(item, source_label)
+
+          # Scan non-pilot files in web/src/data/split/candidates/* and editorial/
+          split_candidates_dir = Path("web/src/data/split/candidates")
+          if split_candidates_dir.is_dir():
+              for cand_dir in sorted(split_candidates_dir.iterdir()):
+                  if not cand_dir.is_dir() or cand_dir.name in pilot_ids:
+                      continue
+                  for json_file in sorted(cand_dir.glob("*.json")):
+                      collect_urls(
+                          json.loads(json_file.read_text(encoding="utf-8")),
+                          str(json_file),
+                      )
+
+          for base_dir in [Path("editorial/approved"), Path("editorial/programs"), Path("editorial/registry")]:
+              if not base_dir.is_dir():
+                  continue
+              for json_file in sorted(base_dir.rglob("*.json")):
+                  # Skip approved/program files belonging to pilot_sample candidates
+                  if base_dir.name == "approved" and json_file.parent.name in pilot_ids:
+                      continue
+                  if base_dir.name == "programs" and json_file.stem in pilot_ids:
+                      continue
+                  try:
+                      payload = json.loads(json_file.read_text(encoding="utf-8"))
+                  except Exception as exc:
+                      print(f"::warning::Invalid JSON in {json_file}: {exc}")
+                      continue
+                  if isinstance(payload, list):
+                      non_pilot = [
+                          item for item in payload
+                          if not (isinstance(item, dict) and item.get("candidacyStatus") == "pilot_sample")
+                      ]
+                      collect_urls(non_pilot, str(json_file))
+                  elif isinstance(payload, dict) and payload.get("candidacyStatus") != "pilot_sample":
+                      collect_urls(payload, str(json_file))
+
+          def check_url(url: str):
+              for method in ("HEAD", "GET"):
+                  req = urllib.request.Request(url, method=method, headers={"User-Agent": USER_AGENT})
+                  try:
+                      with urllib.request.urlopen(req, timeout=TIMEOUT_SECONDS) as resp:
+                          return url, resp.status, "OK"
+                  except urllib.error.HTTPError as err:
+                      if method == "HEAD" and err.code in (403, 405, 501):
+                          continue
+                      return url, err.code, str(err.reason)
+                  except Exception as exc:
+                      return url, None, str(exc)
+              return url, None, "Request failed"
+
+          results = []
+          with ThreadPoolExecutor(max_workers=8) as pool:
+              futures = {pool.submit(check_url, url): url for url in sorted(url_locations)}
+              for fut in as_completed(futures):
+                  results.append(fut.result())
+
+          warnings = [r for r in results if r[1] is None or r[1] >= 400]
+          ok_count = len(results) - len(warnings)
+
+          lines = [
+              "### 🔗 Rapport de vérification des liens sourcés (non bloquant)",
+              "",
+              f"- **URLs uniques vérifiées (hors `pilot_sample`) :** {len(results)}",
+              f"- **Accessibles (< 400) :** {ok_count}",
+              f"- **En avertissement (HTTP ≥ 400 ou erreur réseau) :** {len(warnings)}",
+              "",
+          ]
+
+          if warnings:
+              lines.extend([
+                  "| Statut | URL | Détail | Emplacements |",
+                  "| :--- | :--- | :--- | :--- |",
+              ])
+              for url, code, detail in sorted(warnings, key=lambda x: x[0]):
+                  locs = ", ".join(url_locations[url][:3])
+                  status_str = str(code) if code is not None else "ERR"
+                  print(f"::warning::Broken/unreachable source URL ({status_str}): {url} [{locs}] — {detail}")
+                  lines.append(f"| `{status_str}` | {url} | {detail} | `{locs}` |")
+
+          summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+          if summary_path:
+              with open(summary_path, "a", encoding="utf-8") as fh:
+                  fh.write("\n".join(lines) + "\n")
+          print("\n".join(lines))
+          PY

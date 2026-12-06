@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d4",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d4_o2",
+  "optionScores": {
+    "d4_o1": 70,
+    "d4_o2": 100,
+    "d4_o3": 52,
+    "d4_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Maintien de la formule légale et primes de partage de la valeur.",
+      "quote": "« Maintien de la formule légale et primes de partage de la valeur. »",
+      "sourceTitle": "Cahier thématique 2027 · Économie · Salaires",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Adoption de la loi partage de la valeur dès 11 salariés.",
+      "quote": "Constat parlementaire : Adoption de la loi partage de la valeur dès 11 salariés.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

@@ -1,15 +1,60 @@
 <!doctype html>
-<html lang="fr" data-theme="pop-civic" data-color-mode="system" data-shape="fun" data-text-scale="normal" data-motion="system">
+<html
+  lang="fr"
+  data-theme="pop-civic"
+  data-color-mode="system"
+  data-shape="fun"
+  data-text-scale="normal"
+  data-motion="system"
+  data-patterns="off"
+>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Boussole Présidentielle 2027 — Comparez vos arbitrages concrets aux programmes officiels et aux votes réels, 100 % dans votre navigateur."
+      content="Boussole Présidentielle 2027 — Comparez vos arbitrages concrets aux programmes officiels et aux votes réels (2022–2027), 100 % dans votre navigateur sans aucune donnée envoyée."
     />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#4338ca" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="/" />
+
+    <!-- Open Graph / Social metadata -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content="Boussole Présidentielle 2027" />
+    <meta property="og:title" content="Boussole Présidentielle 2027 — Programmes vs votes réels" />
+    <meta
+      property="og:description"
+      content="30 arbitrages concrets, 6 grands thèmes, calcul 100 % local dans votre navigateur et sources vérifiables."
+    />
+    <meta property="og:image" content="/og-image.svg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Boussole Présidentielle 2027 — Programmes vs votes réels" />
+    <meta
+      name="twitter:description"
+      content="Comparez vos arbitrages aux programmes officiels et votes publics 2022–2027, 100 % dans votre navigateur."
+    />
+    <meta name="twitter:image" content="/og-image.svg" />
+
     <title>Boussole Présidentielle 2027</title>
+    <!-- External pre-hydration theme initializer keeps CSP script-src 'self' intact. -->
+    <script src="/theme-init.js"></script>
   </head>
   <body>
+    <noscript>
+      <div style="max-width: 680px; margin: 2rem auto; padding: 1.25rem; font-family: system-ui, sans-serif; border: 1px solid #d5d9e5; border-radius: 12px;">
+        <h1>Boussole Présidentielle 2027</h1>
+        <p>
+          Cette application calcule votre proximité politique localement dans votre navigateur
+          (zéro serveur, zéro traceur). Veuillez activer JavaScript pour utiliser la boussole
+          interactive.
+        </p>
+      </div>
+    </noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

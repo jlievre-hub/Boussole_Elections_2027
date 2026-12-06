@@ -1,0 +1,72 @@
+name: "Signaler une erreur factuelle / position sourcée"
+description: "Signaler une inexactitude, une citation imprécise, un lien cassé ou une erreur d'attribution de vote sur une fiche candidat."
+title: "[Données] Erreur factuelle — "
+labels:
+  - "données"
+  - "triage"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de contribuer à la rigueur factuelle de la **Boussole Présidentielle 2027**.
+        Tout signalement doit s'appuyer sur une source primaire vérifiable (voir [METHODOLOGY.md](https://github.com/jlievre-hub/Boussole_Elections_2027/blob/main/METHODOLOGY.md)).
+        **Ne partagez jamais vos réponses personnelles au questionnaire.**
+  - type: input
+    id: candidateId
+    attributes:
+      label: "Candidat·e ou parti concerné (ID ou nom)"
+      description: "Pré-rempli automatiquement si vous venez de l'application."
+      placeholder: "ex. exemple-2027 ou nom du candidat"
+    validations:
+      required: true
+  - type: input
+    id: dilemmaId
+    attributes:
+      label: "Situation concernée (dilemmaId)"
+      description: "Identifiant de la situation (d1 à d30), ou « profil général »."
+      placeholder: "ex. d4"
+    validations:
+      required: false
+  - type: input
+    id: datasetVersion
+    attributes:
+      label: "Version des données affichée en pied de page"
+      placeholder: "ex. 2027.0-pilot.1"
+    validations:
+      required: false
+  - type: dropdown
+    id: errorCategory
+    attributes:
+      label: "Type d'erreur constatée"
+      options:
+        - "Position primaire ou option attribuée"
+        - "Promesse / citation de programme"
+        - "Pratique / vote parlementaire (attribution personnelle vs groupe)"
+        - "Qualification d'écart relevé (Promesse vs Pratique)"
+        - "Lien source cassé ou erroné"
+        - "Autre erreur factuelle"
+    validations:
+      required: true
+  - type: textarea
+    id: currentContent
+    attributes:
+      label: "Texte ou donnée actuellement affichée"
+      description: "Copiez le passage inexact ou décrivez brièvement l'élément concerné."
+    validations:
+      required: true
+  - type: textarea
+    id: correctionAndSource
+    attributes:
+      label: "Correction proposée & Source primaire officielle (URL https://)"
+      description: "Indiquez la correction factuelle précise accompagnée du lien direct vers le document officiel (JO, Assemblée nationale, Sénat, Parlement européen, programme officiel, déclaration verbatim datée)."
+    validations:
+      required: true
+  - type: checkboxes
+    id: charterAck
+    attributes:
+      label: "Engagements éditoriaux"
+      options:
+        - label: "Je confirme ne pas inclure mes réponses personnelles au quiz dans ce ticket."
+          required: true
+        - label: "J'ai joint au moins une source primaire publique et datée."
+          required: true

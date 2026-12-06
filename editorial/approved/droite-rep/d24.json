@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d24",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d24_o3",
+  "optionScores": {
+    "d24_o1": 0,
+    "d24_o2": 54,
+    "d24_o3": 100,
+    "d24_o4": 75
+  },
+  "promises": [
+    {
+      "summary": "Liberté locale des maires et régions sur le modèle sénatorial.",
+      "quote": "« Liberté locale des maires et régions sur le modèle sénatorial. »",
+      "sourceTitle": "Cahier thématique 2027 · Institutions · Territoires",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Votes sénatoriaux en faveur de la différenciation réglementaire.",
+      "quote": "Constat parlementaire : Votes sénatoriaux en faveur de la différenciation réglementaire.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

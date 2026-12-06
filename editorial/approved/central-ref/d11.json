@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d11",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d11_o4",
+  "optionScores": {
+    "d11_o1": 0,
+    "d11_o2": 8,
+    "d11_o3": 50,
+    "d11_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Autonomie stratégique européenne articulée avec l'OTAN.",
+      "quote": "« Autonomie stratégique européenne articulée avec l'OTAN. »",
+      "sourceTitle": "Cahier thématique 2027 · Europe · Défense",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Exécution de la LPM et soutien au Fonds européen de défense.",
+      "quote": "Constat parlementaire : Exécution de la LPM et soutien au Fonds européen de défense.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

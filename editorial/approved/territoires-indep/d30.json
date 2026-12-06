@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d30",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d30_o2",
+  "optionScores": {
+    "d30_o1": 0,
+    "d30_o2": 100,
+    "d30_o3": 50,
+    "d30_o4": 25
+  },
+  "promises": [
+    {
+      "summary": "Régularisation ciblée métiers en tension et fermeté sur les expulsions.",
+      "quote": "« Régularisation ciblée métiers en tension et fermeté sur les expulsions. »",
+      "sourceTitle": "Cahier thématique 2027 · Institutions · Immigration",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Votes favorables aux articles métiers en tension.",
+      "quote": "Constat parlementaire : Votes favorables aux articles métiers en tension.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

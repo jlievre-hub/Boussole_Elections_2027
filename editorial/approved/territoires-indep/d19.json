@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d19",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d19_o3",
+  "optionScores": {
+    "d19_o1": 0,
+    "d19_o2": 54,
+    "d19_o3": 100,
+    "d19_o4": 42
+  },
+  "promises": [
+    {
+      "summary": "Liberté des régions sur le mode de gestion et maintien des petites lignes.",
+      "quote": "« Liberté des régions sur le mode de gestion et maintien des petites lignes. »",
+      "sourceTitle": "Cahier thématique 2027 · Services publics · Rail",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Sanctuarisation des crédits de desserte fine des territoires.",
+      "quote": "Constat parlementaire : Sanctuarisation des crédits de desserte fine des territoires.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

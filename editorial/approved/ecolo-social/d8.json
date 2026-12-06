@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d8",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d8_o4",
+  "optionScores": {
+    "d8_o1": 0,
+    "d8_o2": 26,
+    "d8_o3": 66,
+    "d8_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Calendrier maintenu et avance publique des travaux.",
+      "quote": "« Calendrier maintenu et avance publique des travaux. »",
+      "sourceTitle": "Cahier thématique 2027 · Écologie · Logement",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Acceptation de dérogations techniques ponctuelles en copropriété.",
+      "quote": "Constat parlementaire : Acceptation de dérogations techniques ponctuelles en copropriété.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "nuanced",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

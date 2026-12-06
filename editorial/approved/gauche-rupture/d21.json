@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d21",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d21_o4",
+  "optionScores": {
+    "d21_o1": 0,
+    "d21_o2": 11,
+    "d21_o3": 69,
+    "d21_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Suppression de la flat tax et alignement sur l'impôt sur le revenu.",
+      "quote": "« Suppression de la flat tax et alignement sur l'impôt sur le revenu. »",
+      "sourceTitle": "Cahier thématique 2027 · Fiscalité · Capital",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Vote pour l'abrogation du prélèvement forfaitaire unique.",
+      "quote": "Constat parlementaire : Vote pour l'abrogation du prélèvement forfaitaire unique.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

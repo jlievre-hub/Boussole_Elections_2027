@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d11",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d11_o2",
+  "optionScores": {
+    "d11_o1": 91,
+    "d11_o2": 100,
+    "d11_o3": 55,
+    "d11_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Sortie du commandement intégré de l'OTAN et défense nationale.",
+      "quote": "« Sortie du commandement intégré de l'OTAN et défense nationale. »",
+      "sourceTitle": "Cahier thématique 2027 · Europe · Défense",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Rejet des fonds européens d'armement supranationaux.",
+      "quote": "Constat parlementaire : Rejet des fonds européens d'armement supranationaux.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

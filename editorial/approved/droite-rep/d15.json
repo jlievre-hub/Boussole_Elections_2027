@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d15",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d15_o4",
+  "optionScores": {
+    "d15_o1": 0,
+    "d15_o2": 26,
+    "d15_o3": 77,
+    "d15_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Suppression de l'IFI et hausse des abattements successoraux.",
+      "quote": "« Suppression de l'IFI et hausse des abattements successoraux. »",
+      "sourceTitle": "Cahier thématique 2027 · Fiscalité · Patrimoine",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Propositions de suppression de l'IFI et d'allègement des héritages.",
+      "quote": "Constat parlementaire : Propositions de suppression de l'IFI et d'allègement des héritages.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

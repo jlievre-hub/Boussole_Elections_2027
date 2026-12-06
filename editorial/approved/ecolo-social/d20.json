@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d20",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d20_o4",
+  "optionScores": {
+    "d20_o1": 0,
+    "d20_o2": 37,
+    "d20_o3": 63,
+    "d20_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Maintien des ZFE pour la santé avec leasing social universel.",
+      "quote": "« Maintien des ZFE pour la santé avec leasing social universel. »",
+      "sourceTitle": "Cahier thématique 2027 · Écologie · ZFE",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Opposition à l'abrogation totale des ZFE en séance.",
+      "quote": "Constat parlementaire : Opposition à l'abrogation totale des ZFE en séance.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

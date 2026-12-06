@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d14",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d14_o4",
+  "optionScores": {
+    "d14_o1": 0,
+    "d14_o2": 28,
+    "d14_o3": 64,
+    "d14_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Fin des surtranspositions tout en affichant une transition locale.",
+      "quote": "« Fin des surtranspositions tout en affichant une transition locale. »",
+      "sourceTitle": "Cahier thématique 2027 · Écologie · Agriculture",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Votes récurrents pour réautoriser des molécules contestées.",
+      "quote": "Constat parlementaire : Votes récurrents pour réautoriser des molécules contestées.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "gap_detected",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

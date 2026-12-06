@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d13",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d13_o4",
+  "optionScores": {
+    "d13_o1": 0,
+    "d13_o2": 26,
+    "d13_o3": 69,
+    "d13_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Défense de la liberté scolaire et soutien accru aux écoles libres.",
+      "quote": "« Défense de la liberté scolaire et soutien accru aux écoles libres. »",
+      "sourceTitle": "Cahier thématique 2027 · Services publics · École",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Propositions sénatoriales renforçant la liberté des établissements.",
+      "quote": "Constat parlementaire : Propositions sénatoriales renforçant la liberté des établissements.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

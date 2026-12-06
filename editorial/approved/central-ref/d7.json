@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d7",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d7_o2",
+  "optionScores": {
+    "d7_o1": 56,
+    "d7_o2": 100,
+    "d7_o3": 40,
+    "d7_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Complémentarité territorialisée entre hôpital public et privé.",
+      "quote": "« Complémentarité territorialisée entre hôpital public et privé. »",
+      "sourceTitle": "Cahier thématique 2027 · Services publics · Hôpital",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Maintien d'une convergence tarifaire encadrée en PLFSS.",
+      "quote": "Constat parlementaire : Maintien d'une convergence tarifaire encadrée en PLFSS.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

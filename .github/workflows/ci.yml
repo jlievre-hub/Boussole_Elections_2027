@@ -1,0 +1,156 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+      - 'feature/**'
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  web:
+    name: Web (Typecheck, Tests, Build & Audit)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: web/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: TypeScript typecheck
+        run: npm run typecheck
+
+      - name: Run Vitest suite
+        run: npm test
+
+      - name: Build production bundle
+        run: npm run build
+
+      - name: Check bundle sizes in dist/assets
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os
+          from pathlib import Path
+
+          assets_dir = Path("dist/assets")
+          if not assets_dir.is_dir():
+              raise SystemExit("ERROR: web/dist/assets/ directory not found after build.")
+
+          files = sorted(p for p in assets_dir.rglob("*") if p.is_file())
+          if not files:
+              raise SystemExit("ERROR: web/dist/assets/ is empty.")
+
+          max_js_kb = 1024.0
+          max_css_kb = 256.0
+          total_bytes = 0
+          oversized = []
+
+          lines = ["### Web Bundle Asset Sizes (`web/dist/assets/`)", "", "| Asset | Size (KiB) |", "| :--- | ---: |"]
+          for f in files:
+              size = f.stat().st_size
+              total_bytes += size
+              kb = size / 1024.0
+              rel = f.relative_to(assets_dir)
+              lines.append(f"| `{rel}` | {kb:.1f} |")
+              if f.suffix == ".js" and kb > max_js_kb:
+                  oversized.append(f"{rel} ({kb:.1f} KiB > {max_js_kb:.0f} KiB)")
+              elif f.suffix == ".css" and kb > max_css_kb:
+                  oversized.append(f"{rel} ({kb:.1f} KiB > {max_css_kb:.0f} KiB)")
+
+          lines.append(f"| **Total** | **{total_bytes / 1024.0:.1f}** |")
+          summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+          if summary_path:
+              with open(summary_path, "a", encoding="utf-8") as fh:
+                  fh.write("\n".join(lines) + "\n\n")
+          print("\n".join(lines))
+
+          if oversized:
+              raise SystemExit("ERROR: Oversized bundle asset(s): " + ", ".join(oversized))
+          PY
+
+      - name: Security audit (high/critical)
+        run: npm audit --audit-level=high
+
+  pipeline:
+    name: Pipeline (Unit Tests & Split Schema)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: pipeline
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run Python unit tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Validate split dataset schema
+        run: python3 -m boussole_pipeline.validate ../web/src/data/split
+
+  version-sync:
+    name: Version Sync Check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify VERSION matches web/package.json and pipeline/__init__.py
+        run: |
+          python3 - <<'PY'
+          import ast
+          import json
+          from pathlib import Path
+
+          root_version = Path("VERSION").read_text(encoding="utf-8").strip()
+          web_pkg = json.loads(Path("web/package.json").read_text(encoding="utf-8"))
+          web_version = str(web_pkg.get("version", "")).strip()
+
+          init_path = Path("pipeline/boussole_pipeline/__init__.py")
+          tree = ast.parse(init_path.read_text(encoding="utf-8"), filename=str(init_path))
+          pipeline_version = None
+          for node in tree.body:
+              if isinstance(node, ast.Assign):
+                  for target in node.targets:
+                      if isinstance(target, ast.Name) and target.id == "__version__":
+                          if isinstance(node.value, ast.Constant) and isinstance(node.value.value, str):
+                              pipeline_version = node.value.value.strip()
+
+          print(f"VERSION: {root_version!r}")
+          print(f"web/package.json version: {web_version!r}")
+          print(f"pipeline/__init__.py __version__: {pipeline_version!r}")
+
+          if not root_version:
+              raise SystemExit("ERROR: VERSION file is empty.")
+          if web_version != root_version:
+              raise SystemExit(
+                  f"ERROR: Version mismatch between VERSION ({root_version}) and web/package.json ({web_version})."
+              )
+          if pipeline_version != root_version:
+              raise SystemExit(
+                  f"ERROR: Version mismatch between VERSION ({root_version}) and pipeline/__init__.py ({pipeline_version})."
+              )
+          PY

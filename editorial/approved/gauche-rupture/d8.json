@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d8",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d8_o4",
+  "optionScores": {
+    "d8_o1": 0,
+    "d8_o2": 26,
+    "d8_o3": 66,
+    "d8_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Maintien strict des interdictions DPE avec reste à charge zéro.",
+      "quote": "« Maintien strict des interdictions DPE avec reste à charge zéro. »",
+      "sourceTitle": "Cahier thématique 2027 · Écologie · Logement",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Rejet des amendements reportant l'échéance des logements classés G.",
+      "quote": "Constat parlementaire : Rejet des amendements reportant l'échéance des logements classés G.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

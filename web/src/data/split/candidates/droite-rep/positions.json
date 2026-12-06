@@ -1,0 +1,926 @@
+{
+  "schemaVersion": "2",
+  "candidateId": "droite-rep",
+  "positions": {
+    "d1": {
+      "dilemmaId": "d1",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d1_o4",
+      "optionScores": {
+        "d1_o1": 0,
+        "d1_o2": 29,
+        "d1_o3": 57,
+        "d1_o4": 100
+      },
+      "promises": [
+        {
+          "summary": "Défense stricte de la liberté d'installation libérale.",
+          "quote": "« Défense stricte de la liberté d'installation libérale. »",
+          "sourceTitle": "Cahier thématique 2027 · Services publics · Santé",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Votes constants contre le conventionnement sélectif.",
+          "quote": "Constat parlementaire : Votes constants contre le conventionnement sélectif.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d2": {
+      "dilemmaId": "d2",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d2_o4",
+      "optionScores": {
+        "d2_o1": 0,
+        "d2_o2": 31,
+        "d2_o3": 47,
+        "d2_o4": 100
+      },
+      "promises": [
+        {
+          "summary": "Relance nucléaire massive et fin des subventions éoliennes.",
+          "quote": "« Relance nucléaire massive et fin des subventions éoliennes. »",
+          "sourceTitle": "Cahier thématique 2027 · Écologie · Nucléaire",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Votes pour le nucléaire et moratoires locaux sur l'éolien.",
+          "quote": "Constat parlementaire : Votes pour le nucléaire et moratoires locaux sur l'éolien.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d3": {
+      "dilemmaId": "d3",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d3_o4",
+      "optionScores": {
+        "d3_o1": 0,
+        "d3_o2": 30,
+        "d3_o3": 78,
+        "d3_o4": 100
+      },
+      "promises": [
+        {
+          "summary": "Trajectoire vers 65 ans pour garantir l'équilibre financier.",
+          "quote": "« Trajectoire vers 65 ans pour garantir l'équilibre financier. »",
+          "sourceTitle": "Cahier thématique 2027 · Fiscalité · Retraites",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Votes sénatoriaux favorables au recul progressif de l'âge légal.",
+          "quote": "Constat parlementaire : Votes sénatoriaux favorables au recul progressif de l'âge légal.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d4": {
+      "dilemmaId": "d4",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d4_o1",
+      "optionScores": {
+        "d4_o1": 100,
+        "d4_o2": 77,
+        "d4_o3": 40,
+        "d4_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Allègement des cotisations pour augmenter le salaire net.",
+          "quote": "« Allègement des cotisations pour augmenter le salaire net. »",
+          "sourceTitle": "Cahier thématique 2027 · Économie · Salaires",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Opposition aux hausses autoritaires du salaire minimum.",
+          "quote": "Constat parlementaire : Opposition aux hausses autoritaires du salaire minimum.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d5": {
+      "dilemmaId": "d5",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d5_o2",
+      "optionScores": {
+        "d5_o1": 77,
+        "d5_o2": 100,
+        "d5_o3": 40,
+        "d5_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Clauses miroirs agricoles mais ouverture pour l'industrie.",
+          "quote": "« Clauses miroirs agricoles mais ouverture pour l'industrie. »",
+          "sourceTitle": "Cahier thématique 2027 · Europe · Commerce",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Vote contre le CETA au Sénat sur fond de crise agricole.",
+          "quote": "Constat parlementaire : Vote contre le CETA au Sénat sur fond de crise agricole.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "nuanced",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d6": {
+      "dilemmaId": "d6",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d6_o1",
+      "optionScores": {
+        "d6_o1": 100,
+        "d6_o2": 37,
+        "d6_o3": 90,
+        "d6_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Défense du scrutin majoritaire garantissant des majorités stables.",
+          "quote": "« Défense du scrutin majoritaire garantissant des majorités stables. »",
+          "sourceTitle": "Cahier thématique 2027 · Institutions · Scrutin",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Rejet en commission des lois des textes proportionnalistes.",
+          "quote": "Constat parlementaire : Rejet en commission des lois des textes proportionnalistes.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d7": {
+      "dilemmaId": "d7",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d7_o1",
+      "optionScores": {
+        "d7_o1": 100,
+        "d7_o2": 69,
+        "d7_o3": 28,
+        "d7_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Ouverture accrue des soins aux cliniques privées conventionnées.",
+          "quote": "« Ouverture accrue des soins aux cliniques privées conventionnées. »",
+          "sourceTitle": "Cahier thématique 2027 · Services publics · Hôpital",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Soutien sénatorial aux revalorisations tarifaires du secteur privé.",
+          "quote": "Constat parlementaire : Soutien sénatorial aux revalorisations tarifaires du secteur privé.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d8": {
+      "dilemmaId": "d8",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d8_o1",
+      "optionScores": {
+        "d8_o1": 100,
+        "d8_o2": 74,
+        "d8_o3": 34,
+        "d8_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Suppression de l'interdiction locative au profit d'incitations fiscales.",
+          "quote": "« Suppression de l'interdiction locative au profit d'incitations fiscales. »",
+          "sourceTitle": "Cahier thématique 2027 · Écologie · Logement",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Propositions de loi levant le blocage des locations classées G.",
+          "quote": "Constat parlementaire : Propositions de loi levant le blocage des locations classées G.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d9": {
+      "dilemmaId": "d9",
+      "stanceStatus": "pending_program",
+      "primaryOptionId": null,
+      "optionScores": {},
+      "promises": [],
+      "practices": [],
+      "consistency": "no_parliamentary_record",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04",
+      "absenceNote": "Position non arrêtée pour 2027 sur « Répartition ou capitalisation des retraites »."
+    },
+    "d10": {
+      "dilemmaId": "d10",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d10_o1",
+      "optionScores": {
+        "d10_o1": 100,
+        "d10_o2": 77,
+        "d10_o3": 37,
+        "d10_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Baisse générale des impôts de production plutôt que subventions.",
+          "quote": "« Baisse générale des impôts de production plutôt que subventions. »",
+          "sourceTitle": "Cahier thématique 2027 · Économie · Entreprises",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Votes pour la baisse de la CVAE et simplification des normes.",
+          "quote": "Constat parlementaire : Votes pour la baisse de la CVAE et simplification des normes.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d11": {
+      "dilemmaId": "d11",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d11_o3",
+      "optionScores": {
+        "d11_o1": 0,
+        "d11_o2": 17,
+        "d11_o3": 100,
+        "d11_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Priorité à l'effort national vers 3 % du PIB au sein de l'OTAN.",
+          "quote": "« Priorité à l'effort national vers 3 % du PIB au sein de l'OTAN. »",
+          "sourceTitle": "Cahier thématique 2027 · Europe · Défense",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Votes pour augmenter les crédits souverains de la LPM.",
+          "quote": "Constat parlementaire : Votes pour augmenter les crédits souverains de la LPM.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d12": {
+      "dilemmaId": "d12",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d12_o1",
+      "optionScores": {
+        "d12_o1": 100,
+        "d12_o2": 66,
+        "d12_o3": 28,
+        "d12_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Maintien des outils constitutionnels de la Ve République.",
+          "quote": "« Maintien des outils constitutionnels de la Ve République. »",
+          "sourceTitle": "Cahier thématique 2027 · Institutions · Exécutif",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Refus d'abroger l'article 49.3 en commission.",
+          "quote": "Constat parlementaire : Refus d'abroger l'article 49.3 en commission.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d13": {
+      "dilemmaId": "d13",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d13_o4",
+      "optionScores": {
+        "d13_o1": 0,
+        "d13_o2": 26,
+        "d13_o3": 69,
+        "d13_o4": 100
+      },
+      "promises": [
+        {
+          "summary": "Défense de la liberté scolaire et soutien accru aux écoles libres.",
+          "quote": "« Défense de la liberté scolaire et soutien accru aux écoles libres. »",
+          "sourceTitle": "Cahier thématique 2027 · Services publics · École",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Propositions sénatoriales renforçant la liberté des établissements.",
+          "quote": "Constat parlementaire : Propositions sénatoriales renforçant la liberté des établissements.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d14": {
+      "dilemmaId": "d14",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d14_o4",
+      "optionScores": {
+        "d14_o1": 0,
+        "d14_o2": 28,
+        "d14_o3": 64,
+        "d14_o4": 100
+      },
+      "promises": [
+        {
+          "summary": "Fin des surtranspositions tout en affichant une transition locale.",
+          "quote": "« Fin des surtranspositions tout en affichant une transition locale. »",
+          "sourceTitle": "Cahier thématique 2027 · Écologie · Agriculture",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Votes récurrents pour réautoriser des molécules contestées.",
+          "quote": "Constat parlementaire : Votes récurrents pour réautoriser des molécules contestées.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "gap_detected",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d15": {
+      "dilemmaId": "d15",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d15_o4",
+      "optionScores": {
+        "d15_o1": 0,
+        "d15_o2": 26,
+        "d15_o3": 77,
+        "d15_o4": 100
+      },
+      "promises": [
+        {
+          "summary": "Suppression de l'IFI et hausse des abattements successoraux.",
+          "quote": "« Suppression de l'IFI et hausse des abattements successoraux. »",
+          "sourceTitle": "Cahier thématique 2027 · Fiscalité · Patrimoine",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Propositions de suppression de l'IFI et d'allègement des héritages.",
+          "quote": "Constat parlementaire : Propositions de suppression de l'IFI et d'allègement des héritages.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d16": {
+      "dilemmaId": "d16",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d16_o1",
+      "optionScores": {
+        "d16_o1": 100,
+        "d16_o2": 77,
+        "d16_o3": 40,
+        "d16_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Allocation plus courte et dégressive pour inciter à la reprise.",
+          "quote": "« Allocation plus courte et dégressive pour inciter à la reprise. »",
+          "sourceTitle": "Cahier thématique 2027 · Économie · Emploi",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Soutien aux mesures conditionnant le RSA et réduisant les droits.",
+          "quote": "Constat parlementaire : Soutien aux mesures conditionnant le RSA et réduisant les droits.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d17": {
+      "dilemmaId": "d17",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d17_o1",
+      "optionScores": {
+        "d17_o1": 100,
+        "d17_o2": 24,
+        "d17_o3": 6,
+        "d17_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Refus d'une nouvelle dette européenne mutualisée.",
+          "quote": "« Refus d'une nouvelle dette européenne mutualisée. »",
+          "sourceTitle": "Cahier thématique 2027 · Europe · Investissement",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Vote contre la création de nouvelles taxes et emprunts UE.",
+          "quote": "Constat parlementaire : Vote contre la création de nouvelles taxes et emprunts UE.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d18": {
+      "dilemmaId": "d18",
+      "stanceStatus": "pending_program",
+      "primaryOptionId": null,
+      "optionScores": {},
+      "promises": [],
+      "practices": [],
+      "consistency": "no_parliamentary_record",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04",
+      "absenceNote": "Position non arrêtée pour 2027 sur « Référendums et participation citoyenne »."
+    },
+    "d19": {
+      "dilemmaId": "d19",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d19_o2",
+      "optionScores": {
+        "d19_o1": 48,
+        "d19_o2": 100,
+        "d19_o3": 56,
+        "d19_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Accélération de l'ouverture à la concurrence sur les lignes régionales.",
+          "quote": "« Accélération de l'ouverture à la concurrence sur les lignes régionales. »",
+          "sourceTitle": "Cahier thématique 2027 · Services publics · Rail",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Attribution rapide des premiers lots TER privés en région.",
+          "quote": "Constat parlementaire : Attribution rapide des premiers lots TER privés en région.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d20": {
+      "dilemmaId": "d20",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d20_o1",
+      "optionScores": {
+        "d20_o1": 100,
+        "d20_o2": 63,
+        "d20_o3": 37,
+        "d20_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Suppression des ZFE pénalisant les actifs périurbains.",
+          "quote": "« Suppression des ZFE pénalisant les actifs périurbains. »",
+          "sourceTitle": "Cahier thématique 2027 · Écologie · ZFE",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Votes favorables à l'abrogation des ZFE.",
+          "quote": "Constat parlementaire : Votes favorables à l'abrogation des ZFE.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d21": {
+      "dilemmaId": "d21",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d21_o1",
+      "optionScores": {
+        "d21_o1": 100,
+        "d21_o2": 89,
+        "d21_o3": 31,
+        "d21_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Maintien du PFU et exonération pour l'investissement en PME.",
+          "quote": "« Maintien du PFU et exonération pour l'investissement en PME. »",
+          "sourceTitle": "Cahier thématique 2027 · Fiscalité · Capital",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Rejet de toute hausse d'imposition sur l'épargne financière.",
+          "quote": "Constat parlementaire : Rejet de toute hausse d'imposition sur l'épargne financière.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d22": {
+      "dilemmaId": "d22",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d22_o1",
+      "optionScores": {
+        "d22_o1": 100,
+        "d22_o2": 84,
+        "d22_o3": 51,
+        "d22_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Fin de l'encadrement des loyers qui freine la mise en location.",
+          "quote": "« Fin de l'encadrement des loyers qui freine la mise en location. »",
+          "sourceTitle": "Cahier thématique 2027 · Économie · Logement",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Votes contre la prolongation du plafonnement au Sénat.",
+          "quote": "Constat parlementaire : Votes contre la prolongation du plafonnement au Sénat.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d23": {
+      "dilemmaId": "d23",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d23_o2",
+      "optionScores": {
+        "d23_o1": 56,
+        "d23_o2": 100,
+        "d23_o3": 33,
+        "d23_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Critique du marché européen indexé sur le prix du gaz.",
+          "quote": "« Critique du marché européen indexé sur le prix du gaz. »",
+          "sourceTitle": "Cahier thématique 2027 · Europe · Électricité",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Vote du compromis européen de réforme électrique en plénière.",
+          "quote": "Constat parlementaire : Vote du compromis européen de réforme électrique en plénière.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "nuanced",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d24": {
+      "dilemmaId": "d24",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d24_o3",
+      "optionScores": {
+        "d24_o1": 0,
+        "d24_o2": 54,
+        "d24_o3": 100,
+        "d24_o4": 75
+      },
+      "promises": [
+        {
+          "summary": "Liberté locale des maires et régions sur le modèle sénatorial.",
+          "quote": "« Liberté locale des maires et régions sur le modèle sénatorial. »",
+          "sourceTitle": "Cahier thématique 2027 · Institutions · Territoires",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Votes sénatoriaux en faveur de la différenciation réglementaire.",
+          "quote": "Constat parlementaire : Votes sénatoriaux en faveur de la différenciation réglementaire.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d25": {
+      "dilemmaId": "d25",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d25_o3",
+      "optionScores": {
+        "d25_o1": 0,
+        "d25_o2": 50,
+        "d25_o3": 100,
+        "d25_o4": 80
+      },
+      "promises": [
+        {
+          "summary": "Peines planchers pour récidivistes et nouvelles places de prison.",
+          "quote": "« Peines planchers pour récidivistes et nouvelles places de prison. »",
+          "sourceTitle": "Cahier thématique 2027 · Services publics · Justice",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Dépôt de textes sénatoriaux rétablissant les peines minimales.",
+          "quote": "Constat parlementaire : Dépôt de textes sénatoriaux rétablissant les peines minimales.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d26": {
+      "dilemmaId": "d26",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d26_o3",
+      "optionScores": {
+        "d26_o1": 0,
+        "d26_o2": 57,
+        "d26_o3": 100,
+        "d26_o4": 67
+      },
+      "promises": [
+        {
+          "summary": "Report de l'échéance 2035 pour préserver la filière automobile.",
+          "quote": "« Report de l'échéance 2035 pour préserver la filière automobile. »",
+          "sourceTitle": "Cahier thématique 2027 · Écologie · Automobile",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Demande de révision de la clause 2035 au Parlement européen.",
+          "quote": "Constat parlementaire : Demande de révision de la clause 2035 au Parlement européen.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d27": {
+      "dilemmaId": "d27",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d27_o1",
+      "optionScores": {
+        "d27_o1": 100,
+        "d27_o2": 74,
+        "d27_o3": 33,
+        "d27_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Plan de 60 milliards d'économies sans aucune augmentation d'impôt.",
+          "quote": "« Plan de 60 milliards d'économies sans aucune augmentation d'impôt. »",
+          "sourceTitle": "Cahier thématique 2027 · Fiscalité · Budget",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Amendements d'économies tout en préservant les dotations locales.",
+          "quote": "Constat parlementaire : Amendements d'économies tout en préservant les dotations locales.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "nuanced",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d28": {
+      "dilemmaId": "d28",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d28_o4",
+      "optionScores": {
+        "d28_o1": 0,
+        "d28_o2": 58,
+        "d28_o3": 79,
+        "d28_o4": 100
+      },
+      "promises": [
+        {
+          "summary": "Assouplissement des 35 heures par accords d'entreprise vers 39h.",
+          "quote": "« Assouplissement des 35 heures par accords d'entreprise vers 39h. »",
+          "sourceTitle": "Cahier thématique 2027 · Économie · Travail",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Propositions sénatoriales supprimant les seuils rigides des 35h.",
+          "quote": "Constat parlementaire : Propositions sénatoriales supprimant les seuils rigides des 35h.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d29": {
+      "dilemmaId": "d29",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d29_o1",
+      "optionScores": {
+        "d29_o1": 100,
+        "d29_o2": 63,
+        "d29_o3": 70,
+        "d29_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Discipline budgétaire stricte et règle d'or constitutionnelle.",
+          "quote": "« Discipline budgétaire stricte et règle d'or constitutionnelle. »",
+          "sourceTitle": "Cahier thématique 2027 · Europe · Déficits",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Demande d'application rigoureuse des critères de Maastricht.",
+          "quote": "Constat parlementaire : Demande d'application rigoureuse des critères de Maastricht.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d30": {
+      "dilemmaId": "d30",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d30_o3",
+      "optionScores": {
+        "d30_o1": 0,
+        "d30_o2": 67,
+        "d30_o3": 100,
+        "d30_o4": 83
+      },
+      "promises": [
+        {
+          "summary": "Quotas migratoires annuels votés par le Parlement.",
+          "quote": "« Quotas migratoires annuels votés par le Parlement. »",
+          "sourceTitle": "Cahier thématique 2027 · Institutions · Immigration",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Durcissement sénatorial des délais d'accès aux aides sociales.",
+          "quote": "Constat parlementaire : Durcissement sénatorial des délais d'accès aux aides sociales.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    }
+  }
+}

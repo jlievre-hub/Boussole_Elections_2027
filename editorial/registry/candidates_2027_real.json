@@ -1,0 +1,393 @@
+[
+  {
+    "id": "nathalie-arthaud",
+    "slug": "nathalie-arthaud",
+    "name": "Nathalie Arthaud",
+    "shortName": "N. Arthaud",
+    "partyId": "lutte-ouvriere",
+    "candidacyStatus": "declared",
+    "statusLabel": "Candidature déclarée · En attente de programme 2027",
+    "tagline": "Porte-parole de Lutte ouvrière — registre pré-campagne en attente d'indexation programmatique.",
+    "officialProgramUrl": "https://www.lutte-ouvriere.org/",
+    "axes": {
+      "services": null,
+      "ecologie": null,
+      "fiscalite": null,
+      "economie": null,
+      "europe": null,
+      "institutions": null
+    },
+    "coverageStats": {
+      "positionedCount": 0,
+      "totalDilemmas": 30,
+      "withParliamentaryRecord": 0,
+      "gapDetectedCount": 0
+    },
+    "lastVerifiedAt": "2026-12-06"
+  },
+  {
+    "id": "jean-luc-melenchon",
+    "slug": "jean-luc-melenchon",
+    "name": "Jean-Luc Mélenchon",
+    "shortName": "J.-L. Mélenchon",
+    "partyId": "la-france-insoumise",
+    "candidacyStatus": "potential",
+    "statusLabel": "Candidature pressentie · En attente de programme 2027",
+    "tagline": "La France insoumise — registre pré-campagne prêt pour l'ingestion des livrets programmatiques.",
+    "officialProgramUrl": "https://lafranceinsoumise.fr/",
+    "axes": {
+      "services": null,
+      "ecologie": null,
+      "fiscalite": null,
+      "economie": null,
+      "europe": null,
+      "institutions": null
+    },
+    "coverageStats": {
+      "positionedCount": 0,
+      "totalDilemmas": 30,
+      "withParliamentaryRecord": 0,
+      "gapDetectedCount": 0
+    },
+    "lastVerifiedAt": "2026-12-06"
+  },
+  {
+    "id": "raphael-glucksmann",
+    "slug": "raphael-glucksmann",
+    "name": "Raphaël Glucksmann",
+    "shortName": "R. Glucksmann",
+    "partyId": "place-publique",
+    "supportingPartyIds": ["parti-socialiste"],
+    "candidacyStatus": "potential",
+    "statusLabel": "Candidature pressentie · En attente de programme 2027",
+    "tagline": "Place publique / PS — registre pré-campagne prêt pour les scrutins du Parlement européen et le programme 2027.",
+    "officialProgramUrl": "https://place-publique.eu/",
+    "axes": {
+      "services": null,
+      "ecologie": null,
+      "fiscalite": null,
+      "economie": null,
+      "europe": null,
+      "institutions": null
+    },
+    "coverageStats": {
+      "positionedCount": 0,
+      "totalDilemmas": 30,
+      "withParliamentaryRecord": 0,
+      "gapDetectedCount": 0
+    },
+    "lastVerifiedAt": "2026-12-06"
+  },
+  {
+    "id": "fabien-roussel",
+    "slug": "fabien-roussel",
+    "name": "Fabien Roussel",
+    "shortName": "F. Roussel",
+    "partyId": "parti-communiste-francais",
+    "candidacyStatus": "potential",
+    "statusLabel": "Candidature pressentie · En attente de programme 2027",
+    "tagline": "Parti communiste français — registre pré-campagne en attente d'indexation programmatique.",
+    "officialProgramUrl": "https://www.pcf.fr/",
+    "axes": {
+      "services": null,
+      "ecologie": null,
+      "fiscalite": null,
+      "economie": null,
+      "europe": null,
+      "institutions": null
+    },
+    "coverageStats": {
+      "positionedCount": 0,
+      "totalDilemmas": 30,
+      "withParliamentaryRecord": 0,
+      "gapDetectedCount": 0
+    },
+    "lastVerifiedAt": "2026-12-06"
+  },
+  {
+    "id": "delphine-batho",
+    "slug": "delphine-batho",
+    "name": "Delphine Batho",
+    "shortName": "D. Batho",
+    "partyId": "generation-ecologie",
+    "candidacyStatus": "declared",
+    "statusLabel": "Candidature déclarée · En attente de programme 2027",
+    "tagline": "Génération Écologie — registre pré-campagne prêt pour les scrutins de l'Assemblée nationale et le programme 2027.",
+    "officialProgramUrl": "https://generationecologie.fr/",
+    "axes": {
+      "services": null,
+      "ecologie": null,
+      "fiscalite": null,
+      "economie": null,
+      "europe": null,
+      "institutions": null
+    },
+    "coverageStats": {
+      "positionedCount": 0,
+      "totalDilemmas": 30,
+      "withParliamentaryRecord": 0,
+      "gapDetectedCount": 0
+    },
+    "lastVerifiedAt": "2026-12-06"
+  },
+  {
+    "id": "marine-tondelier",
+    "slug": "marine-tondelier",
+    "name": "Marine Tondelier",
+    "shortName": "M. Tondelier",
+    "partyId": "les-ecologistes",
+    "candidacyStatus": "primary",
+    "statusLabel": "Investiture / primaire · En attente de programme 2027",
+    "tagline": "Les Écologistes – EELV — registre pré-campagne en attente du programme officiel 2027.",
+    "officialProgramUrl": "https://lesecologistes.fr/",
+    "axes": {
+      "services": null,
+      "ecologie": null,
+      "fiscalite": null,
+      "economie": null,
+      "europe": null,
+      "institutions": null
+    },
+    "coverageStats": {
+      "positionedCount": 0,
+      "totalDilemmas": 30,
+      "withParliamentaryRecord": 0,
+      "gapDetectedCount": 0
+    },
+    "lastVerifiedAt": "2026-12-06"
+  },
+  {
+    "id": "edouard-philippe",
+    "slug": "edouard-philippe",
+    "name": "Édouard Philippe",
+    "shortName": "É. Philippe",
+    "partyId": "horizons",
+    "candidacyStatus": "declared",
+    "statusLabel": "Candidature déclarée · En attente de programme 2027",
+    "tagline": "Horizons — registre pré-campagne en attente d'indexation programmatique.",
+    "officialProgramUrl": "https://horizonsleparti.fr/",
+    "axes": {
+      "services": null,
+      "ecologie": null,
+      "fiscalite": null,
+      "economie": null,
+      "europe": null,
+      "institutions": null
+    },
+    "coverageStats": {
+      "positionedCount": 0,
+      "totalDilemmas": 30,
+      "withParliamentaryRecord": 0,
+      "gapDetectedCount": 0
+    },
+    "lastVerifiedAt": "2026-12-06"
+  },
+  {
+    "id": "gabriel-attal",
+    "slug": "gabriel-attal",
+    "name": "Gabriel Attal",
+    "shortName": "G. Attal",
+    "partyId": "renaissance",
+    "candidacyStatus": "potential",
+    "statusLabel": "Candidature pressentie · En attente de programme 2027",
+    "tagline": "Renaissance — registre pré-campagne prêt pour les scrutins de l'Assemblée nationale et le programme 2027.",
+    "officialProgramUrl": "https://parti-renaissance.fr/",
+    "axes": {
+      "services": null,
+      "ecologie": null,
+      "fiscalite": null,
+      "economie": null,
+      "europe": null,
+      "institutions": null
+    },
+    "coverageStats": {
+      "positionedCount": 0,
+      "totalDilemmas": 30,
+      "withParliamentaryRecord": 0,
+      "gapDetectedCount": 0
+    },
+    "lastVerifiedAt": "2026-12-06"
+  },
+  {
+    "id": "bruno-retailleau",
+    "slug": "bruno-retailleau",
+    "name": "Bruno Retailleau",
+    "shortName": "B. Retailleau",
+    "partyId": "les-republicains",
+    "candidacyStatus": "declared",
+    "statusLabel": "Candidature déclarée · En attente de programme 2027",
+    "tagline": "Les Républicains — registre pré-campagne prêt pour les scrutins du Sénat et le programme 2027.",
+    "officialProgramUrl": "https://republicains.fr/",
+    "axes": {
+      "services": null,
+      "ecologie": null,
+      "fiscalite": null,
+      "economie": null,
+      "europe": null,
+      "institutions": null
+    },
+    "coverageStats": {
+      "positionedCount": 0,
+      "totalDilemmas": 30,
+      "withParliamentaryRecord": 0,
+      "gapDetectedCount": 0
+    },
+    "lastVerifiedAt": "2026-12-06"
+  },
+  {
+    "id": "david-lisnard",
+    "slug": "david-lisnard",
+    "name": "David Lisnard",
+    "shortName": "D. Lisnard",
+    "partyId": "nouvelle-energie",
+    "candidacyStatus": "declared",
+    "statusLabel": "Candidature déclarée · En attente de programme 2027",
+    "tagline": "Nouvelle Énergie — registre pré-campagne en attente d'indexation programmatique.",
+    "officialProgramUrl": "https://www.nouvelle-energie.fr/",
+    "axes": {
+      "services": null,
+      "ecologie": null,
+      "fiscalite": null,
+      "economie": null,
+      "europe": null,
+      "institutions": null
+    },
+    "coverageStats": {
+      "positionedCount": 0,
+      "totalDilemmas": 30,
+      "withParliamentaryRecord": 0,
+      "gapDetectedCount": 0
+    },
+    "lastVerifiedAt": "2026-12-06"
+  },
+  {
+    "id": "dominique-de-villepin",
+    "slug": "dominique-de-villepin",
+    "name": "Dominique de Villepin",
+    "shortName": "D. de Villepin",
+    "partyId": "la-france-humaniste",
+    "candidacyStatus": "declared",
+    "statusLabel": "Candidature déclarée · En attente de programme 2027",
+    "tagline": "La France humaniste — registre pré-campagne en attente d'indexation programmatique.",
+    "officialProgramUrl": "https://www.lafrancehumaniste.fr/",
+    "axes": {
+      "services": null,
+      "ecologie": null,
+      "fiscalite": null,
+      "economie": null,
+      "europe": null,
+      "institutions": null
+    },
+    "coverageStats": {
+      "positionedCount": 0,
+      "totalDilemmas": 30,
+      "withParliamentaryRecord": 0,
+      "gapDetectedCount": 0
+    },
+    "lastVerifiedAt": "2026-12-06"
+  },
+  {
+    "id": "nicolas-dupont-aignan",
+    "slug": "nicolas-dupont-aignan",
+    "name": "Nicolas Dupont-Aignan",
+    "shortName": "N. Dupont-Aignan",
+    "partyId": "debout-la-france",
+    "candidacyStatus": "declared",
+    "statusLabel": "Candidature déclarée · En attente de programme 2027",
+    "tagline": "Debout la France — registre pré-campagne en attente d'indexation programmatique.",
+    "officialProgramUrl": "https://www.debout-la-france.fr/",
+    "axes": {
+      "services": null,
+      "ecologie": null,
+      "fiscalite": null,
+      "economie": null,
+      "europe": null,
+      "institutions": null
+    },
+    "coverageStats": {
+      "positionedCount": 0,
+      "totalDilemmas": 30,
+      "withParliamentaryRecord": 0,
+      "gapDetectedCount": 0
+    },
+    "lastVerifiedAt": "2026-12-06"
+  },
+  {
+    "id": "francois-asselineau",
+    "slug": "francois-asselineau",
+    "name": "François Asselineau",
+    "shortName": "F. Asselineau",
+    "partyId": "union-populaire-republicaine",
+    "candidacyStatus": "declared",
+    "statusLabel": "Candidature déclarée · En attente de programme 2027",
+    "tagline": "Union populaire républicaine — registre pré-campagne en attente d'indexation programmatique.",
+    "officialProgramUrl": "https://www.upr.fr/",
+    "axes": {
+      "services": null,
+      "ecologie": null,
+      "fiscalite": null,
+      "economie": null,
+      "europe": null,
+      "institutions": null
+    },
+    "coverageStats": {
+      "positionedCount": 0,
+      "totalDilemmas": 30,
+      "withParliamentaryRecord": 0,
+      "gapDetectedCount": 0
+    },
+    "lastVerifiedAt": "2026-12-06"
+  },
+  {
+    "id": "marine-le-pen",
+    "slug": "marine-le-pen",
+    "name": "Marine Le Pen",
+    "shortName": "M. Le Pen",
+    "partyId": "rassemblement-national",
+    "candidacyStatus": "potential",
+    "statusLabel": "Candidature pressentie · En attente de programme 2027",
+    "tagline": "Rassemblement national — registre pré-campagne prêt pour les scrutins de l'Assemblée nationale et le programme 2027.",
+    "officialProgramUrl": "https://rassemblementnational.fr/",
+    "axes": {
+      "services": null,
+      "ecologie": null,
+      "fiscalite": null,
+      "economie": null,
+      "europe": null,
+      "institutions": null
+    },
+    "coverageStats": {
+      "positionedCount": 0,
+      "totalDilemmas": 30,
+      "withParliamentaryRecord": 0,
+      "gapDetectedCount": 0
+    },
+    "lastVerifiedAt": "2026-12-06"
+  },
+  {
+    "id": "eric-zemmour",
+    "slug": "eric-zemmour",
+    "name": "Éric Zemmour",
+    "shortName": "É. Zemmour",
+    "partyId": "reconquete",
+    "candidacyStatus": "potential",
+    "statusLabel": "Candidature pressentie · En attente de programme 2027",
+    "tagline": "Reconquête — registre pré-campagne en attente d'indexation programmatique.",
+    "officialProgramUrl": "https://www.parti-reconquete.fr/",
+    "axes": {
+      "services": null,
+      "ecologie": null,
+      "fiscalite": null,
+      "economie": null,
+      "europe": null,
+      "institutions": null
+    },
+    "coverageStats": {
+      "positionedCount": 0,
+      "totalDilemmas": 30,
+      "withParliamentaryRecord": 0,
+      "gapDetectedCount": 0
+    },
+    "lastVerifiedAt": "2026-12-06"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d10",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d10_o1",
+  "optionScores": {
+    "d10_o1": 100,
+    "d10_o2": 77,
+    "d10_o3": 37,
+    "d10_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Baisse générale des impôts de production plutôt que subventions.",
+      "quote": "« Baisse générale des impôts de production plutôt que subventions. »",
+      "sourceTitle": "Cahier thématique 2027 · Économie · Entreprises",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Votes pour la baisse de la CVAE et simplification des normes.",
+      "quote": "Constat parlementaire : Votes pour la baisse de la CVAE et simplification des normes.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

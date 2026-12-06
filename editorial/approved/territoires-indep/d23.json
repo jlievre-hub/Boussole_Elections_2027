@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d23",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d23_o2",
+  "optionScores": {
+    "d23_o1": 56,
+    "d23_o2": 100,
+    "d23_o3": 33,
+    "d23_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Tarif réglementé universel fondé sur les coûts nationaux.",
+      "quote": "« Tarif réglementé universel fondé sur les coûts nationaux. »",
+      "sourceTitle": "Cahier thématique 2027 · Europe · Électricité",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Soutien au maintien des tarifs réglementés pour communes et PME.",
+      "quote": "Constat parlementaire : Soutien au maintien des tarifs réglementés pour communes et PME.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

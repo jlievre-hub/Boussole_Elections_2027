@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d22",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d22_o3",
+  "optionScores": {
+    "d22_o1": 5,
+    "d22_o2": 37,
+    "d22_o3": 100,
+    "d22_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Maintien du dispositif expérimental sur la base du volontariat local.",
+      "quote": "« Maintien du dispositif expérimental sur la base du volontariat local. »",
+      "sourceTitle": "Cahier thématique 2027 · Économie · Logement",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Prolongation de l'expérimentation pour les métropoles volontaires.",
+      "quote": "Constat parlementaire : Prolongation de l'expérimentation pour les métropoles volontaires.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

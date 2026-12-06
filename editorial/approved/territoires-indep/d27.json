@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d27",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d27_o2",
+  "optionScores": {
+    "d27_o1": 66,
+    "d27_o2": 100,
+    "d27_o3": 45,
+    "d27_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Supprimer les doublons d'administration sans ponctionner les maires.",
+      "quote": "« Supprimer les doublons d'administration sans ponctionner les maires. »",
+      "sourceTitle": "Cahier thématique 2027 · Fiscalité · Budget",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Opposition aux prélèvements sur les budgets communaux.",
+      "quote": "Constat parlementaire : Opposition aux prélèvements sur les budgets communaux.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

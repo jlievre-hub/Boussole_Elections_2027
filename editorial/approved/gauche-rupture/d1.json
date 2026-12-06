@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d1",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d1_o1",
+  "optionScores": {
+    "d1_o1": 100,
+    "d1_o2": 71,
+    "d1_o3": 43,
+    "d1_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Conventionnement sélectif dans les zones sur-dotées.",
+      "quote": "« Conventionnement sélectif dans les zones sur-dotées. »",
+      "sourceTitle": "Cahier thématique 2027 · Services publics · Santé",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Vote favorable à la régulation territoriale en PLFSS.",
+      "quote": "Constat parlementaire : Vote favorable à la régulation territoriale en PLFSS.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

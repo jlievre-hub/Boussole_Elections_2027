@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d14",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d14_o1",
+  "optionScores": {
+    "d14_o1": 100,
+    "d14_o2": 72,
+    "d14_o3": 36,
+    "d14_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Sortie rapide des pesticides dangereux et aide à la conversion.",
+      "quote": "« Sortie rapide des pesticides dangereux et aide à la conversion. »",
+      "sourceTitle": "Cahier thématique 2027 · Écologie · Agriculture",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Opposition aux dérogations de réautorisation de néonicotinoïdes.",
+      "quote": "Constat parlementaire : Opposition aux dérogations de réautorisation de néonicotinoïdes.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

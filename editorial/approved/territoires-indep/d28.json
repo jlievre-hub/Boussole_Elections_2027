@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d28",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d28_o2",
+  "optionScores": {
+    "d28_o1": 0,
+    "d28_o2": 100,
+    "d28_o3": 64,
+    "d28_o4": 27
+  },
+  "promises": [
+    {
+      "summary": "Souplesse sur la semaine de 4 jours et heures sup pour les PME.",
+      "quote": "« Souplesse sur la semaine de 4 jours et heures sup pour les PME. »",
+      "sourceTitle": "Cahier thématique 2027 · Économie · Travail",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Soutien aux accords d'entreprise adaptés aux contraintes locales.",
+      "quote": "Constat parlementaire : Soutien aux accords d'entreprise adaptés aux contraintes locales.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

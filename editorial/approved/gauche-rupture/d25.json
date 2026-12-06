@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d25",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d25_o1",
+  "optionScores": {
+    "d25_o1": 100,
+    "d25_o2": 58,
+    "d25_o3": 17,
+    "d25_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Réduction du recours à l'incarcération pour courtes peines.",
+      "quote": "« Réduction du recours à l'incarcération pour courtes peines. »",
+      "sourceTitle": "Cahier thématique 2027 · Services publics · Justice",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Soutien aux budgets greffiers mais réserves sur les textes pénaux.",
+      "quote": "Constat parlementaire : Soutien aux budgets greffiers mais réserves sur les textes pénaux.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "nuanced",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

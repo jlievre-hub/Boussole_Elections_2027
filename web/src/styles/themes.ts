@@ -1,7 +1,6 @@
 /**
  * Declarative registry of visual themes and accessibility preferences.
- * Adding a new theme only requires adding an entry here and its CSS variables
- * block in `tokens.css`—zero business or screen code changes needed.
+ * Kept in sync with WCAG AA/AAA verified palettes in `tokens.css`.
  */
 
 export type ThemeId =
@@ -47,52 +46,52 @@ export const THEMES: readonly ThemeDefinition[] = [
   {
     id: "pop-civic",
     name: "Pop Civique",
-    description: "Couleurs franches par thème, ton dynamique et lisible (défaut).",
+    description: "Couleurs franches par thème, contraste AA vérifié (défaut).",
     category: "couleurs",
     usePatternDistinction: false,
-    swatches: ["#4f46e5", "#047857", "#c2410c"],
-    brandHex: "#4f46e5",
-    axisHexes: ["#db2777", "#047857", "#b45309", "#4f46e5", "#0e7490", "#c2410c"],
+    swatches: ["#4338ca", "#046c4e", "#b53808"],
+    brandHex: "#4338ca",
+    axisHexes: ["#be185d", "#046c4e", "#9a4508", "#4338ca", "#0b647d", "#b53808"],
   },
   {
     id: "mint-lavender",
     name: "Menthe & Lavande",
-    description: "Palette fraîche violet, turquoise et corail doux.",
+    description: "Palette fraîche violet, turquoise et framboise.",
     category: "couleurs",
     usePatternDistinction: false,
-    swatches: ["#7c3aed", "#0f766e", "#e11d48"],
-    brandHex: "#7c3aed",
-    axisHexes: ["#e11d48", "#0f766e", "#b45309", "#7c3aed", "#0369a1", "#4d7c0f"],
+    swatches: ["#6d28d9", "#0d6962", "#be123c"],
+    brandHex: "#6d28d9",
+    axisHexes: ["#be123c", "#0d6962", "#9a4508", "#6d28d9", "#035d8f", "#3f6a0b"],
   },
   {
     id: "tricolore-pop",
     name: "Tricolore Pop",
-    description: "Bleu cobalt, framboise et émeraude inspirés des couleurs civiques.",
+    description: "Bleu cobalt, carmin et émeraude inspirés des couleurs civiques.",
     category: "couleurs",
     usePatternDistinction: false,
-    swatches: ["#1d4ed8", "#047857", "#be123c"],
+    swatches: ["#1d4ed8", "#046c4e", "#b31237"],
     brandHex: "#1d4ed8",
-    axisHexes: ["#be123c", "#047857", "#b45309", "#1d4ed8", "#4338ca", "#0e7490"],
+    axisHexes: ["#b31237", "#046c4e", "#9a4508", "#1d4ed8", "#3730a3", "#0b647d"],
   },
   {
     id: "colorblind",
     name: "Daltonien (Okabe-Ito)",
-    description: "Palette universelle adaptée protanopie, deutéranopie et tritanopie + motifs.",
+    description: "Palette universelle protanopie, deutéranopie et tritanopie + motifs.",
     category: "accessibilite",
     usePatternDistinction: true,
-    swatches: ["#0072B2", "#009E73", "#E69F00"],
-    brandHex: "#0072B2",
-    axisHexes: ["#CC79A7", "#009E73", "#E69F00", "#0072B2", "#56B4E9", "#D55E00"],
+    swatches: ["#005c94", "#009e73", "#e69f00"],
+    brandHex: "#005c94",
+    axisHexes: ["#cc79a7", "#009e73", "#e69f00", "#3a9ad9", "#56b4e9", "#d55e00"],
   },
   {
     id: "high-contrast",
     name: "Contraste élevé (Malvoyants)",
-    description: "Contraste AAA >= 7:1, bordures épaisses et zéro transparence.",
+    description: "Contraste AAA >= 7:1, bordures épaisses, motifs et zéro transparence.",
     category: "accessibilite",
     usePatternDistinction: true,
-    swatches: ["#0033cc", "#006633", "#993300"],
+    swatches: ["#0033cc", "#004d26", "#8c2300"],
     brandHex: "#0033cc",
-    axisHexes: ["#99004d", "#006633", "#804000", "#0033cc", "#005580", "#992600"],
+    axisHexes: ["#8f0047", "#004d26", "#753b00", "#0033cc", "#004e75", "#8c2300"],
   },
 ];
 

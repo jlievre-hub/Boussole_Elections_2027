@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d30",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d30_o3",
+  "optionScores": {
+    "d30_o1": 0,
+    "d30_o2": 67,
+    "d30_o3": 100,
+    "d30_o4": 83
+  },
+  "promises": [
+    {
+      "summary": "Quotas migratoires annuels votés par le Parlement.",
+      "quote": "« Quotas migratoires annuels votés par le Parlement. »",
+      "sourceTitle": "Cahier thématique 2027 · Institutions · Immigration",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Durcissement sénatorial des délais d'accès aux aides sociales.",
+      "quote": "Constat parlementaire : Durcissement sénatorial des délais d'accès aux aides sociales.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

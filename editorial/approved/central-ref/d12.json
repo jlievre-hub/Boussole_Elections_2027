@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d12",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d12_o2",
+  "optionScores": {
+    "d12_o1": 48,
+    "d12_o2": 100,
+    "d12_o3": 43,
+    "d12_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Usage encadré du 49.3 réservé au blocage budgétaire.",
+      "quote": "« Usage encadré du 49.3 réservé au blocage budgétaire. »",
+      "sourceTitle": "Cahier thématique 2027 · Institutions · Exécutif",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Recours répété au 49.3 sur les lois de finances.",
+      "quote": "Constat parlementaire : Recours répété au 49.3 sur les lois de finances.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

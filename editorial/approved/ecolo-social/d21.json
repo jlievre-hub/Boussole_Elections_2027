@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d21",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d21_o3",
+  "optionScores": {
+    "d21_o1": 0,
+    "d21_o2": 17,
+    "d21_o3": 100,
+    "d21_o4": 54
+  },
+  "promises": [
+    {
+      "summary": "Relèvement de la fiscalité sur les dividendes non réinvestis.",
+      "quote": "« Relèvement de la fiscalité sur les dividendes non réinvestis. »",
+      "sourceTitle": "Cahier thématique 2027 · Fiscalité · Capital",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Amendements PLF augmentant le taux du PFU sur hauts dividendes.",
+      "quote": "Constat parlementaire : Amendements PLF augmentant le taux du PFU sur hauts dividendes.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}
