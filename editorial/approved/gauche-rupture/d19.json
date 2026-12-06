@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d19",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d19_o4",
+  "optionScores": {
+    "d19_o1": 0,
+    "d19_o2": 34,
+    "d19_o3": 63,
+    "d19_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Réunification de la SNCF en monopole public intégral.",
+      "quote": "« Réunification de la SNCF en monopole public intégral. »",
+      "sourceTitle": "Cahier thématique 2027 · Services publics · Rail",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Votes contre tous les décrets d'ouverture à la concurrence.",
+      "quote": "Constat parlementaire : Votes contre tous les décrets d'ouverture à la concurrence.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

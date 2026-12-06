@@ -1,0 +1,65 @@
+name: "Proposer une source officielle"
+description: "Soumettre un programme officiel, un scrutin parlementaire (2022–2027) ou une déclaration vérifiée pour enrichir une fiche candidat."
+title: "[Source] Proposition — "
+labels:
+  - "données"
+  - "source-officielle"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Utilisez ce formulaire pour proposer une nouvelle source primaire conforme à la hiérarchie des sources de [METHODOLOGY.md](https://github.com/jlievre-hub/Boussole_Elections_2027/blob/main/METHODOLOGY.md).
+  - type: input
+    id: candidateName
+    attributes:
+      label: "Candidat·e ou parti concerné"
+      placeholder: "Nom complet ou acronyme du parti"
+    validations:
+      required: true
+  - type: dropdown
+    id: sourceType
+    attributes:
+      label: "Nature de la source"
+      options:
+        - "program (Programme officiel déposé / livret thématique)"
+        - "vote (Scrutin public Assemblée nationale / Sénat / Parlement européen 2022–2027)"
+        - "bill (Proposition ou projet de loi déposé / amendement)"
+        - "interview (Entretien ou discours intégral retranscrit)"
+        - "official_response (Communiqué officiel de campagne)"
+    validations:
+      required: true
+  - type: input
+    id: sourceDate
+    attributes:
+      label: "Date de publication ou du scrutin (AAAA-MM-JJ)"
+      placeholder: "2026-11-15"
+    validations:
+      required: true
+  - type: input
+    id: sourceUrl
+    attributes:
+      label: "URL officielle (https://)"
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: input
+    id: archiveUrl
+    attributes:
+      label: "URL d'archive pérenne (Wayback Machine, optionnel)"
+      placeholder: "https://web.archive.org/web/..."
+    validations:
+      required: false
+  - type: input
+    id: dilemmaIds
+    attributes:
+      label: "Situations / Thèmes concernés"
+      placeholder: "ex. d3, d12 ou Services publics"
+    validations:
+      required: false
+  - type: textarea
+    id: verbatimQuote
+    attributes:
+      label: "Extrait verbatim ou référence de scrutin"
+      description: "Copiez la citation exacte (ou le numéro de scrutin AN/Sénat/PE) permettant l'audit."
+    validations:
+      required: true

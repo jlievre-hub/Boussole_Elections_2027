@@ -1,0 +1,2143 @@
+{
+  "schemaVersion": "2",
+  "version": "2027.0-pilot.1",
+  "entries": {
+    "gauche-rupture": {
+      "d1": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d1_o1",
+        "optionScores": {
+          "d1_o1": 100,
+          "d1_o2": 71,
+          "d1_o3": 43,
+          "d1_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d2": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d2_o1",
+        "optionScores": {
+          "d2_o1": 100,
+          "d2_o2": 69,
+          "d2_o3": 53,
+          "d2_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d3": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d3_o1",
+        "optionScores": {
+          "d3_o1": 100,
+          "d3_o2": 70,
+          "d3_o3": 22,
+          "d3_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d4": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d4_o4",
+        "optionScores": {
+          "d4_o1": 0,
+          "d4_o2": 23,
+          "d4_o3": 60,
+          "d4_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d5": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d5_o3",
+        "optionScores": {
+          "d5_o1": 0,
+          "d5_o2": 28,
+          "d5_o3": 100,
+          "d5_o4": 52
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d6": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d6_o4",
+        "optionScores": {
+          "d6_o1": 0,
+          "d6_o2": 63,
+          "d6_o3": 10,
+          "d6_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d7": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d7_o4",
+        "optionScores": {
+          "d7_o1": 0,
+          "d7_o2": 31,
+          "d7_o3": 72,
+          "d7_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d8": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d8_o4",
+        "optionScores": {
+          "d8_o1": 0,
+          "d8_o2": 26,
+          "d8_o3": 66,
+          "d8_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d9": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d9_o4",
+        "optionScores": {
+          "d9_o1": 0,
+          "d9_o2": 24,
+          "d9_o3": 49,
+          "d9_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d10": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d10_o4",
+        "optionScores": {
+          "d10_o1": 0,
+          "d10_o2": 23,
+          "d10_o3": 63,
+          "d10_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d11": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d11_o1",
+        "optionScores": {
+          "d11_o1": 100,
+          "d11_o2": 92,
+          "d11_o3": 50,
+          "d11_o4": 0
+        },
+        "consistency": "gap_detected",
+        "confidence": "medium"
+      },
+      "d12": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d12_o4",
+        "optionScores": {
+          "d12_o1": 0,
+          "d12_o2": 34,
+          "d12_o3": 72,
+          "d12_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d13": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d13_o1",
+        "optionScores": {
+          "d13_o1": 100,
+          "d13_o2": 74,
+          "d13_o3": 31,
+          "d13_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d14": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d14_o1",
+        "optionScores": {
+          "d14_o1": 100,
+          "d14_o2": 72,
+          "d14_o3": 36,
+          "d14_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d15": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d15_o1",
+        "optionScores": {
+          "d15_o1": 100,
+          "d15_o2": 74,
+          "d15_o3": 23,
+          "d15_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d16": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d16_o4",
+        "optionScores": {
+          "d16_o1": 0,
+          "d16_o2": 23,
+          "d16_o3": 60,
+          "d16_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d17": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d17_o3",
+        "optionScores": {
+          "d17_o1": 0,
+          "d17_o2": 81,
+          "d17_o3": 100,
+          "d17_o4": 94
+        },
+        "consistency": "gap_detected",
+        "confidence": "medium"
+      },
+      "d18": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d18_o4",
+        "optionScores": {
+          "d18_o1": 29,
+          "d18_o2": 0,
+          "d18_o3": 74,
+          "d18_o4": 100
+        },
+        "consistency": "nuanced",
+        "confidence": "medium"
+      },
+      "d19": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d19_o4",
+        "optionScores": {
+          "d19_o1": 0,
+          "d19_o2": 34,
+          "d19_o3": 63,
+          "d19_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d20": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d20_o4",
+        "optionScores": {
+          "d20_o1": 0,
+          "d20_o2": 37,
+          "d20_o3": 63,
+          "d20_o4": 100
+        },
+        "consistency": "nuanced",
+        "confidence": "medium"
+      },
+      "d21": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d21_o4",
+        "optionScores": {
+          "d21_o1": 0,
+          "d21_o2": 11,
+          "d21_o3": 69,
+          "d21_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d22": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d22_o4",
+        "optionScores": {
+          "d22_o1": 0,
+          "d22_o2": 16,
+          "d22_o3": 49,
+          "d22_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d23": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d23_o1",
+        "optionScores": {
+          "d23_o1": 100,
+          "d23_o2": 69,
+          "d23_o3": 23,
+          "d23_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d24": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d24_o2",
+        "optionScores": {
+          "d24_o1": 24,
+          "d24_o2": 100,
+          "d24_o3": 35,
+          "d24_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d25": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d25_o1",
+        "optionScores": {
+          "d25_o1": 100,
+          "d25_o2": 58,
+          "d25_o3": 17,
+          "d25_o4": 0
+        },
+        "consistency": "nuanced",
+        "confidence": "medium"
+      },
+      "d26": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d26_o1",
+        "optionScores": {
+          "d26_o1": 100,
+          "d26_o2": 57,
+          "d26_o3": 25,
+          "d26_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d27": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d27_o4",
+        "optionScores": {
+          "d27_o1": 0,
+          "d27_o2": 26,
+          "d27_o3": 67,
+          "d27_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d28": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d28_o1",
+        "optionScores": {
+          "d28_o1": 100,
+          "d28_o2": 42,
+          "d28_o3": 21,
+          "d28_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d29": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d29_o4",
+        "optionScores": {
+          "d29_o1": 27,
+          "d29_o2": 0,
+          "d29_o3": 5,
+          "d29_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d30": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d30_o1",
+        "optionScores": {
+          "d30_o1": 100,
+          "d30_o2": 43,
+          "d30_o3": 14,
+          "d30_o4": 0
+        },
+        "consistency": "nuanced",
+        "confidence": "medium"
+      }
+    },
+    "ecolo-social": {
+      "d1": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d1_o1",
+        "optionScores": {
+          "d1_o1": 100,
+          "d1_o2": 71,
+          "d1_o3": 43,
+          "d1_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d2": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d2_o1",
+        "optionScores": {
+          "d2_o1": 100,
+          "d2_o2": 69,
+          "d2_o3": 53,
+          "d2_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d3": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d3_o2",
+        "optionScores": {
+          "d3_o1": 58,
+          "d3_o2": 100,
+          "d3_o3": 31,
+          "d3_o4": 0
+        },
+        "consistency": "nuanced",
+        "confidence": "medium"
+      },
+      "d4": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d4_o3",
+        "optionScores": {
+          "d4_o1": 0,
+          "d4_o2": 38,
+          "d4_o3": 100,
+          "d4_o4": 33
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d5": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d5_o2",
+        "optionScores": {
+          "d5_o1": 77,
+          "d5_o2": 100,
+          "d5_o3": 40,
+          "d5_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d6": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d6_o4",
+        "optionScores": {
+          "d6_o1": 0,
+          "d6_o2": 63,
+          "d6_o3": 10,
+          "d6_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d7": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d7_o3",
+        "optionScores": {
+          "d7_o1": 0,
+          "d7_o2": 42,
+          "d7_o3": 100,
+          "d7_o4": 62
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d8": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d8_o4",
+        "optionScores": {
+          "d8_o1": 0,
+          "d8_o2": 26,
+          "d8_o3": 66,
+          "d8_o4": 100
+        },
+        "consistency": "nuanced",
+        "confidence": "medium"
+      },
+      "d9": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d9_o4",
+        "optionScores": {
+          "d9_o1": 0,
+          "d9_o2": 24,
+          "d9_o3": 49,
+          "d9_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d10": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d10_o4",
+        "optionScores": {
+          "d10_o1": 0,
+          "d10_o2": 23,
+          "d10_o3": 63,
+          "d10_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d11": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d11_o4",
+        "optionScores": {
+          "d11_o1": 0,
+          "d11_o2": 8,
+          "d11_o3": 50,
+          "d11_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d12": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d12_o4",
+        "optionScores": {
+          "d12_o1": 0,
+          "d12_o2": 34,
+          "d12_o3": 72,
+          "d12_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d13": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d13_o2",
+        "optionScores": {
+          "d13_o1": 65,
+          "d13_o2": 100,
+          "d13_o3": 42,
+          "d13_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d14": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d14_o2",
+        "optionScores": {
+          "d14_o1": 61,
+          "d14_o2": 100,
+          "d14_o3": 50,
+          "d14_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d15": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d15_o2",
+        "optionScores": {
+          "d15_o1": 66,
+          "d15_o2": 100,
+          "d15_o3": 31,
+          "d15_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d16": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d16_o4",
+        "optionScores": {
+          "d16_o1": 0,
+          "d16_o2": 23,
+          "d16_o3": 60,
+          "d16_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d17": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d17_o4",
+        "optionScores": {
+          "d17_o1": 0,
+          "d17_o2": 76,
+          "d17_o3": 94,
+          "d17_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d18": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d18_o3",
+        "optionScores": {
+          "d18_o1": 40,
+          "d18_o2": 0,
+          "d18_o3": 100,
+          "d18_o4": 64
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d19": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d19_o3",
+        "optionScores": {
+          "d19_o1": 0,
+          "d19_o2": 54,
+          "d19_o3": 100,
+          "d19_o4": 42
+        },
+        "consistency": "gap_detected",
+        "confidence": "medium"
+      },
+      "d20": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d20_o4",
+        "optionScores": {
+          "d20_o1": 0,
+          "d20_o2": 37,
+          "d20_o3": 63,
+          "d20_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d21": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d21_o3",
+        "optionScores": {
+          "d21_o1": 0,
+          "d21_o2": 17,
+          "d21_o3": 100,
+          "d21_o4": 54
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d22": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d22_o4",
+        "optionScores": {
+          "d22_o1": 0,
+          "d22_o2": 16,
+          "d22_o3": 49,
+          "d22_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d23": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d23_o3",
+        "optionScores": {
+          "d23_o1": 0,
+          "d23_o2": 40,
+          "d23_o3": 100,
+          "d23_o4": 70
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d24": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d24_o3",
+        "optionScores": {
+          "d24_o1": 0,
+          "d24_o2": 54,
+          "d24_o3": 100,
+          "d24_o4": 75
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d25": {
+        "stanceStatus": "pending_program",
+        "primaryOptionId": null,
+        "optionScores": {},
+        "consistency": "no_parliamentary_record",
+        "confidence": "medium"
+      },
+      "d26": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d26_o1",
+        "optionScores": {
+          "d26_o1": 100,
+          "d26_o2": 57,
+          "d26_o3": 25,
+          "d26_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d27": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d27_o3",
+        "optionScores": {
+          "d27_o1": 0,
+          "d27_o2": 38,
+          "d27_o3": 100,
+          "d27_o4": 50
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d28": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d28_o2",
+        "optionScores": {
+          "d28_o1": 0,
+          "d28_o2": 100,
+          "d28_o3": 64,
+          "d28_o4": 27
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d29": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d29_o3",
+        "optionScores": {
+          "d29_o1": 77,
+          "d29_o2": 94,
+          "d29_o3": 100,
+          "d29_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d30": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d30_o1",
+        "optionScores": {
+          "d30_o1": 100,
+          "d30_o2": 43,
+          "d30_o3": 14,
+          "d30_o4": 0
+        },
+        "consistency": "nuanced",
+        "confidence": "medium"
+      }
+    },
+    "central-ref": {
+      "d1": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d1_o3",
+        "optionScores": {
+          "d1_o1": 0,
+          "d1_o2": 50,
+          "d1_o3": 100,
+          "d1_o4": 25
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d2": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d2_o3",
+        "optionScores": {
+          "d2_o1": 12,
+          "d2_o2": 71,
+          "d2_o3": 100,
+          "d2_o4": 0
+        },
+        "consistency": "gap_detected",
+        "confidence": "medium"
+      },
+      "d3": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d3_o3",
+        "optionScores": {
+          "d3_o1": 0,
+          "d3_o2": 38,
+          "d3_o3": 100,
+          "d3_o4": 72
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d4": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d4_o2",
+        "optionScores": {
+          "d4_o1": 70,
+          "d4_o2": 100,
+          "d4_o3": 52,
+          "d4_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d5": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d5_o2",
+        "optionScores": {
+          "d5_o1": 77,
+          "d5_o2": 100,
+          "d5_o3": 40,
+          "d5_o4": 0
+        },
+        "consistency": "nuanced",
+        "confidence": "medium"
+      },
+      "d6": {
+        "stanceStatus": "pending_program",
+        "primaryOptionId": null,
+        "optionScores": {},
+        "consistency": "no_parliamentary_record",
+        "confidence": "medium"
+      },
+      "d7": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d7_o2",
+        "optionScores": {
+          "d7_o1": 56,
+          "d7_o2": 100,
+          "d7_o3": 40,
+          "d7_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d8": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d8_o3",
+        "optionScores": {
+          "d8_o1": 0,
+          "d8_o2": 39,
+          "d8_o3": 100,
+          "d8_o4": 48
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d9": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d9_o2",
+        "optionScores": {
+          "d9_o1": 68,
+          "d9_o2": 100,
+          "d9_o3": 68,
+          "d9_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d10": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d10_o2",
+        "optionScores": {
+          "d10_o1": 70,
+          "d10_o2": 100,
+          "d10_o3": 48,
+          "d10_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d11": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d11_o4",
+        "optionScores": {
+          "d11_o1": 0,
+          "d11_o2": 8,
+          "d11_o3": 50,
+          "d11_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d12": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d12_o2",
+        "optionScores": {
+          "d12_o1": 48,
+          "d12_o2": 100,
+          "d12_o3": 43,
+          "d12_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d13": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d13_o3",
+        "optionScores": {
+          "d13_o1": 0,
+          "d13_o2": 38,
+          "d13_o3": 100,
+          "d13_o4": 54
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d14": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d14_o3",
+        "optionScores": {
+          "d14_o1": 0,
+          "d14_o2": 44,
+          "d14_o3": 100,
+          "d14_o4": 44
+        },
+        "consistency": "nuanced",
+        "confidence": "medium"
+      },
+      "d15": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d15_o3",
+        "optionScores": {
+          "d15_o1": 0,
+          "d15_o2": 33,
+          "d15_o3": 100,
+          "d15_o4": 70
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d16": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d16_o2",
+        "optionScores": {
+          "d16_o1": 70,
+          "d16_o2": 100,
+          "d16_o3": 52,
+          "d16_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d17": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d17_o3",
+        "optionScores": {
+          "d17_o1": 0,
+          "d17_o2": 81,
+          "d17_o3": 100,
+          "d17_o4": 94
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d18": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d18_o1",
+        "optionScores": {
+          "d18_o1": 100,
+          "d18_o2": 58,
+          "d18_o3": 38,
+          "d18_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d19": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d19_o2",
+        "optionScores": {
+          "d19_o1": 48,
+          "d19_o2": 100,
+          "d19_o3": 56,
+          "d19_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d20": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d20_o3",
+        "optionScores": {
+          "d20_o1": 0,
+          "d20_o2": 58,
+          "d20_o3": 100,
+          "d20_o4": 42
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d21": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d21_o2",
+        "optionScores": {
+          "d21_o1": 87,
+          "d21_o2": 100,
+          "d21_o3": 35,
+          "d21_o4": 0
+        },
+        "consistency": "nuanced",
+        "confidence": "medium"
+      },
+      "d22": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d22_o3",
+        "optionScores": {
+          "d22_o1": 5,
+          "d22_o2": 37,
+          "d22_o3": 100,
+          "d22_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d23": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d23_o4",
+        "optionScores": {
+          "d23_o1": 0,
+          "d23_o2": 31,
+          "d23_o3": 77,
+          "d23_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d24": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d24_o2",
+        "optionScores": {
+          "d24_o1": 24,
+          "d24_o2": 100,
+          "d24_o3": 35,
+          "d24_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d25": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d25_o2",
+        "optionScores": {
+          "d25_o1": 29,
+          "d25_o2": 100,
+          "d25_o3": 29,
+          "d25_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d26": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d26_o2",
+        "optionScores": {
+          "d26_o1": 26,
+          "d26_o2": 100,
+          "d26_o3": 43,
+          "d26_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d27": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d27_o2",
+        "optionScores": {
+          "d27_o1": 66,
+          "d27_o2": 100,
+          "d27_o3": 45,
+          "d27_o4": 0
+        },
+        "consistency": "gap_detected",
+        "confidence": "medium"
+      },
+      "d28": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d28_o3",
+        "optionScores": {
+          "d28_o1": 0,
+          "d28_o2": 73,
+          "d28_o3": 100,
+          "d28_o4": 73
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d29": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d29_o2",
+        "optionScores": {
+          "d29_o1": 73,
+          "d29_o2": 100,
+          "d29_o3": 95,
+          "d29_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d30": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d30_o2",
+        "optionScores": {
+          "d30_o1": 0,
+          "d30_o2": 100,
+          "d30_o3": 50,
+          "d30_o4": 25
+        },
+        "consistency": "nuanced",
+        "confidence": "medium"
+      }
+    },
+    "droite-rep": {
+      "d1": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d1_o4",
+        "optionScores": {
+          "d1_o1": 0,
+          "d1_o2": 29,
+          "d1_o3": 57,
+          "d1_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d2": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d2_o4",
+        "optionScores": {
+          "d2_o1": 0,
+          "d2_o2": 31,
+          "d2_o3": 47,
+          "d2_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d3": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d3_o4",
+        "optionScores": {
+          "d3_o1": 0,
+          "d3_o2": 30,
+          "d3_o3": 78,
+          "d3_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d4": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d4_o1",
+        "optionScores": {
+          "d4_o1": 100,
+          "d4_o2": 77,
+          "d4_o3": 40,
+          "d4_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d5": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d5_o2",
+        "optionScores": {
+          "d5_o1": 77,
+          "d5_o2": 100,
+          "d5_o3": 40,
+          "d5_o4": 0
+        },
+        "consistency": "nuanced",
+        "confidence": "medium"
+      },
+      "d6": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d6_o1",
+        "optionScores": {
+          "d6_o1": 100,
+          "d6_o2": 37,
+          "d6_o3": 90,
+          "d6_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d7": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d7_o1",
+        "optionScores": {
+          "d7_o1": 100,
+          "d7_o2": 69,
+          "d7_o3": 28,
+          "d7_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d8": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d8_o1",
+        "optionScores": {
+          "d8_o1": 100,
+          "d8_o2": 74,
+          "d8_o3": 34,
+          "d8_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d9": {
+        "stanceStatus": "pending_program",
+        "primaryOptionId": null,
+        "optionScores": {},
+        "consistency": "no_parliamentary_record",
+        "confidence": "medium"
+      },
+      "d10": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d10_o1",
+        "optionScores": {
+          "d10_o1": 100,
+          "d10_o2": 77,
+          "d10_o3": 37,
+          "d10_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d11": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d11_o3",
+        "optionScores": {
+          "d11_o1": 0,
+          "d11_o2": 17,
+          "d11_o3": 100,
+          "d11_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d12": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d12_o1",
+        "optionScores": {
+          "d12_o1": 100,
+          "d12_o2": 66,
+          "d12_o3": 28,
+          "d12_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d13": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d13_o4",
+        "optionScores": {
+          "d13_o1": 0,
+          "d13_o2": 26,
+          "d13_o3": 69,
+          "d13_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d14": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d14_o4",
+        "optionScores": {
+          "d14_o1": 0,
+          "d14_o2": 28,
+          "d14_o3": 64,
+          "d14_o4": 100
+        },
+        "consistency": "gap_detected",
+        "confidence": "medium"
+      },
+      "d15": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d15_o4",
+        "optionScores": {
+          "d15_o1": 0,
+          "d15_o2": 26,
+          "d15_o3": 77,
+          "d15_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d16": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d16_o1",
+        "optionScores": {
+          "d16_o1": 100,
+          "d16_o2": 77,
+          "d16_o3": 40,
+          "d16_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d17": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d17_o1",
+        "optionScores": {
+          "d17_o1": 100,
+          "d17_o2": 24,
+          "d17_o3": 6,
+          "d17_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d18": {
+        "stanceStatus": "pending_program",
+        "primaryOptionId": null,
+        "optionScores": {},
+        "consistency": "no_parliamentary_record",
+        "confidence": "medium"
+      },
+      "d19": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d19_o2",
+        "optionScores": {
+          "d19_o1": 48,
+          "d19_o2": 100,
+          "d19_o3": 56,
+          "d19_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d20": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d20_o1",
+        "optionScores": {
+          "d20_o1": 100,
+          "d20_o2": 63,
+          "d20_o3": 37,
+          "d20_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d21": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d21_o1",
+        "optionScores": {
+          "d21_o1": 100,
+          "d21_o2": 89,
+          "d21_o3": 31,
+          "d21_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d22": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d22_o1",
+        "optionScores": {
+          "d22_o1": 100,
+          "d22_o2": 84,
+          "d22_o3": 51,
+          "d22_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d23": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d23_o2",
+        "optionScores": {
+          "d23_o1": 56,
+          "d23_o2": 100,
+          "d23_o3": 33,
+          "d23_o4": 0
+        },
+        "consistency": "nuanced",
+        "confidence": "medium"
+      },
+      "d24": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d24_o3",
+        "optionScores": {
+          "d24_o1": 0,
+          "d24_o2": 54,
+          "d24_o3": 100,
+          "d24_o4": 75
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d25": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d25_o3",
+        "optionScores": {
+          "d25_o1": 0,
+          "d25_o2": 50,
+          "d25_o3": 100,
+          "d25_o4": 80
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d26": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d26_o3",
+        "optionScores": {
+          "d26_o1": 0,
+          "d26_o2": 57,
+          "d26_o3": 100,
+          "d26_o4": 67
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d27": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d27_o1",
+        "optionScores": {
+          "d27_o1": 100,
+          "d27_o2": 74,
+          "d27_o3": 33,
+          "d27_o4": 0
+        },
+        "consistency": "nuanced",
+        "confidence": "medium"
+      },
+      "d28": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d28_o4",
+        "optionScores": {
+          "d28_o1": 0,
+          "d28_o2": 58,
+          "d28_o3": 79,
+          "d28_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d29": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d29_o1",
+        "optionScores": {
+          "d29_o1": 100,
+          "d29_o2": 63,
+          "d29_o3": 70,
+          "d29_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d30": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d30_o3",
+        "optionScores": {
+          "d30_o1": 0,
+          "d30_o2": 67,
+          "d30_o3": 100,
+          "d30_o4": 83
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      }
+    },
+    "souverainiste-nat": {
+      "d1": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d1_o2",
+        "optionScores": {
+          "d1_o1": 60,
+          "d1_o2": 100,
+          "d1_o3": 60,
+          "d1_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d2": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d2_o4",
+        "optionScores": {
+          "d2_o1": 0,
+          "d2_o2": 31,
+          "d2_o3": 47,
+          "d2_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d3": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d3_o2",
+        "optionScores": {
+          "d3_o1": 58,
+          "d3_o2": 100,
+          "d3_o3": 31,
+          "d3_o4": 0
+        },
+        "consistency": "gap_detected",
+        "confidence": "medium"
+      },
+      "d4": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d4_o1",
+        "optionScores": {
+          "d4_o1": 100,
+          "d4_o2": 77,
+          "d4_o3": 40,
+          "d4_o4": 0
+        },
+        "consistency": "nuanced",
+        "confidence": "medium"
+      },
+      "d5": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d5_o4",
+        "optionScores": {
+          "d5_o1": 0,
+          "d5_o2": 19,
+          "d5_o3": 68,
+          "d5_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d6": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d6_o3",
+        "optionScores": {
+          "d6_o1": 89,
+          "d6_o2": 41,
+          "d6_o3": 100,
+          "d6_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d7": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d7_o3",
+        "optionScores": {
+          "d7_o1": 0,
+          "d7_o2": 42,
+          "d7_o3": 100,
+          "d7_o4": 62
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d8": {
+        "stanceStatus": "pending_program",
+        "primaryOptionId": null,
+        "optionScores": {},
+        "consistency": "no_parliamentary_record",
+        "confidence": "medium"
+      },
+      "d9": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d9_o3",
+        "optionScores": {
+          "d9_o1": 5,
+          "d9_o2": 53,
+          "d9_o3": 100,
+          "d9_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d10": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d10_o3",
+        "optionScores": {
+          "d10_o1": 0,
+          "d10_o2": 36,
+          "d10_o3": 100,
+          "d10_o4": 41
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d11": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d11_o2",
+        "optionScores": {
+          "d11_o1": 91,
+          "d11_o2": 100,
+          "d11_o3": 55,
+          "d11_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d12": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d12_o3",
+        "optionScores": {
+          "d12_o1": 0,
+          "d12_o2": 48,
+          "d12_o3": 100,
+          "d12_o4": 61
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d13": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d13_o3",
+        "optionScores": {
+          "d13_o1": 0,
+          "d13_o2": 38,
+          "d13_o3": 100,
+          "d13_o4": 54
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d14": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d14_o4",
+        "optionScores": {
+          "d14_o1": 0,
+          "d14_o2": 28,
+          "d14_o3": 64,
+          "d14_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d15": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d15_o2",
+        "optionScores": {
+          "d15_o1": 66,
+          "d15_o2": 100,
+          "d15_o3": 31,
+          "d15_o4": 0
+        },
+        "consistency": "gap_detected",
+        "confidence": "medium"
+      },
+      "d16": {
+        "stanceStatus": "pending_program",
+        "primaryOptionId": null,
+        "optionScores": {},
+        "consistency": "no_parliamentary_record",
+        "confidence": "medium"
+      },
+      "d17": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d17_o1",
+        "optionScores": {
+          "d17_o1": 100,
+          "d17_o2": 24,
+          "d17_o3": 6,
+          "d17_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d18": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d18_o2",
+        "optionScores": {
+          "d18_o1": 71,
+          "d18_o2": 100,
+          "d18_o3": 26,
+          "d18_o4": 0
+        },
+        "consistency": "nuanced",
+        "confidence": "medium"
+      },
+      "d19": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d19_o4",
+        "optionScores": {
+          "d19_o1": 0,
+          "d19_o2": 34,
+          "d19_o3": 63,
+          "d19_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d20": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d20_o1",
+        "optionScores": {
+          "d20_o1": 100,
+          "d20_o2": 63,
+          "d20_o3": 37,
+          "d20_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d21": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d21_o2",
+        "optionScores": {
+          "d21_o1": 87,
+          "d21_o2": 100,
+          "d21_o3": 35,
+          "d21_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d22": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d22_o2",
+        "optionScores": {
+          "d22_o1": 81,
+          "d22_o2": 100,
+          "d22_o3": 61,
+          "d22_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d23": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d23_o1",
+        "optionScores": {
+          "d23_o1": 100,
+          "d23_o2": 69,
+          "d23_o3": 23,
+          "d23_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d24": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d24_o1",
+        "optionScores": {
+          "d24_o1": 100,
+          "d24_o2": 57,
+          "d24_o3": 20,
+          "d24_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d25": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d25_o4",
+        "optionScores": {
+          "d25_o1": 0,
+          "d25_o2": 42,
+          "d25_o3": 83,
+          "d25_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d26": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d26_o4",
+        "optionScores": {
+          "d26_o1": 0,
+          "d26_o2": 43,
+          "d26_o3": 75,
+          "d26_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d27": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d27_o2",
+        "optionScores": {
+          "d27_o1": 66,
+          "d27_o2": 100,
+          "d27_o3": 45,
+          "d27_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d28": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d28_o3",
+        "optionScores": {
+          "d28_o1": 0,
+          "d28_o2": 73,
+          "d28_o3": 100,
+          "d28_o4": 73
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d29": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d29_o4",
+        "optionScores": {
+          "d29_o1": 27,
+          "d29_o2": 0,
+          "d29_o3": 5,
+          "d29_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d30": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d30_o4",
+        "optionScores": {
+          "d30_o1": 0,
+          "d30_o2": 57,
+          "d30_o3": 86,
+          "d30_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      }
+    },
+    "territoires-indep": {
+      "d1": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d1_o2",
+        "optionScores": {
+          "d1_o1": 60,
+          "d1_o2": 100,
+          "d1_o3": 60,
+          "d1_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d2": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d2_o3",
+        "optionScores": {
+          "d2_o1": 12,
+          "d2_o2": 71,
+          "d2_o3": 100,
+          "d2_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d3": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d3_o3",
+        "optionScores": {
+          "d3_o1": 0,
+          "d3_o2": 38,
+          "d3_o3": 100,
+          "d3_o4": 72
+        },
+        "consistency": "nuanced",
+        "confidence": "medium"
+      },
+      "d4": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d4_o2",
+        "optionScores": {
+          "d4_o1": 70,
+          "d4_o2": 100,
+          "d4_o3": 52,
+          "d4_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d5": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d5_o2",
+        "optionScores": {
+          "d5_o1": 77,
+          "d5_o2": 100,
+          "d5_o3": 40,
+          "d5_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d6": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d6_o2",
+        "optionScores": {
+          "d6_o1": 0,
+          "d6_o2": 100,
+          "d6_o3": 16,
+          "d6_o4": 42
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d7": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d7_o3",
+        "optionScores": {
+          "d7_o1": 0,
+          "d7_o2": 42,
+          "d7_o3": 100,
+          "d7_o4": 62
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d8": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d8_o3",
+        "optionScores": {
+          "d8_o1": 0,
+          "d8_o2": 39,
+          "d8_o3": 100,
+          "d8_o4": 48
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d9": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d9_o2",
+        "optionScores": {
+          "d9_o1": 68,
+          "d9_o2": 100,
+          "d9_o3": 68,
+          "d9_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d10": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d10_o3",
+        "optionScores": {
+          "d10_o1": 0,
+          "d10_o2": 36,
+          "d10_o3": 100,
+          "d10_o4": 41
+        },
+        "consistency": "nuanced",
+        "confidence": "medium"
+      },
+      "d11": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d11_o4",
+        "optionScores": {
+          "d11_o1": 0,
+          "d11_o2": 8,
+          "d11_o3": 50,
+          "d11_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d12": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d12_o3",
+        "optionScores": {
+          "d12_o1": 0,
+          "d12_o2": 48,
+          "d12_o3": 100,
+          "d12_o4": 61
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d13": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d13_o3",
+        "optionScores": {
+          "d13_o1": 0,
+          "d13_o2": 38,
+          "d13_o3": 100,
+          "d13_o4": 54
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d14": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d14_o3",
+        "optionScores": {
+          "d14_o1": 0,
+          "d14_o2": 44,
+          "d14_o3": 100,
+          "d14_o4": 44
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d15": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d15_o3",
+        "optionScores": {
+          "d15_o1": 0,
+          "d15_o2": 33,
+          "d15_o3": 100,
+          "d15_o4": 70
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d16": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d16_o3",
+        "optionScores": {
+          "d16_o1": 0,
+          "d16_o2": 38,
+          "d16_o3": 100,
+          "d16_o4": 33
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d17": {
+        "stanceStatus": "pending_program",
+        "primaryOptionId": null,
+        "optionScores": {},
+        "consistency": "no_parliamentary_record",
+        "confidence": "medium"
+      },
+      "d18": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d18_o3",
+        "optionScores": {
+          "d18_o1": 40,
+          "d18_o2": 0,
+          "d18_o3": 100,
+          "d18_o4": 64
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d19": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d19_o3",
+        "optionScores": {
+          "d19_o1": 0,
+          "d19_o2": 54,
+          "d19_o3": 100,
+          "d19_o4": 42
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d20": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d20_o2",
+        "optionScores": {
+          "d20_o1": 42,
+          "d20_o2": 100,
+          "d20_o3": 58,
+          "d20_o4": 0
+        },
+        "consistency": "gap_detected",
+        "confidence": "medium"
+      },
+      "d21": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d21_o1",
+        "optionScores": {
+          "d21_o1": 100,
+          "d21_o2": 89,
+          "d21_o3": 31,
+          "d21_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d22": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d22_o3",
+        "optionScores": {
+          "d22_o1": 5,
+          "d22_o2": 37,
+          "d22_o3": 100,
+          "d22_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d23": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d23_o2",
+        "optionScores": {
+          "d23_o1": 56,
+          "d23_o2": 100,
+          "d23_o3": 33,
+          "d23_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d24": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d24_o4",
+        "optionScores": {
+          "d24_o1": 0,
+          "d24_o2": 43,
+          "d24_o3": 80,
+          "d24_o4": 100
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d25": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d25_o2",
+        "optionScores": {
+          "d25_o1": 29,
+          "d25_o2": 100,
+          "d25_o3": 29,
+          "d25_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d26": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d26_o2",
+        "optionScores": {
+          "d26_o1": 26,
+          "d26_o2": 100,
+          "d26_o3": 43,
+          "d26_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d27": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d27_o2",
+        "optionScores": {
+          "d27_o1": 66,
+          "d27_o2": 100,
+          "d27_o3": 45,
+          "d27_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d28": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d28_o2",
+        "optionScores": {
+          "d28_o1": 0,
+          "d28_o2": 100,
+          "d28_o3": 64,
+          "d28_o4": 27
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d29": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d29_o2",
+        "optionScores": {
+          "d29_o1": 73,
+          "d29_o2": 100,
+          "d29_o3": 95,
+          "d29_o4": 0
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      },
+      "d30": {
+        "stanceStatus": "positioned",
+        "primaryOptionId": "d30_o2",
+        "optionScores": {
+          "d30_o1": 0,
+          "d30_o2": 100,
+          "d30_o3": 50,
+          "d30_o4": 25
+        },
+        "consistency": "aligned",
+        "confidence": "medium"
+      }
+    }
+  }
+}

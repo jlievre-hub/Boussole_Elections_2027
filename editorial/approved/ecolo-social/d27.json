@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d27",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d27_o3",
+  "optionScores": {
+    "d27_o1": 0,
+    "d27_o2": 38,
+    "d27_o3": 100,
+    "d27_o4": 50
+  },
+  "promises": [
+    {
+      "summary": "Fin des niches brunes et baisse ciblée de la dette sur durée longue.",
+      "quote": "« Fin des niches brunes et baisse ciblée de la dette sur durée longue. »",
+      "sourceTitle": "Cahier thématique 2027 · Fiscalité · Budget",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Abstention ou votes conditionnés au maintien des fonds écologiques.",
+      "quote": "Constat parlementaire : Abstention ou votes conditionnés au maintien des fonds écologiques.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

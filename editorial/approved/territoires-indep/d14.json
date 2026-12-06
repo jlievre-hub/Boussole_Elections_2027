@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d14",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d14_o3",
+  "optionScores": {
+    "d14_o1": 0,
+    "d14_o2": 44,
+    "d14_o3": 100,
+    "d14_o4": 44
+  },
+  "promises": [
+    {
+      "summary": "Alignement sur l'UE et soutien aux filières par les cantines.",
+      "quote": "« Alignement sur l'UE et soutien aux filières par les cantines. »",
+      "sourceTitle": "Cahier thématique 2027 · Écologie · Agriculture",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Défense des lois EGAlim sans distorsion nationale.",
+      "quote": "Constat parlementaire : Défense des lois EGAlim sans distorsion nationale.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

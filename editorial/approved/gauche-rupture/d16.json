@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d16",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d16_o4",
+  "optionScores": {
+    "d16_o1": 0,
+    "d16_o2": 23,
+    "d16_o3": 60,
+    "d16_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Abrogation complète des décrets durcissant l'assurance chômage.",
+      "quote": "« Abrogation complète des décrets durcissant l'assurance chômage. »",
+      "sourceTitle": "Cahier thématique 2027 · Économie · Emploi",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Dépôt de résolutions rétablissant les droits d'avant 2019.",
+      "quote": "Constat parlementaire : Dépôt de résolutions rétablissant les droits d'avant 2019.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

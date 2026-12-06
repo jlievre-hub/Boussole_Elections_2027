@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d4",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d4_o1",
+  "optionScores": {
+    "d4_o1": 100,
+    "d4_o2": 77,
+    "d4_o3": 40,
+    "d4_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Allègement des cotisations pour augmenter le salaire net.",
+      "quote": "« Allègement des cotisations pour augmenter le salaire net. »",
+      "sourceTitle": "Cahier thématique 2027 · Économie · Salaires",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Opposition aux hausses autoritaires du salaire minimum.",
+      "quote": "Constat parlementaire : Opposition aux hausses autoritaires du salaire minimum.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

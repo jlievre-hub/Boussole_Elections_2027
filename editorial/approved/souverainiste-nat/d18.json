@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d18",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d18_o2",
+  "optionScores": {
+    "d18_o1": 71,
+    "d18_o2": 100,
+    "d18_o3": 26,
+    "d18_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Référendums régaliens présidentiels et ouverture ciblée aux citoyens.",
+      "quote": "« Référendums régaliens présidentiels et ouverture ciblée aux citoyens. »",
+      "sourceTitle": "Cahier thématique 2027 · Institutions · Référendums",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Soutien aux référendums sur immigration mais silence sur le RIC fiscal.",
+      "quote": "Constat parlementaire : Soutien aux référendums sur immigration mais silence sur le RIC fiscal.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "nuanced",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

@@ -1,0 +1,23 @@
+# Licence des Données Éditoriales — CC BY-SA 4.0
+
+Le jeu de données éditorial et sourcé de la **Boussole Présidentielle 2027** (fichiers situés sous `editorial/` et `web/src/data/`) est publié sous licence :
+
+**Creative Commons Attribution - Partage dans les Mêmes Conditions 4.0 International (CC BY-SA 4.0)**
+
+- Résumé officiel (FR) : https://creativecommons.org/licenses/by-sa/4.0/deed.fr
+- Texte juridique complet (Legal Code) : https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+---
+
+## Périmètre
+
+- **Données couvertes (`CC BY-SA 4.0`) :** `editorial/` et `web/src/data/` (situations, options, positions sourcées, citations, relevés de scrutins, mesures programmatiques et droits de réponse).
+- **Code source (`MIT`) :** le code applicatif et les outils situés sous `web/` (hors `web/src/data/`), `pipeline/` et `.github/` restent régis par la licence MIT décrite dans [`LICENSE`](LICENSE).
+
+## Conditions de réutilisation
+
+Vous êtes libre de **partager** et d'**adapter** ces données éditoriales, y compris à des fins commerciales ou journalistiques, selon les termes suivants :
+
+1. **Attribution (`BY`) :** vous devez créditer « Boussole Présidentielle 2027 », indiquer la version du jeu de données utilisée (`datasetVersion`), fournir un lien vers la licence CC BY-SA 4.0 et conserver l'attribution aux sources primaires officielles citées (`sourceUrl` / `archiveUrl`). Vous ne devez en aucun cas suggérer que le projet ou les personnes citées cautionnent votre réutilisation.
+2. **Partage dans les mêmes conditions (`SA`) :** si vous modifiez, transformez ou compilez ces données pour créer une œuvre dérivée, vous devez diffuser votre contribution sous la même licence CC BY-SA 4.0.
+3. **Intégrité méthodologique recommandée :** en cas de réutilisation partielle, il est recommandé de préserver la distinction entre **Promesses** et **Pratiques** ainsi que l'attribution exacte des votes parlementaires (personnel vs groupe), conformément à [`METHODOLOGY.md`](METHODOLOGY.md).

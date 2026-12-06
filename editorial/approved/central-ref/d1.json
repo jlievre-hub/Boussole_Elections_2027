@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d1",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d1_o3",
+  "optionScores": {
+    "d1_o1": 0,
+    "d1_o2": 50,
+    "d1_o3": 100,
+    "d1_o4": 25
+  },
+  "promises": [
+    {
+      "summary": "Incitations locales et aides à l'installation sans contrainte.",
+      "quote": "« Incitations locales et aides à l'installation sans contrainte. »",
+      "sourceTitle": "Cahier thématique 2027 · Services publics · Santé",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Rejet des propositions coercitives et soutien aux contrats locaux.",
+      "quote": "Constat parlementaire : Rejet des propositions coercitives et soutien aux contrats locaux.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d5",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d5_o4",
+  "optionScores": {
+    "d5_o1": 0,
+    "d5_o2": 19,
+    "d5_o3": 68,
+    "d5_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Droits de douane nationaux et préférence française publique.",
+      "quote": "« Droits de douane nationaux et préférence française publique. »",
+      "sourceTitle": "Cahier thématique 2027 · Europe · Commerce",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Rejet de tous les accords commerciaux au Parlement européen.",
+      "quote": "Constat parlementaire : Rejet de tous les accords commerciaux au Parlement européen.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

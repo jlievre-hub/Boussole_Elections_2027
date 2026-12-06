@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d20",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d20_o3",
+  "optionScores": {
+    "d20_o1": 0,
+    "d20_o2": 58,
+    "d20_o3": 100,
+    "d20_o4": 42
+  },
+  "promises": [
+    {
+      "summary": "Ciblage sur les agglomérations polluées et autonomie des maires.",
+      "quote": "« Ciblage sur les agglomérations polluées et autonomie des maires. »",
+      "sourceTitle": "Cahier thématique 2027 · Écologie · ZFE",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Restriction des obligations strictes aux zones dépassant les seuils.",
+      "quote": "Constat parlementaire : Restriction des obligations strictes aux zones dépassant les seuils.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

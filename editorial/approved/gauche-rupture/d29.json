@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d29",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d29_o4",
+  "optionScores": {
+    "d29_o1": 27,
+    "d29_o2": 0,
+    "d29_o3": 5,
+    "d29_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Désobéissance aux critères d'austérité des traités européens.",
+      "quote": "« Désobéissance aux critères d'austérité des traités européens. »",
+      "sourceTitle": "Cahier thématique 2027 · Europe · Déficits",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Rejet des procédures pour déficit excessif de Bruxelles.",
+      "quote": "Constat parlementaire : Rejet des procédures pour déficit excessif de Bruxelles.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

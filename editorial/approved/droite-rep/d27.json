@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d27",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d27_o1",
+  "optionScores": {
+    "d27_o1": 100,
+    "d27_o2": 74,
+    "d27_o3": 33,
+    "d27_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Plan de 60 milliards d'économies sans aucune augmentation d'impôt.",
+      "quote": "« Plan de 60 milliards d'économies sans aucune augmentation d'impôt. »",
+      "sourceTitle": "Cahier thématique 2027 · Fiscalité · Budget",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Amendements d'économies tout en préservant les dotations locales.",
+      "quote": "Constat parlementaire : Amendements d'économies tout en préservant les dotations locales.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "nuanced",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

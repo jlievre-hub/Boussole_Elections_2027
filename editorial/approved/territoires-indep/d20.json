@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d20",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d20_o2",
+  "optionScores": {
+    "d20_o1": 42,
+    "d20_o2": 100,
+    "d20_o3": 58,
+    "d20_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Primes au renouvellement sans interdiction de circulation.",
+      "quote": "« Primes au renouvellement sans interdiction de circulation. »",
+      "sourceTitle": "Cahier thématique 2027 · Écologie · ZFE",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Votes majoritaires du groupe pour la suppression pure des ZFE.",
+      "quote": "Constat parlementaire : Votes majoritaires du groupe pour la suppression pure des ZFE.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "gap_detected",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

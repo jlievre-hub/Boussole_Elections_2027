@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d22",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d22_o4",
+  "optionScores": {
+    "d22_o1": 0,
+    "d22_o2": 16,
+    "d22_o3": 49,
+    "d22_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Encadrement strict et universel des loyers dans toutes les zones tendues.",
+      "quote": "« Encadrement strict et universel des loyers dans toutes les zones tendues. »",
+      "sourceTitle": "Cahier thématique 2027 · Économie · Logement",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Propositions de loi pérennisant et durcissant les sanctions.",
+      "quote": "Constat parlementaire : Propositions de loi pérennisant et durcissant les sanctions.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

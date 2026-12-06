@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d15",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d15_o2",
+  "optionScores": {
+    "d15_o1": 66,
+    "d15_o2": 100,
+    "d15_o3": 31,
+    "d15_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "ISF incluant les patrimoines financiers hors investissement vert.",
+      "quote": "« ISF incluant les patrimoines financiers hors investissement vert. »",
+      "sourceTitle": "Cahier thématique 2027 · Fiscalité · Patrimoine",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Dépôt d'amendements transformant l'IFI en ISF écologique.",
+      "quote": "Constat parlementaire : Dépôt d'amendements transformant l'IFI en ISF écologique.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

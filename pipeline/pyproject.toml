@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "boussole-pipeline"
+version = "0.2.0b1"
+description = "Offline RAG ingestion, verification, open-data connectors, and static dataset compiler for Boussole Présidentielle 2027."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+llm = [
+    "google-genai>=1.0.0",
+    "pydantic>=2.0.0",
+]
+ingest = [
+    "pymupdf>=1.24.0",
+    "trafilatura>=1.12.0",
+]
+dev = [
+    "pytest>=8.0.0",
+]
+all = [
+    "google-genai>=1.0.0",
+    "pydantic>=2.0.0",
+    "pymupdf>=1.24.0",
+    "trafilatura>=1.12.0",
+    "pytest>=8.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["boussole_pipeline*"]

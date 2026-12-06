@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d9",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d9_o4",
+  "optionScores": {
+    "d9_o1": 0,
+    "d9_o2": 24,
+    "d9_o3": 49,
+    "d9_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Refus total de la capitalisation et cotisation des revenus financiers.",
+      "quote": "« Refus total de la capitalisation et cotisation des revenus financiers. »",
+      "sourceTitle": "Cahier thématique 2027 · Fiscalité · Retraites",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Amendements soumettant dividendes et primes aux cotisations.",
+      "quote": "Constat parlementaire : Amendements soumettant dividendes et primes aux cotisations.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

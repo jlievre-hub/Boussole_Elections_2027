@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d13",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d13_o3",
+  "optionScores": {
+    "d13_o1": 0,
+    "d13_o2": 38,
+    "d13_o3": 100,
+    "d13_o4": 54
+  },
+  "promises": [
+    {
+      "summary": "Maintien des écoles sous contrat axées sur les savoirs fondamentaux.",
+      "quote": "« Maintien des écoles sous contrat axées sur les savoirs fondamentaux. »",
+      "sourceTitle": "Cahier thématique 2027 · Services publics · École",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Votes pour conserver les dotations actuelles du privé sous contrat.",
+      "quote": "Constat parlementaire : Votes pour conserver les dotations actuelles du privé sous contrat.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

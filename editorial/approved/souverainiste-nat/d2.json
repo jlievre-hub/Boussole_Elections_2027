@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d2",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d2_o4",
+  "optionScores": {
+    "d2_o1": 0,
+    "d2_o2": 31,
+    "d2_o3": 47,
+    "d2_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Grand plan nucléaire d'État et arrêt des parcs éoliens.",
+      "quote": "« Grand plan nucléaire d'État et arrêt des parcs éoliens. »",
+      "sourceTitle": "Cahier thématique 2027 · Écologie · Nucléaire",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Scrutins répétés pour le moratoire sur les éoliennes.",
+      "quote": "Constat parlementaire : Scrutins répétés pour le moratoire sur les éoliennes.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

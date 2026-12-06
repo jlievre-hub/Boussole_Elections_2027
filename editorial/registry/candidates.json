@@ -1,0 +1,152 @@
+[
+  {
+    "id": "gauche-rupture",
+    "slug": "gauche-rupture",
+    "name": "Bloc Gauche de Rupture",
+    "shortName": "Gauche Rupture",
+    "partyId": "bloc-gauche-rupture",
+    "candidacyStatus": "pilot_sample",
+    "statusLabel": "Exemple pilote · Pré-programme 2027",
+    "tagline": "Rupture fiscale et sociale, planification écologique et Assemblée constituante.",
+    "axes": {
+      "services": 93,
+      "ecologie": 94,
+      "fiscalite": 15,
+      "economie": 19,
+      "europe": 33,
+      "institutions": 82
+    },
+    "coverageStats": {
+      "positionedCount": 30,
+      "totalDilemmas": 30,
+      "withParliamentaryRecord": 30,
+      "gapDetectedCount": 2
+    },
+    "lastVerifiedAt": "2026-12-04"
+  },
+  {
+    "id": "ecolo-social",
+    "slug": "ecolo-social",
+    "name": "Bloc Écologiste & Social-Démocrate",
+    "shortName": "Écolo & Social",
+    "partyId": "bloc-ecolo-social",
+    "candidacyStatus": "pilot_sample",
+    "statusLabel": "Exemple pilote · Pré-programme 2027",
+    "tagline": "Transition écologique planifiée, justice sociale et Europe fédérale solidaire.",
+    "axes": {
+      "services": 79,
+      "ecologie": 90,
+      "fiscalite": 33,
+      "economie": 34,
+      "europe": 82,
+      "institutions": 82
+    },
+    "coverageStats": {
+      "positionedCount": 29,
+      "totalDilemmas": 30,
+      "withParliamentaryRecord": 29,
+      "gapDetectedCount": 1
+    },
+    "lastVerifiedAt": "2026-12-04"
+  },
+  {
+    "id": "central-ref",
+    "slug": "central-ref",
+    "name": "Bloc Central Réformateur",
+    "shortName": "Central Réf.",
+    "partyId": "bloc-central-ref",
+    "candidacyStatus": "pilot_sample",
+    "statusLabel": "Exemple pilote · Pré-programme 2027",
+    "tagline": "Compétitivité industrielle, souveraineté européenne et maîtrise de la dépense.",
+    "axes": {
+      "services": 51,
+      "ecologie": 61,
+      "fiscalite": 74,
+      "economie": 71,
+      "europe": 85,
+      "institutions": 47
+    },
+    "coverageStats": {
+      "positionedCount": 29,
+      "totalDilemmas": 30,
+      "withParliamentaryRecord": 29,
+      "gapDetectedCount": 2
+    },
+    "lastVerifiedAt": "2026-12-04"
+  },
+  {
+    "id": "droite-rep",
+    "slug": "droite-rep",
+    "name": "Bloc Droite Républicaine",
+    "shortName": "Droite Rép.",
+    "partyId": "bloc-droite-rep",
+    "candidacyStatus": "pilot_sample",
+    "statusLabel": "Exemple pilote · Pré-programme 2027",
+    "tagline": "Liberté d'entreprendre, baisse des prélèvements obligatoires et fermeté régalienne.",
+    "axes": {
+      "services": 33,
+      "ecologie": 24,
+      "fiscalite": 90,
+      "economie": 91,
+      "europe": 50,
+      "institutions": 39
+    },
+    "coverageStats": {
+      "positionedCount": 28,
+      "totalDilemmas": 30,
+      "withParliamentaryRecord": 28,
+      "gapDetectedCount": 1
+    },
+    "lastVerifiedAt": "2026-12-04"
+  },
+  {
+    "id": "souverainiste-nat",
+    "slug": "souverainiste-nat",
+    "name": "Bloc National & Souverainiste",
+    "shortName": "Souverainiste",
+    "partyId": "bloc-souverainiste-nat",
+    "candidacyStatus": "pilot_sample",
+    "statusLabel": "Exemple pilote · Pré-programme 2027",
+    "tagline": "Priorité nationale, protection des frontières, relance nucléaire et référendum régalien.",
+    "axes": {
+      "services": 66,
+      "ecologie": 20,
+      "fiscalite": 55,
+      "economie": 74,
+      "europe": 17,
+      "institutions": 34
+    },
+    "coverageStats": {
+      "positionedCount": 28,
+      "totalDilemmas": 30,
+      "withParliamentaryRecord": 28,
+      "gapDetectedCount": 2
+    },
+    "lastVerifiedAt": "2026-12-04"
+  },
+  {
+    "id": "territoires-indep",
+    "slug": "territoires-indep",
+    "name": "Bloc Territoires & Indépendants",
+    "shortName": "Territoires",
+    "partyId": "bloc-territoires-indep",
+    "candidacyStatus": "pilot_sample",
+    "statusLabel": "Exemple pilote · Pré-programme 2027",
+    "tagline": "Décentralisation forte, services ruraux de proximité, pragmatisme budgétaire et dialogue local.",
+    "axes": {
+      "services": 66,
+      "ecologie": 57,
+      "fiscalite": 75,
+      "economie": 57,
+      "europe": 71,
+      "institutions": 69
+    },
+    "coverageStats": {
+      "positionedCount": 29,
+      "totalDilemmas": 30,
+      "withParliamentaryRecord": 29,
+      "gapDetectedCount": 1
+    },
+    "lastVerifiedAt": "2026-12-04"
+  }
+]

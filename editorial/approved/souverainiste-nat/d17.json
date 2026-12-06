@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d17",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d17_o1",
+  "optionScores": {
+    "d17_o1": 100,
+    "d17_o2": 24,
+    "d17_o3": 6,
+    "d17_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Opposition totale à toute mutualisation de dette à Bruxelles.",
+      "quote": "« Opposition totale à toute mutualisation de dette à Bruxelles. »",
+      "sourceTitle": "Cahier thématique 2027 · Europe · Investissement",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Rejet des mécanismes d'emprunts communs européens.",
+      "quote": "Constat parlementaire : Rejet des mécanismes d'emprunts communs européens.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

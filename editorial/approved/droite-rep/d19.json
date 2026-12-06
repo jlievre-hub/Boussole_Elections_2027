@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d19",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d19_o2",
+  "optionScores": {
+    "d19_o1": 48,
+    "d19_o2": 100,
+    "d19_o3": 56,
+    "d19_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Accélération de l'ouverture à la concurrence sur les lignes régionales.",
+      "quote": "« Accélération de l'ouverture à la concurrence sur les lignes régionales. »",
+      "sourceTitle": "Cahier thématique 2027 · Services publics · Rail",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Attribution rapide des premiers lots TER privés en région.",
+      "quote": "Constat parlementaire : Attribution rapide des premiers lots TER privés en région.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

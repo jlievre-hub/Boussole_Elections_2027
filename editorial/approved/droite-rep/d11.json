@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d11",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d11_o3",
+  "optionScores": {
+    "d11_o1": 0,
+    "d11_o2": 17,
+    "d11_o3": 100,
+    "d11_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Priorité à l'effort national vers 3 % du PIB au sein de l'OTAN.",
+      "quote": "« Priorité à l'effort national vers 3 % du PIB au sein de l'OTAN. »",
+      "sourceTitle": "Cahier thématique 2027 · Europe · Défense",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Votes pour augmenter les crédits souverains de la LPM.",
+      "quote": "Constat parlementaire : Votes pour augmenter les crédits souverains de la LPM.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

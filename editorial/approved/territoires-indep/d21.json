@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d21",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d21_o1",
+  "optionScores": {
+    "d21_o1": 100,
+    "d21_o2": 89,
+    "d21_o3": 31,
+    "d21_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Allègement ciblé sur les capitaux investis dans l'économie locale.",
+      "quote": "« Allègement ciblé sur les capitaux investis dans l'économie locale. »",
+      "sourceTitle": "Cahier thématique 2027 · Fiscalité · Capital",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Soutien aux dispositifs fiscaux IR-PME.",
+      "quote": "Constat parlementaire : Soutien aux dispositifs fiscaux IR-PME.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

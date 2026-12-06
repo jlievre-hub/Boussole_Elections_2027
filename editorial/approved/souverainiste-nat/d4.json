@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d4",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d4_o1",
+  "optionScores": {
+    "d4_o1": 100,
+    "d4_o2": 77,
+    "d4_o3": 40,
+    "d4_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Exonération de charges sur hausses de salaires jusqu'à +10 %.",
+      "quote": "« Exonération de charges sur hausses de salaires jusqu'à +10 %. »",
+      "sourceTitle": "Cahier thématique 2027 · Économie · Salaires",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Rejet des hausses directes du SMIC par décret en séance.",
+      "quote": "Constat parlementaire : Rejet des hausses directes du SMIC par décret en séance.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "nuanced",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

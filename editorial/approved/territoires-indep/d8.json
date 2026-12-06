@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d8",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d8_o3",
+  "optionScores": {
+    "d8_o1": 0,
+    "d8_o2": 39,
+    "d8_o3": 100,
+    "d8_o4": 48
+  },
+  "promises": [
+    {
+      "summary": "Adaptation réaliste des diagnostics au bâti rural ancien.",
+      "quote": "« Adaptation réaliste des diagnostics au bâti rural ancien. »",
+      "sourceTitle": "Cahier thématique 2027 · Écologie · Logement",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Amendements adaptant le DPE aux spécificités patrimoniales.",
+      "quote": "Constat parlementaire : Amendements adaptant le DPE aux spécificités patrimoniales.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

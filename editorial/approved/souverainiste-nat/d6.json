@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d6",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d6_o3",
+  "optionScores": {
+    "d6_o1": 89,
+    "d6_o2": 41,
+    "d6_o3": 100,
+    "d6_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Proportionnelle avec prime majoritaire de 30 % au vainqueur.",
+      "quote": "« Proportionnelle avec prime majoritaire de 30 % au vainqueur. »",
+      "sourceTitle": "Cahier thématique 2027 · Institutions · Scrutin",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Dépôt d'amendements instituant une prime majoritaire.",
+      "quote": "Constat parlementaire : Dépôt d'amendements instituant une prime majoritaire.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

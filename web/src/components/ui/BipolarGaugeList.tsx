@@ -1,3 +1,12 @@
+/**
+ * Diverging bipolar theme gauges comparing qualitative stances on each active
+ * thematic axis without misleading numerical grades.
+ *
+ * Uses `var(--brand)` for the user bar and `var(--brand-2)` for the compared
+ * candidate bar so the legend dots always match the rendered bars across all
+ * five visual and accessibility themes. Handles `null` axis coordinates cleanly.
+ */
+
 import type { Axis, AxisId } from "../../types/election";
 
 export interface DivergingBarGeometry {
@@ -8,9 +17,11 @@ export interface DivergingBarGeometry {
 
 interface BipolarGaugeListProps {
   axes: Axis[];
-  userAxes: Record<AxisId, number>;
-  candidateAxes: Record<AxisId, number>;
+  userAxes?: Record<AxisId, number | null>;
+  candidateAxes: Record<AxisId, number | null>;
   candidateName: string;
+  primaryLabel?: string;
+  secondaryLabel?: string;
 }
 
 /**
@@ -20,6 +31,12 @@ interface BipolarGaugeListProps {
  * exact equilibrium values would otherwise disappear completely on screen, so we
  * render a subtle 2% centered marker to make balanced positions readable without
  * implying a preference toward either pole.
+ *
+ * Args:
+ *   value: Axis coordinate in `[0, 100]`.
+ *
+ * Returns:
+ *   CSS `leftPct`, `widthPct`, and qualitative `side`.
  */
 export function computeDivergingBarGeometry(value: number): DivergingBarGeometry {
   const safeValue = Number.isFinite(value) ? value : 50;
@@ -37,7 +54,10 @@ export function computeDivergingBarGeometry(value: number): DivergingBarGeometry
 /**
  * Produces a qualitative accessibility description relative to an axis's two neutral poles.
  */
-function describeQualitativePosition(value: number, axis: Axis): string {
+function describeQualitativePosition(value: number | null, axis: Axis): string {
+  if (value === null) {
+    return "non évalué sur cet axe";
+  }
   const safeValue = Number.isFinite(value) ? Math.min(100, Math.max(0, value)) : 50;
   if (safeValue > 52) {
     return `orienté vers ${axis.rightPole}`;
@@ -50,38 +70,42 @@ function describeQualitativePosition(value: number, axis: Axis): string {
 
 /**
  * Renders purely informative, non-clickable diverging bipolar gauges comparing
- * the user's qualitative stance against the selected candidate on each active theme.
- *
- * Why no clickable cards or numeric 0–100 grades:
- * avoiding numerical scores prevents reading political positions as a "good" or
- * "bad" grade, while static cards avoid misleading affordances.
+ * the user's (or first candidate's) qualitative stance against a candidate on each axis.
  */
 export function BipolarGaugeList({
   axes,
   userAxes,
   candidateAxes,
   candidateName,
+  primaryLabel = "Vous",
+  secondaryLabel = "Sélection",
 }: BipolarGaugeListProps) {
+  const hasPrimary = Boolean(userAxes);
+
   return (
     <div className="bipolar-gauge-section">
       <div className="bipolar-gauge-header">
         <span className="bipolar-gauge-heading">
-          Comparaison par thème : Vous vs {candidateName}
+          {hasPrimary
+            ? `Comparaison par thème : ${primaryLabel} vs ${candidateName}`
+            : `Positionnement thématique : ${candidateName}`}
         </span>
         <div className="bipolar-gauge-legend" aria-hidden="true">
+          {hasPrimary && (
+            <span className="bipolar-legend-item">
+              <span
+                className="bipolar-legend-dot bipolar-legend-dot--primary"
+                style={{ backgroundColor: "var(--brand)" }}
+              />
+              {primaryLabel}
+            </span>
+          )}
           <span className="bipolar-legend-item">
             <span
-              className="bipolar-legend-dot"
-              style={{ backgroundColor: "var(--brand)" }}
+              className="bipolar-legend-dot bipolar-legend-dot--secondary"
+              style={{ backgroundColor: "var(--brand-2)" }}
             />
-            Vous
-          </span>
-          <span className="bipolar-legend-item">
-            <span
-              className="bipolar-legend-dot"
-              style={{ backgroundColor: "var(--border-strong)" }}
-            />
-            Sélection
+            {secondaryLabel}
           </span>
           <span className="bipolar-legend-item">Centre = équilibre</span>
         </div>
@@ -89,12 +113,14 @@ export function BipolarGaugeList({
 
       <div className={axes.length === 1 ? "bipolar-gauge-grid is-single" : "bipolar-gauge-grid"}>
         {axes.map((axis) => {
-          const userVal = userAxes[axis.id] ?? 50;
-          const candVal = candidateAxes[axis.id] ?? 50;
-          const userGeo = computeDivergingBarGeometry(userVal);
-          const candGeo = computeDivergingBarGeometry(candVal);
+          const userVal = userAxes ? (userAxes[axis.id] ?? null) : null;
+          const candVal = candidateAxes[axis.id] ?? null;
+          const userGeo = userVal !== null ? computeDivergingBarGeometry(userVal) : null;
+          const candGeo = candVal !== null ? computeDivergingBarGeometry(candVal) : null;
 
-          const groupLabel = `${axis.shortLabel} : Vous ${describeQualitativePosition(userVal, axis)}, ${candidateName} ${describeQualitativePosition(candVal, axis)}.`;
+          const groupLabel = hasPrimary
+            ? `${axis.shortLabel} : ${primaryLabel} ${describeQualitativePosition(userVal, axis)}, ${candidateName} ${describeQualitativePosition(candVal, axis)}.`
+            : `${axis.shortLabel} : ${candidateName} ${describeQualitativePosition(candVal, axis)}.`;
 
           return (
             <div key={axis.id} className="bipolar-gauge-card" role="group" aria-label={groupLabel}>
@@ -109,34 +135,44 @@ export function BipolarGaugeList({
                 </span>
               </div>
 
-              <div className="bipolar-row">
-                <span className="bipolar-row-label">Vous</span>
-                <div className="bipolar-track">
-                  <div className="bipolar-center-tick" />
-                  <div
-                    className="bipolar-bar"
-                    style={{
-                      left: `${userGeo.leftPct}%`,
-                      width: `${userGeo.widthPct}%`,
-                      backgroundColor: "var(--brand)",
-                    }}
-                  />
+              {hasPrimary && (
+                <div className="bipolar-row">
+                  <span className="bipolar-row-label">{primaryLabel}</span>
+                  {userGeo ? (
+                    <div className="bipolar-track">
+                      <div className="bipolar-center-tick" />
+                      <div
+                        className="bipolar-bar bipolar-bar--primary"
+                        style={{
+                          left: `${userGeo.leftPct}%`,
+                          width: `${userGeo.widthPct}%`,
+                          backgroundColor: "var(--brand)",
+                        }}
+                      />
+                    </div>
+                  ) : (
+                    <span className="bipolar-unassessed">Non évalué</span>
+                  )}
                 </div>
-              </div>
+              )}
 
               <div className="bipolar-row">
-                <span className="bipolar-row-label is-muted">Sélection</span>
-                <div className="bipolar-track">
-                  <div className="bipolar-center-tick" />
-                  <div
-                    className="bipolar-bar"
-                    style={{
-                      left: `${candGeo.leftPct}%`,
-                      width: `${candGeo.widthPct}%`,
-                      backgroundColor: `var(${axis.colorVar})`,
-                    }}
-                  />
-                </div>
+                <span className="bipolar-row-label is-muted">{secondaryLabel}</span>
+                {candGeo ? (
+                  <div className="bipolar-track">
+                    <div className="bipolar-center-tick" />
+                    <div
+                      className="bipolar-bar bipolar-bar--secondary"
+                      style={{
+                        left: `${candGeo.leftPct}%`,
+                        width: `${candGeo.widthPct}%`,
+                        backgroundColor: "var(--brand-2)",
+                      }}
+                    />
+                  </div>
+                ) : (
+                  <span className="bipolar-unassessed">Non positionné</span>
+                )}
               </div>
 
               <div className="bipolar-poles">

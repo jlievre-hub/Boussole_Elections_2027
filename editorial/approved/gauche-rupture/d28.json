@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d28",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d28_o1",
+  "optionScores": {
+    "d28_o1": 100,
+    "d28_o2": 42,
+    "d28_o3": 21,
+    "d28_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Passage progressif à la semaine de 32 heures payées 35.",
+      "quote": "« Passage progressif à la semaine de 32 heures payées 35. »",
+      "sourceTitle": "Cahier thématique 2027 · Économie · Travail",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Dépôt de textes sur la réduction du temps de travail.",
+      "quote": "Constat parlementaire : Dépôt de textes sur la réduction du temps de travail.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

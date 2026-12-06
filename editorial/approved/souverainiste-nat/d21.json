@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d21",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d21_o2",
+  "optionScores": {
+    "d21_o1": 87,
+    "d21_o2": 100,
+    "d21_o3": 35,
+    "d21_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Maintien de la flat tax hors actifs spéculatifs étrangers.",
+      "quote": "« Maintien de la flat tax hors actifs spéculatifs étrangers. »",
+      "sourceTitle": "Cahier thématique 2027 · Fiscalité · Capital",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Opposition à la suppression du PFU lors des débats budgétaires.",
+      "quote": "Constat parlementaire : Opposition à la suppression du PFU lors des débats budgétaires.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

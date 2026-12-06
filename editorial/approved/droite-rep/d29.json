@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d29",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d29_o1",
+  "optionScores": {
+    "d29_o1": 100,
+    "d29_o2": 63,
+    "d29_o3": 70,
+    "d29_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Discipline budgétaire stricte et règle d'or constitutionnelle.",
+      "quote": "« Discipline budgétaire stricte et règle d'or constitutionnelle. »",
+      "sourceTitle": "Cahier thématique 2027 · Europe · Déficits",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Demande d'application rigoureuse des critères de Maastricht.",
+      "quote": "Constat parlementaire : Demande d'application rigoureuse des critères de Maastricht.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

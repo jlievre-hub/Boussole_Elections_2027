@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d17",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d17_o3",
+  "optionScores": {
+    "d17_o1": 0,
+    "d17_o2": 81,
+    "d17_o3": 100,
+    "d17_o4": 94
+  },
+  "promises": [
+    {
+      "summary": "Nouvel emprunt commun ciblé sur la défense, la tech et le climat.",
+      "quote": "« Nouvel emprunt commun ciblé sur la défense, la tech et le climat. »",
+      "sourceTitle": "Cahier thématique 2027 · Europe · Investissement",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Plaidoyer pour des euro-obligations industrielles et défense.",
+      "quote": "Constat parlementaire : Plaidoyer pour des euro-obligations industrielles et défense.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

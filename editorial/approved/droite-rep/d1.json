@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d1",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d1_o4",
+  "optionScores": {
+    "d1_o1": 0,
+    "d1_o2": 29,
+    "d1_o3": 57,
+    "d1_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Défense stricte de la liberté d'installation libérale.",
+      "quote": "« Défense stricte de la liberté d'installation libérale. »",
+      "sourceTitle": "Cahier thématique 2027 · Services publics · Santé",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Votes constants contre le conventionnement sélectif.",
+      "quote": "Constat parlementaire : Votes constants contre le conventionnement sélectif.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d7",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d7_o1",
+  "optionScores": {
+    "d7_o1": 100,
+    "d7_o2": 69,
+    "d7_o3": 28,
+    "d7_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Ouverture accrue des soins aux cliniques privées conventionnées.",
+      "quote": "« Ouverture accrue des soins aux cliniques privées conventionnées. »",
+      "sourceTitle": "Cahier thématique 2027 · Services publics · Hôpital",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Soutien sénatorial aux revalorisations tarifaires du secteur privé.",
+      "quote": "Constat parlementaire : Soutien sénatorial aux revalorisations tarifaires du secteur privé.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d12",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d12_o3",
+  "optionScores": {
+    "d12_o1": 0,
+    "d12_o2": 48,
+    "d12_o3": 100,
+    "d12_o4": 61
+  },
+  "promises": [
+    {
+      "summary": "Limitation stricte du 49.3 pour restaurer le débat parlementaire.",
+      "quote": "« Limitation stricte du 49.3 pour restaurer le débat parlementaire. »",
+      "sourceTitle": "Cahier thématique 2027 · Institutions · Exécutif",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Dépôt de motions transpartisanes contre les 49.3.",
+      "quote": "Constat parlementaire : Dépôt de motions transpartisanes contre les 49.3.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

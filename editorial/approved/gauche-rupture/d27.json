@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d27",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d27_o4",
+  "optionScores": {
+    "d27_o1": 0,
+    "d27_o2": 26,
+    "d27_o3": 67,
+    "d27_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Investissement public massif financé par la justice fiscale.",
+      "quote": "« Investissement public massif financé par la justice fiscale. »",
+      "sourceTitle": "Cahier thématique 2027 · Fiscalité · Budget",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Rejet de tous les budgets réduisant les dépenses publiques.",
+      "quote": "Constat parlementaire : Rejet de tous les budgets réduisant les dépenses publiques.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

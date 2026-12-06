@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d18",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d18_o3",
+  "optionScores": {
+    "d18_o1": 40,
+    "d18_o2": 0,
+    "d18_o3": 100,
+    "d18_o4": 64
+  },
+  "promises": [
+    {
+      "summary": "Abaissement du seuil du RIP et conventions citoyennes délibératives.",
+      "quote": "« Abaissement du seuil du RIP et conventions citoyennes délibératives. »",
+      "sourceTitle": "Cahier thématique 2027 · Institutions · Référendums",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Dépôt d'une proposition abaissant à 1 million le seuil du RIP.",
+      "quote": "Constat parlementaire : Dépôt d'une proposition abaissant à 1 million le seuil du RIP.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

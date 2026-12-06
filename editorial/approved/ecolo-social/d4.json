@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d4",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d4_o3",
+  "optionScores": {
+    "d4_o1": 0,
+    "d4_o2": 38,
+    "d4_o3": 100,
+    "d4_o4": 33
+  },
+  "promises": [
+    {
+      "summary": "Coup de pouce concerté au SMIC et relance des grilles salariales.",
+      "quote": "« Coup de pouce concerté au SMIC et relance des grilles salariales. »",
+      "sourceTitle": "Cahier thématique 2027 · Économie · Salaires",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Votes pour revaloriser les minima de branche et le SMIC.",
+      "quote": "Constat parlementaire : Votes pour revaloriser les minima de branche et le SMIC.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

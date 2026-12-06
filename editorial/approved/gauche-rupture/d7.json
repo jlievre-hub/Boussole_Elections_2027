@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d7",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d7_o4",
+  "optionScores": {
+    "d7_o1": 0,
+    "d7_o2": 31,
+    "d7_o3": 72,
+    "d7_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Refondation d'un pôle public de santé et fin des cliniques lucratives.",
+      "quote": "« Refondation d'un pôle public de santé et fin des cliniques lucratives. »",
+      "sourceTitle": "Cahier thématique 2027 · Services publics · Hôpital",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Amendements contre les revalorisations tarifaires du privé lucratif.",
+      "quote": "Constat parlementaire : Amendements contre les revalorisations tarifaires du privé lucratif.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d22",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d22_o1",
+  "optionScores": {
+    "d22_o1": 100,
+    "d22_o2": 84,
+    "d22_o3": 51,
+    "d22_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Fin de l'encadrement des loyers qui freine la mise en location.",
+      "quote": "« Fin de l'encadrement des loyers qui freine la mise en location. »",
+      "sourceTitle": "Cahier thématique 2027 · Économie · Logement",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Votes contre la prolongation du plafonnement au Sénat.",
+      "quote": "Constat parlementaire : Votes contre la prolongation du plafonnement au Sénat.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

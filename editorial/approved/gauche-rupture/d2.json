@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d2",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d2_o1",
+  "optionScores": {
+    "d2_o1": 100,
+    "d2_o2": 69,
+    "d2_o3": 53,
+    "d2_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Bifurcation vers le 100 % renouvelable et sortie du nucléaire.",
+      "quote": "« Bifurcation vers le 100 % renouvelable et sortie du nucléaire. »",
+      "sourceTitle": "Cahier thématique 2027 · Écologie · Nucléaire",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Vote contre la loi d'accélération du nouveau nucléaire.",
+      "quote": "Constat parlementaire : Vote contre la loi d'accélération du nouveau nucléaire.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

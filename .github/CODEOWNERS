@@ -1,0 +1,12 @@
+# Code Owners — Boussole Présidentielle 2027
+# Protects scoring integrity, editorial neutrality, pipeline verification, and CI governance.
+
+/web/src/data/       @jlievre-hub
+/web/src/engine/     @jlievre-hub
+/editorial/          @jlievre-hub
+/pipeline/           @jlievre-hub
+/.github/            @jlievre-hub
+/METHODOLOGY.md      @jlievre-hub
+/LICENSE             @jlievre-hub
+/DATA_LICENSE        @jlievre-hub
+/VERSION             @jlievre-hub

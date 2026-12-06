@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Charte méthodologique (METHODOLOGY.md)"
+    url: "https://github.com/jlievre-hub/Boussole_Elections_2027/blob/main/METHODOLOGY.md"
+    about: "Formule de calcul sans biais, séparation Promesse vs Pratique, hiérarchie des sources et protocole L.49."
+  - name: "Signaler une vulnérabilité de sécurité (SECURITY.md)"
+    url: "https://github.com/jlievre-hub/Boussole_Elections_2027/blob/main/SECURITY.md"
+    about: "Procédure de divulgation responsable (ne pas ouvrir de ticket public pour une faille)."

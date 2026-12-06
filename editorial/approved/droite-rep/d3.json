@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d3",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d3_o4",
+  "optionScores": {
+    "d3_o1": 0,
+    "d3_o2": 30,
+    "d3_o3": 78,
+    "d3_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Trajectoire vers 65 ans pour garantir l'équilibre financier.",
+      "quote": "« Trajectoire vers 65 ans pour garantir l'équilibre financier. »",
+      "sourceTitle": "Cahier thématique 2027 · Fiscalité · Retraites",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Votes sénatoriaux favorables au recul progressif de l'âge légal.",
+      "quote": "Constat parlementaire : Votes sénatoriaux favorables au recul progressif de l'âge légal.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

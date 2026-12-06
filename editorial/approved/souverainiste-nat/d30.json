@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d30",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d30_o4",
+  "optionScores": {
+    "d30_o1": 0,
+    "d30_o2": 57,
+    "d30_o3": 86,
+    "d30_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Référendum sur la priorité nationale et contrôle des frontières.",
+      "quote": "« Référendum sur la priorité nationale et contrôle des frontières. »",
+      "sourceTitle": "Cahier thématique 2027 · Institutions · Immigration",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Rejet du Pacte européen jugé insuffisant et vote du texte durci.",
+      "quote": "Constat parlementaire : Rejet du Pacte européen jugé insuffisant et vote du texte durci.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

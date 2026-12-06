@@ -1,83 +1,94 @@
-# Boussole Présidentielle 2027 — MVP Local
+# Boussole Présidentielle 2027
 
-Application citoyenne de rapprochement politique basée sur **30 situations concrètes** (5 par thème, répondables en totalité ou par thèmes sélectionnés), sans vocabulaire partisan, croisant **programmes officiels** et **actes vérifiables** (*Promesse vs Pratique*).
+Application citoyenne open-source de rapprochement politique basée sur **30 situations concrètes** (6 axes × 5 situations, répondables en totalité ou par thèmes sélectionnés), sans vocabulaire partisan, croisant **programmes officiels** et **actes vérifiables sur 5 ans (2022–2027)** (*Promesse vs Pratique*).
 
 > [!NOTE]
-> Les profils de candidats inclus dans cette version MVP (`web/src/data/election-2027.json`) sont des **exemples pilotes pré-campagne** destinés à valider le moteur de calcul, l'UX/UI et le pipeline RAG avant l'ingestion des programmes officiels 2027.
+> Les profils pilotes initiaux (`pilot_sample`) coexistent avec le registre pré-campagne (`pending_program`) en attente des programmes officiels 2027 et du suivi des parrainages du Conseil constitutionnel. Consultez [`METHODOLOGY.md`](METHODOLOGY.md) pour la charte complète d'inclusion et de calcul.
 
 ---
 
-## 1. Lancer le site web en local
+## 1. Architecture statique 3-tiers & Vie privée (RGPD / CNIL)
+
+- **100 % côté client & zéro télémétrie :** aucune réponse ni pondération n'est envoyée à un serveur ou placée dans l'URL. Les en-têtes Cloudflare ([`web/public/_headers`](web/public/_headers)) imposent `connect-src 'none'`.
+- **Chargement statique 3-tiers (`web/src/data/split/`) sans `fetch()` :**
+  1. `manifest.json` — métadonnées de version (`datasetVersion`, `generatedAt`, `periodAnalyzed`) et index des candidats ;
+  2. `core.json` + `scoring-matrix.json` — axes, 30 situations et matrice de scoring légère chargée pour le calcul immédiat ;
+  3. `candidates/<id>/positions.json` & `program.json` — fiches sourcées détaillées et mesures programmatiques importées à la demande par Vite.
+- **Vues dédiées accessibles directement :** `/`, `/quiz`, `/resultats`, `/candidats`, `/candidats/:slug`, `/comparer/:a/:b`, `/programmes/:axe` et `/methodologie`.
+
+---
+
+## 2. Moteur de calcul sans biais (aperçu)
+
+- **Isolation par axe :** chaque situation appartient à un unique axe principal (`d.axisId`) ; les axes utilisateur et candidat sont calculés symétriquement (`null` si aucune réponse sur l'axe).
+- **Normalisation par distance maximale :** `round(100 * (1 - |w_u - w_c| / max_v |w_v - w_c|))` garantissant `100` sur accord exact, `0` sur la position la plus éloignée et aucune prime aux positions centrales.
+- **Pondération `★ ×2` & couverture `< 50 %` :** les sujets marqués prioritaires comptent double au numérateur et au dénominateur ; un candidat couvrant moins de `50 %` des situations répondues est classé dans *Couverture insuffisante*.
+- **Neutralité d'ordre :** mélange des options et départage des égalités déterministes par graine de session (`sessionSeed`), sans tri alphabétique.
+
+Détails mathématiques, séparation *Promesse vs Pratique*, droit de réponse (24h) et gel électoral (art. L.49) dans [`METHODOLOGY.md`](METHODOLOGY.md).
+
+---
+
+## 3. Lancer le site web en local (`web/`)
+
+Prérequis : **Node.js 22** (voir [`.nvmrc`](.nvmrc)).
 
 ```bash
-cd /Users/jeremy/Developer/Antigravity/Elections/web
-npm install
+cd web
+npm ci
 npm run dev
 ```
 
-Puis ouvrez l'URL locale affichée par Vite (en général `http://localhost:5173`).
+Puis ouvrez l'URL locale affichée par Vite (par défaut `http://localhost:5173`).
 
 ### Commandes utiles (`web/`)
-- `npm run typecheck` : vérification TypeScript stricte
-- `npm test` : exécution des tests unitaires Vitest (moteur de scoring, intégrité des données, contrat UI)
+- `npm run typecheck` : vérification TypeScript stricte (`tsc --noEmit`)
+- `npm test` : exécution des tests unitaires Vitest (moteur v2, intégrité des données split, accessibilité, contrat UI)
 - `npm run build` : compilation de production dans `web/dist/`
 
 ---
 
-## 2. Vie privée (RGPD / CNIL)
+## 4. Pipeline RAG & Connecteurs Open-Data (`pipeline/` & `editorial/`)
 
-- **100 % côté client** : aucune réponse aux situations ni aucun résultat n'est envoyé à un serveur (zéro requête réseau applicative, zéro cookie traceur).
-- Seules les **préférences visuelles d'accessibilité** (thème, mode clair/sombre, taille du texte, style de formes, réduction des animations) sont sauvegardées localement dans `localStorage` sous la clé `boussole2027_ui_prefs`.
-
----
-
-## 3. Modifier l'UI/UX et ajouter des thèmes facilement
-
-L'architecture sépare strictement la logique métier du rendu visuel :
-
-| Couche | Emplacement | Rôle |
-| :--- | :--- | :--- |
-| **Socle métier** | `web/src/engine/` | Scoring situation par situation, profil 6 axes, export SVG local |
-| **Données** | `web/src/data/` | Fichier JSON statique + validation structurelle |
-| **Design Tokens** | `web/src/styles/themes.ts` & `tokens.css` | Centralise les palettes (Pop Civique, Menthe & Lavande, Tricolore Pop, Daltonien Okabe-Ito, Contraste élevé), les couleurs d'axes, rayons et tailles |
-| **Logique UI headless** | `web/src/hooks/` | Gestion de session quiz et préférences d'accessibilité |
-| **Composants & Écrans** | `web/src/components/ui/` & `web/src/features/` | Primitives réutilisables et écrans indépendants |
-
-Pour ajouter un thème :
-1. Ajouter son identifiant et ses métadonnées dans `web/src/styles/themes.ts`.
-2. Définir ses variables CSS sous `html[data-theme="mon-theme"]` dans `web/src/styles/tokens.css`.
-3. Le menu **Accessibilité & Thèmes** le propose automatiquement, sans toucher aux écrans.
-
----
-
-## 4. Pipeline RAG offline (`pipeline/`)
-
-Le pipeline Python prépare des brouillons structurés à partir de sources locales (`.md` / `.txt`), avec **validation humaine obligatoire** avant export vers le frontend.
+Le pipeline Python prépare des brouillons structurés à partir de sources officielles (Assemblée nationale, Datan, Sénat, Parlement européen, Conseil constitutionnel, Vie-publique), avec **vérification anti-hallucination** (`verify.py`) et **validation humaine obligatoire** avant compilation vers `web/src/data/split/`.
 
 ```bash
-cd /Users/jeremy/Developer/Antigravity/Elections/pipeline
+cd pipeline
 
-# Lancer les tests unitaires Python (sans dépendance externe)
+# Lancer les tests unitaires Python (stdlib compatible Python 3.9+)
 python3 -m unittest discover -s tests -v
 
-# Valider le dataset JSON du frontend
-python3 -m boussole_pipeline.validate ../web/src/data/election-2027.json
+# Valider le dataset split 3-tiers du frontend
+python3 -m boussole_pipeline.validate ../web/src/data/split
 
-# Tester l'extraction en mode --mock (sans clé API Gemini)
-python3 -m boussole_pipeline.extract --input samples/sample_source.md --dilemma d1 --candidate-id exemple-2027 --mock --out /tmp/review_draft.json
+# Compiler les fiches approuvées de editorial/ vers web/src/data/split/
+python3 -m boussole_pipeline.export --out ../web/src/data/split
 ```
 
-Pour utiliser l'API Gemini en conditions réelles, installez `pip install -r requirements.txt`, définissez `GEMINI_API_KEY` et passez `--live`.
+Consultez [`pipeline/README.md`](pipeline/README.md) pour le détail des commandes d'ingestion, recherche hybride SQLite/FTS5 et extraction `--mock` / `--live`.
 
 ---
 
 ## 5. Versioning & Déploiement Cloudflare
 
-- La version canonique du dépôt est définie dans [`VERSION`](VERSION) (actuellement `0.1.0`) et injectée au build Vite dans le pied de page *À propos*.
-- Pour déployer sur Cloudflare Workers (Static Assets via [`web/wrangler.jsonc`](web/wrangler.jsonc)) :
+- La version applicative canonique est définie dans [`VERSION`](VERSION) (synchronisée en CI avec `web/package.json` et `pipeline/boussole_pipeline/__init__.py`).
+- La version du jeu de données éditorial est suivie dans [`DATA_CHANGELOG.md`](DATA_CHANGELOG.md) (format CalVer `YYYY.MM.DD`).
+- Déploiement statique sur Cloudflare Workers ([`web/wrangler.jsonc`](web/wrangler.jsonc)) :
 
 ```bash
-cd /Users/jeremy/Developer/Antigravity/Elections/web
+cd web
 npm run build
 npx wrangler deploy
 ```
+
+---
+
+## 6. Gouvernance, Licences & Contribution
+
+- **Charte méthodologique :** [`METHODOLOGY.md`](METHODOLOGY.md)
+- **Guide de contribution :** [`CONTRIBUTING.md`](CONTRIBUTING.md) · **Code de conduite :** [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md)
+- **Sécurité :** [`SECURITY.md`](SECURITY.md)
+- **Licences distinctes :**
+  - Code source (`web/`, `pipeline/`, `.github/`) : licence **MIT** — [`LICENSE`](LICENSE)
+  - Données éditoriales (`editorial/`, `web/src/data/`) : licence **CC BY-SA 4.0** — [`DATA_LICENSE`](DATA_LICENSE)
+- **Journaux des changements :** [`CHANGELOG.md`](CHANGELOG.md) (code) · [`DATA_CHANGELOG.md`](DATA_CHANGELOG.md) (données)

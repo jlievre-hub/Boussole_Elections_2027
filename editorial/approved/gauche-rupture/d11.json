@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d11",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d11_o1",
+  "optionScores": {
+    "d11_o1": 100,
+    "d11_o2": 92,
+    "d11_o3": 50,
+    "d11_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Sortie de l'OTAN et refus de toute défense européenne intégrée.",
+      "quote": "« Sortie de l'OTAN et refus de toute défense européenne intégrée. »",
+      "sourceTitle": "Cahier thématique 2027 · Europe · Défense",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Abstentions ou votes nuancés sur des coopérations européennes.",
+      "quote": "Constat parlementaire : Abstentions ou votes nuancés sur des coopérations européennes.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "gap_detected",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

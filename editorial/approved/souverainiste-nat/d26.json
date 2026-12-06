@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d26",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d26_o4",
+  "optionScores": {
+    "d26_o1": 0,
+    "d26_o2": 43,
+    "d26_o3": 75,
+    "d26_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Annulation pure et simple de l'interdiction des moteurs thermiques.",
+      "quote": "« Annulation pure et simple de l'interdiction des moteurs thermiques. »",
+      "sourceTitle": "Cahier thématique 2027 · Écologie · Automobile",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Rejet du règlement européen sur la fin du thermique en 2035.",
+      "quote": "Constat parlementaire : Rejet du règlement européen sur la fin du thermique en 2035.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

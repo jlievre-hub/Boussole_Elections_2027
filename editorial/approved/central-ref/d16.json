@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d16",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d16_o2",
+  "optionScores": {
+    "d16_o1": 70,
+    "d16_o2": 100,
+    "d16_o3": 52,
+    "d16_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Contrôle effectif et modulation des droits selon la conjoncture.",
+      "quote": "« Contrôle effectif et modulation des droits selon la conjoncture. »",
+      "sourceTitle": "Cahier thématique 2027 · Économie · Emploi",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Mise en œuvre de France Travail et suivi intensif.",
+      "quote": "Constat parlementaire : Mise en œuvre de France Travail et suivi intensif.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

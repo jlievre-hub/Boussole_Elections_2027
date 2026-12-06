@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d12",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d12_o4",
+  "optionScores": {
+    "d12_o1": 0,
+    "d12_o2": 34,
+    "d12_o3": 72,
+    "d12_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Abrogation totale de l'article 49.3.",
+      "quote": "« Abrogation totale de l'article 49.3. »",
+      "sourceTitle": "Cahier thématique 2027 · Institutions · Exécutif",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Motions de censure systématiques après chaque 49.3.",
+      "quote": "Constat parlementaire : Motions de censure systématiques après chaque 49.3.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

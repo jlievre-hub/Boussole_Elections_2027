@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d16",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d16_o3",
+  "optionScores": {
+    "d16_o1": 0,
+    "d16_o2": 38,
+    "d16_o3": 100,
+    "d16_o4": 33
+  },
+  "promises": [
+    {
+      "summary": "Souplesse sur les métiers saisonniers et formation pilotée en région.",
+      "quote": "« Souplesse sur les métiers saisonniers et formation pilotée en région. »",
+      "sourceTitle": "Cahier thématique 2027 · Économie · Emploi",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Amendements adaptant France Travail aux bassins d'emploi ruraux.",
+      "quote": "Constat parlementaire : Amendements adaptant France Travail aux bassins d'emploi ruraux.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d9",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d9_o2",
+  "optionScores": {
+    "d9_o1": 68,
+    "d9_o2": 100,
+    "d9_o3": 68,
+    "d9_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Système par répartition socle complété par le PER volontaire.",
+      "quote": "« Système par répartition socle complété par le PER volontaire. »",
+      "sourceTitle": "Cahier thématique 2027 · Fiscalité · Retraites",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Développement du Plan d'Épargne Retraite individuel.",
+      "quote": "Constat parlementaire : Développement du Plan d'Épargne Retraite individuel.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

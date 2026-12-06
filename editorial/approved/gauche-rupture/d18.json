@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d18",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d18_o4",
+  "optionScores": {
+    "d18_o1": 29,
+    "d18_o2": 0,
+    "d18_o3": 74,
+    "d18_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "RIC en toutes matières dès 700 000 signatures.",
+      "quote": "« RIC en toutes matières dès 700 000 signatures. »",
+      "sourceTitle": "Cahier thématique 2027 · Institutions · Référendums",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Soutien au RIC mais réserves sur les initiatives fiscales locales.",
+      "quote": "Constat parlementaire : Soutien au RIC mais réserves sur les initiatives fiscales locales.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "nuanced",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d26",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d26_o2",
+  "optionScores": {
+    "d26_o1": 26,
+    "d26_o2": 100,
+    "d26_o3": 43,
+    "d26_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Cap 2035 maintenu avec clause de revoyure pour carburants neutres.",
+      "quote": "« Cap 2035 maintenu avec clause de revoyure pour carburants neutres. »",
+      "sourceTitle": "Cahier thématique 2027 · Écologie · Automobile",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Vote du règlement 2035 et ouverture aux carburants de synthèse.",
+      "quote": "Constat parlementaire : Vote du règlement 2035 et ouverture aux carburants de synthèse.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

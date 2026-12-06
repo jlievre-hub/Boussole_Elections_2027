@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d23",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d23_o3",
+  "optionScores": {
+    "d23_o1": 0,
+    "d23_o2": 40,
+    "d23_o3": 100,
+    "d23_o4": 70
+  },
+  "promises": [
+    {
+      "summary": "Maintien des interconnexions UE avec tarif social protégé.",
+      "quote": "« Maintien des interconnexions UE avec tarif social protégé. »",
+      "sourceTitle": "Cahier thématique 2027 · Europe · Électricité",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Soutien à la réforme européenne intégrant des contrats longs.",
+      "quote": "Constat parlementaire : Soutien à la réforme européenne intégrant des contrats longs.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

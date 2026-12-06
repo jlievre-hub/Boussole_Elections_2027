@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d6",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d6_o1",
+  "optionScores": {
+    "d6_o1": 100,
+    "d6_o2": 37,
+    "d6_o3": 90,
+    "d6_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Défense du scrutin majoritaire garantissant des majorités stables.",
+      "quote": "« Défense du scrutin majoritaire garantissant des majorités stables. »",
+      "sourceTitle": "Cahier thématique 2027 · Institutions · Scrutin",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Rejet en commission des lois des textes proportionnalistes.",
+      "quote": "Constat parlementaire : Rejet en commission des lois des textes proportionnalistes.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

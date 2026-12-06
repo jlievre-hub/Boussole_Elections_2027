@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d19",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d19_o3",
+  "optionScores": {
+    "d19_o1": 0,
+    "d19_o2": 54,
+    "d19_o3": 100,
+    "d19_o4": 42
+  },
+  "promises": [
+    {
+      "summary": "Opposition nationale à l'ouverture concurrentielle du rail.",
+      "quote": "« Opposition nationale à l'ouverture concurrentielle du rail. »",
+      "sourceTitle": "Cahier thématique 2027 · Services publics · Rail",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Gestion régionale validant des lots TER ouverts à la concurrence.",
+      "quote": "Constat parlementaire : Gestion régionale validant des lots TER ouverts à la concurrence.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "gap_detected",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

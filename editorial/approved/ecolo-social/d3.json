@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d3",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d3_o2",
+  "optionScores": {
+    "d3_o1": 58,
+    "d3_o2": 100,
+    "d3_o3": 31,
+    "d3_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Objectif 60 ans à terme via une conférence de financement.",
+      "quote": "« Objectif 60 ans à terme via une conférence de financement. »",
+      "sourceTitle": "Cahier thématique 2027 · Fiscalité · Retraites",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Amendements ciblant d'abord un retour immédiat à 62 ans.",
+      "quote": "Constat parlementaire : Amendements ciblant d'abord un retour immédiat à 62 ans.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "nuanced",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

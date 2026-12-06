@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d18",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d18_o3",
+  "optionScores": {
+    "d18_o1": 40,
+    "d18_o2": 0,
+    "d18_o3": 100,
+    "d18_o4": 64
+  },
+  "promises": [
+    {
+      "summary": "Assouplissement du RIP et consultations locales décisionnelles.",
+      "quote": "« Assouplissement du RIP et consultations locales décisionnelles. »",
+      "sourceTitle": "Cahier thématique 2027 · Institutions · Référendums",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Propositions renforçant les référendums communaux.",
+      "quote": "Constat parlementaire : Propositions renforçant les référendums communaux.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d26",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d26_o1",
+  "optionScores": {
+    "d26_o1": 100,
+    "d26_o2": 57,
+    "d26_o3": 25,
+    "d26_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Confirmation de 2035 et soutien massif aux usines de batteries.",
+      "quote": "« Confirmation de 2035 et soutien massif aux usines de batteries. »",
+      "sourceTitle": "Cahier thématique 2027 · Écologie · Automobile",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Soutien constant au règlement européen CO2 automobile.",
+      "quote": "Constat parlementaire : Soutien constant au règlement européen CO2 automobile.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

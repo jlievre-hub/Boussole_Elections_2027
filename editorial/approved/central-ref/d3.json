@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d3",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d3_o3",
+  "optionScores": {
+    "d3_o1": 0,
+    "d3_o2": 38,
+    "d3_o3": 100,
+    "d3_o4": 72
+  },
+  "promises": [
+    {
+      "summary": "Maintien de l'âge légal à 64 ans et aménagement carrières longues.",
+      "quote": "« Maintien de l'âge légal à 64 ans et aménagement carrières longues. »",
+      "sourceTitle": "Cahier thématique 2027 · Fiscalité · Retraites",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Rejet systématique de toutes les motions d'abrogation.",
+      "quote": "Constat parlementaire : Rejet systématique de toutes les motions d'abrogation.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

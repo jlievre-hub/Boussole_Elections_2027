@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d10",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d10_o2",
+  "optionScores": {
+    "d10_o1": 70,
+    "d10_o2": 100,
+    "d10_o3": 48,
+    "d10_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Aides à l'investissement vert avec suivi souple des engagements.",
+      "quote": "« Aides à l'investissement vert avec suivi souple des engagements. »",
+      "sourceTitle": "Cahier thématique 2027 · Économie · Entreprises",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Déploiement du crédit d'impôt industrie verte sans sanction stricte.",
+      "quote": "Constat parlementaire : Déploiement du crédit d'impôt industrie verte sans sanction stricte.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d6",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d6_o4",
+  "optionScores": {
+    "d6_o1": 0,
+    "d6_o2": 63,
+    "d6_o3": 10,
+    "d6_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Proportionnelle intégrale à l'échelle départementale ou régionale.",
+      "quote": "« Proportionnelle intégrale à l'échelle départementale ou régionale. »",
+      "sourceTitle": "Cahier thématique 2027 · Institutions · Scrutin",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Co-signature de propositions pour une proportionnelle large.",
+      "quote": "Constat parlementaire : Co-signature de propositions pour une proportionnelle large.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

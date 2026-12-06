@@ -1,6 +1,14 @@
+/**
+ * Theme and visual accessibility preferences hook synced to `document.documentElement`
+ * `data-*` attributes and browser-local storage.
+ *
+ * Strictly stores only visual preferences—never political answers or results.
+ */
+
 import { useCallback, useEffect, useState } from "react";
 import {
   DEFAULT_UI_PREFERENCES,
+  getThemeDefinition,
   THEMES,
   type ColorMode,
   type MotionPreference,
@@ -10,11 +18,10 @@ import {
   type UiPreferences,
 } from "../styles/themes";
 
-const STORAGE_KEY = "boussole2027_ui_prefs";
+export const UI_PREFS_STORAGE_KEY = "boussole2027_ui_prefs";
 
 /**
  * Reads saved visual accessibility preferences from localStorage safely.
- * No political answers or user opinions are ever stored here.
  */
 function readStoredPreferences(): UiPreferences {
   if (typeof window === "undefined") {
@@ -22,7 +29,7 @@ function readStoredPreferences(): UiPreferences {
   }
 
   try {
-    const raw = window.localStorage.getItem(STORAGE_KEY);
+    const raw = window.localStorage.getItem(UI_PREFS_STORAGE_KEY);
     if (!raw) return DEFAULT_UI_PREFERENCES;
     const parsed = JSON.parse(raw) as Partial<UiPreferences>;
 
@@ -63,22 +70,24 @@ function readStoredPreferences(): UiPreferences {
 }
 
 /**
- * Syncs UI theme and accessibility preferences onto `document.documentElement`
- * `data-*` attributes and local storage.
+ * Syncs UI theme, accessibility attributes, and pattern distinction flag onto
+ * `document.documentElement` and persists them locally.
  */
 export function useThemePreferences() {
   const [preferences, setPreferences] = useState<UiPreferences>(readStoredPreferences);
 
   useEffect(() => {
     const root = document.documentElement;
+    const themeDef = getThemeDefinition(preferences.theme);
     root.setAttribute("data-theme", preferences.theme);
     root.setAttribute("data-color-mode", preferences.colorMode);
     root.setAttribute("data-text-scale", preferences.textScale);
     root.setAttribute("data-shape", preferences.shapeStyle);
     root.setAttribute("data-motion", preferences.reducedMotion);
+    root.setAttribute("data-patterns", themeDef.usePatternDistinction ? "on" : "off");
 
     try {
-      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(preferences));
+      window.localStorage.setItem(UI_PREFS_STORAGE_KEY, JSON.stringify(preferences));
     } catch {
       // Ignore storage quota or private browsing errors gracefully.
     }

@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d5",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d5_o2",
+  "optionScores": {
+    "d5_o1": 77,
+    "d5_o2": 100,
+    "d5_o3": 40,
+    "d5_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Blocage de tout traité sans clauses miroirs climatiques et sociales.",
+      "quote": "« Blocage de tout traité sans clauses miroirs climatiques et sociales. »",
+      "sourceTitle": "Cahier thématique 2027 · Europe · Commerce",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Soutien au mécanisme carbone aux frontières (MACF).",
+      "quote": "Constat parlementaire : Soutien au mécanisme carbone aux frontières (MACF).",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

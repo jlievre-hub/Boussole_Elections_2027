@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d22",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d22_o2",
+  "optionScores": {
+    "d22_o1": 81,
+    "d22_o2": 100,
+    "d22_o3": 61,
+    "d22_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Relance de la construction plutôt que blocage administratif des loyers.",
+      "quote": "« Relance de la construction plutôt que blocage administratif des loyers. »",
+      "sourceTitle": "Cahier thématique 2027 · Économie · Logement",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Soutien aux incitations à l'investissement locatif privé.",
+      "quote": "Constat parlementaire : Soutien aux incitations à l'investissement locatif privé.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

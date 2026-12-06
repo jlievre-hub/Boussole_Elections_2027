@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d13",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d13_o2",
+  "optionScores": {
+    "d13_o1": 65,
+    "d13_o2": 100,
+    "d13_o3": 42,
+    "d13_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Lier les dotations publiques du privé à des objectifs de mixité sociale.",
+      "quote": "« Lier les dotations publiques du privé à des objectifs de mixité sociale. »",
+      "sourceTitle": "Cahier thématique 2027 · Services publics · École",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Vote en commission d'un bonus-malus sur la mixité scolaire.",
+      "quote": "Constat parlementaire : Vote en commission d'un bonus-malus sur la mixité scolaire.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

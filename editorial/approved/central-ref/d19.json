@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d19",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d19_o2",
+  "optionScores": {
+    "d19_o1": 48,
+    "d19_o2": 100,
+    "d19_o3": 56,
+    "d19_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Ouverture maîtrisée à la concurrence pour améliorer la ponctualité.",
+      "quote": "« Ouverture maîtrisée à la concurrence pour améliorer la ponctualité. »",
+      "sourceTitle": "Cahier thématique 2027 · Services publics · Rail",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Maintien du calendrier européen d'appels d'offres TER.",
+      "quote": "Constat parlementaire : Maintien du calendrier européen d'appels d'offres TER.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

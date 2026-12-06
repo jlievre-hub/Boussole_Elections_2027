@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d12",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d12_o3",
+  "optionScores": {
+    "d12_o1": 0,
+    "d12_o2": 48,
+    "d12_o3": 100,
+    "d12_o4": 61
+  },
+  "promises": [
+    {
+      "summary": "Restriction du 49.3 hors projets budgétaires annuels.",
+      "quote": "« Restriction du 49.3 hors projets budgétaires annuels. »",
+      "sourceTitle": "Cahier thématique 2027 · Institutions · Exécutif",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Votes de censure systématiques contre les 49.3 gouvernementaux.",
+      "quote": "Constat parlementaire : Votes de censure systématiques contre les 49.3 gouvernementaux.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

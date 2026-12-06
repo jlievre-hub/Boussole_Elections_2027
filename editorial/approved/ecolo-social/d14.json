@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d14",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d14_o2",
+  "optionScores": {
+    "d14_o1": 61,
+    "d14_o2": 100,
+    "d14_o3": 50,
+    "d14_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Plan de sortie accompagné et fléchage des aides PAC vers le bio.",
+      "quote": "« Plan de sortie accompagné et fléchage des aides PAC vers le bio. »",
+      "sourceTitle": "Cahier thématique 2027 · Écologie · Agriculture",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Soutien européen à la réduction des intrants chimiques.",
+      "quote": "Constat parlementaire : Soutien européen à la réduction des intrants chimiques.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

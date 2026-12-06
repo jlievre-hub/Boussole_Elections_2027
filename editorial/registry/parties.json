@@ -1,0 +1,38 @@
+[
+  {
+    "id": "bloc-gauche-rupture",
+    "name": "Bloc Gauche de Rupture (Pilote)",
+    "acronym": "BGR",
+    "colorHex": "#B91C1C"
+  },
+  {
+    "id": "bloc-ecolo-social",
+    "name": "Bloc Écologiste & Social-Démocrate (Pilote)",
+    "acronym": "BES",
+    "colorHex": "#15803D"
+  },
+  {
+    "id": "bloc-central-ref",
+    "name": "Bloc Central Réformateur (Pilote)",
+    "acronym": "BCR",
+    "colorHex": "#B45309"
+  },
+  {
+    "id": "bloc-droite-rep",
+    "name": "Bloc Droite Républicaine (Pilote)",
+    "acronym": "BDR",
+    "colorHex": "#1D4ED8"
+  },
+  {
+    "id": "bloc-souverainiste-nat",
+    "name": "Bloc National & Souverainiste (Pilote)",
+    "acronym": "BNS",
+    "colorHex": "#1E293B"
+  },
+  {
+    "id": "bloc-territoires-indep",
+    "name": "Bloc Territoires & Indépendants (Pilote)",
+    "acronym": "BTI",
+    "colorHex": "#0F766E"
+  }
+]

@@ -1,0 +1,1772 @@
+[
+  {
+    "id": "d1",
+    "axisId": "services",
+    "secondaryAxisId": "economie",
+    "themeLabel": "Services publics · Santé",
+    "title": "Installation des médecins en désert médical",
+    "context": "Certains territoires manquent de médecins généralistes. Quelle règle d'installation choisir ?",
+    "framingAngle": "reglementation",
+    "options": [
+      {
+        "id": "d1_o1",
+        "label": "Bloquer les nouvelles installations en zone déjà saturée",
+        "axisWeights": {
+          "services": 95,
+          "ecologie": 55,
+          "fiscalite": 25,
+          "economie": 25,
+          "europe": 50,
+          "institutions": 62
+        }
+      },
+      {
+        "id": "d1_o2",
+        "label": "Imposer 5 ans d'exercice en zone sous-dotée après l'internat",
+        "axisWeights": {
+          "services": 75,
+          "ecologie": 48,
+          "fiscalite": 48,
+          "economie": 45,
+          "europe": 35,
+          "institutions": 48
+        }
+      },
+      {
+        "id": "d1_o3",
+        "label": "Maintenir la liberté avec aides financières en zone rurale",
+        "axisWeights": {
+          "services": 55,
+          "ecologie": 50,
+          "fiscalite": 60,
+          "economie": 65,
+          "europe": 65,
+          "institutions": 56
+        }
+      },
+      {
+        "id": "d1_o4",
+        "label": "Garantir la liberté totale d'installation partout",
+        "axisWeights": {
+          "services": 25,
+          "ecologie": 40,
+          "fiscalite": 82,
+          "economie": 88,
+          "europe": 60,
+          "institutions": 44
+        }
+      }
+    ]
+  },
+  {
+    "id": "d2",
+    "axisId": "ecologie",
+    "secondaryAxisId": "economie",
+    "themeLabel": "Écologie · Nucléaire",
+    "title": "Avenir du parc nucléaire français",
+    "context": "Quelle place donner à l'énergie nucléaire dans la production électrique d'ici 2045 ?",
+    "framingAngle": "long-terme",
+    "options": [
+      {
+        "id": "d2_o1",
+        "label": "Planifier une sortie progressive vers 100 % renouvelables",
+        "axisWeights": {
+          "services": 84,
+          "ecologie": 96,
+          "fiscalite": 24,
+          "economie": 28,
+          "europe": 66,
+          "institutions": 76
+        }
+      },
+      {
+        "id": "d2_o2",
+        "label": "Prolonger les réacteurs actuels sans en construire de nouveaux",
+        "axisWeights": {
+          "services": 68,
+          "ecologie": 76,
+          "fiscalite": 46,
+          "economie": 46,
+          "europe": 62,
+          "institutions": 62
+        }
+      },
+      {
+        "id": "d2_o3",
+        "label": "Construire de nouveaux EPR tout en accélérant les renouvelables",
+        "axisWeights": {
+          "services": 56,
+          "ecologie": 66,
+          "fiscalite": 62,
+          "economie": 72,
+          "europe": 80,
+          "institutions": 54
+        }
+      },
+      {
+        "id": "d2_o4",
+        "label": "Miser sur le nouveau nucléaire et geler l'éolien terrestre",
+        "axisWeights": {
+          "services": 50,
+          "ecologie": 32,
+          "fiscalite": 64,
+          "economie": 60,
+          "europe": 24,
+          "institutions": 32
+        }
+      }
+    ]
+  },
+  {
+    "id": "d3",
+    "axisId": "fiscalite",
+    "secondaryAxisId": "economie",
+    "themeLabel": "Fiscalité · Retraites",
+    "title": "Âge légal de départ à la retraite",
+    "context": "À quel âge légal doit-on pouvoir liquider sa retraite de base à taux plein ?",
+    "framingAngle": "long-terme",
+    "options": [
+      {
+        "id": "d3_o1",
+        "label": "Revenir à un âge légal de départ fixé à 60 ans",
+        "axisWeights": {
+          "services": 94,
+          "ecologie": 66,
+          "fiscalite": 14,
+          "economie": 18,
+          "europe": 42,
+          "institutions": 74
+        }
+      },
+      {
+        "id": "d3_o2",
+        "label": "Fixer l'âge légal à 62 ans avec départs anticipés pénibilité",
+        "axisWeights": {
+          "services": 76,
+          "ecologie": 58,
+          "fiscalite": 36,
+          "economie": 38,
+          "europe": 52,
+          "institutions": 64
+        }
+      },
+      {
+        "id": "d3_o3",
+        "label": "Maintenir 64 ans tout en élargissant les carrières longues",
+        "axisWeights": {
+          "services": 46,
+          "ecologie": 50,
+          "fiscalite": 72,
+          "economie": 76,
+          "europe": 78,
+          "institutions": 50
+        }
+      },
+      {
+        "id": "d3_o4",
+        "label": "Porter progressivement l'âge légal de départ à 65 ans",
+        "axisWeights": {
+          "services": 24,
+          "ecologie": 38,
+          "fiscalite": 88,
+          "economie": 92,
+          "europe": 74,
+          "institutions": 42
+        }
+      }
+    ]
+  },
+  {
+    "id": "d4",
+    "axisId": "economie",
+    "secondaryAxisId": "fiscalite",
+    "themeLabel": "Économie · Salaires",
+    "title": "Revalorisation du SMIC",
+    "context": "Le SMIC suit aujourd'hui une formule automatique liée à l'inflation. Faut-il changer la règle ?",
+    "framingAngle": "quotidien",
+    "options": [
+      {
+        "id": "d4_o1",
+        "label": "Baisser les cotisations plutôt qu'augmenter le SMIC brut",
+        "axisWeights": {
+          "services": 30,
+          "ecologie": 40,
+          "fiscalite": 84,
+          "economie": 88,
+          "europe": 68,
+          "institutions": 44
+        }
+      },
+      {
+        "id": "d4_o2",
+        "label": "Conserver la formule légale actuelle et négocier par branche",
+        "axisWeights": {
+          "services": 50,
+          "ecologie": 52,
+          "fiscalite": 68,
+          "economie": 72,
+          "europe": 76,
+          "institutions": 54
+        }
+      },
+      {
+        "id": "d4_o3",
+        "label": "Accorder un coup de pouce modéré en concertation sociale",
+        "axisWeights": {
+          "services": 70,
+          "ecologie": 60,
+          "fiscalite": 44,
+          "economie": 46,
+          "europe": 62,
+          "institutions": 62
+        }
+      },
+      {
+        "id": "d4_o4",
+        "label": "Décider une forte hausse immédiate du SMIC par décret",
+        "axisWeights": {
+          "services": 92,
+          "ecologie": 64,
+          "fiscalite": 16,
+          "economie": 18,
+          "europe": 36,
+          "institutions": 68
+        }
+      }
+    ]
+  },
+  {
+    "id": "d5",
+    "axisId": "europe",
+    "secondaryAxisId": "ecologie",
+    "themeLabel": "Europe · Commerce",
+    "title": "Accords de libre-échange de l'UE",
+    "context": "Quelle position adopter face aux traités commerciaux (Mercosur, CETA, etc.) ?",
+    "framingAngle": "reglementation",
+    "options": [
+      {
+        "id": "d5_o1",
+        "label": "Ratifier les traités ouvrant des marchés à nos exportations",
+        "axisWeights": {
+          "services": 34,
+          "ecologie": 40,
+          "fiscalite": 80,
+          "economie": 86,
+          "europe": 86,
+          "institutions": 48
+        }
+      },
+      {
+        "id": "d5_o2",
+        "label": "Exiger des clauses miroirs strictes avant toute signature",
+        "axisWeights": {
+          "services": 62,
+          "ecologie": 76,
+          "fiscalite": 50,
+          "economie": 54,
+          "europe": 72,
+          "institutions": 62
+        }
+      },
+      {
+        "id": "d5_o3",
+        "label": "Geler et renégocier les traités existants à l'échelle UE",
+        "axisWeights": {
+          "services": 78,
+          "ecologie": 78,
+          "fiscalite": 32,
+          "economie": 34,
+          "europe": 36,
+          "institutions": 64
+        }
+      },
+      {
+        "id": "d5_o4",
+        "label": "Rétablir des droits de douane nationaux aux frontières",
+        "axisWeights": {
+          "services": 56,
+          "ecologie": 38,
+          "fiscalite": 54,
+          "economie": 46,
+          "europe": 12,
+          "institutions": 26
+        }
+      }
+    ]
+  },
+  {
+    "id": "d6",
+    "axisId": "institutions",
+    "secondaryAxisId": "services",
+    "themeLabel": "Institutions · Scrutin",
+    "title": "Mode de scrutin à l'Assemblée nationale",
+    "context": "Comment élire les 577 députés lors des élections législatives ?",
+    "framingAngle": "reglementation",
+    "options": [
+      {
+        "id": "d6_o1",
+        "label": "Conserver le scrutin majoritaire à deux tours actuel",
+        "axisWeights": {
+          "services": 40,
+          "ecologie": 44,
+          "fiscalite": 74,
+          "economie": 78,
+          "europe": 70,
+          "institutions": 32
+        }
+      },
+      {
+        "id": "d6_o2",
+        "label": "Introduire une dose partielle de proportionnelle (20 à 30 %)",
+        "axisWeights": {
+          "services": 58,
+          "ecologie": 62,
+          "fiscalite": 56,
+          "economie": 60,
+          "europe": 74,
+          "institutions": 70
+        }
+      },
+      {
+        "id": "d6_o3",
+        "label": "Adopter la proportionnelle avec prime majoritaire au 1er parti",
+        "axisWeights": {
+          "services": 54,
+          "ecologie": 40,
+          "fiscalite": 54,
+          "economie": 50,
+          "europe": 28,
+          "institutions": 38
+        }
+      },
+      {
+        "id": "d6_o4",
+        "label": "Instaurer la proportionnelle intégrale sans prime majoritaire",
+        "axisWeights": {
+          "services": 88,
+          "ecologie": 82,
+          "fiscalite": 20,
+          "economie": 22,
+          "europe": 48,
+          "institutions": 92
+        }
+      }
+    ]
+  },
+  {
+    "id": "d7",
+    "axisId": "services",
+    "secondaryAxisId": "economie",
+    "themeLabel": "Services publics · Hôpital",
+    "title": "Place de l'hôpital public et des cliniques privées",
+    "context": "Comment répartir les financements hospitaliers et la permanence des soins ?",
+    "framingAngle": "budget",
+    "options": [
+      {
+        "id": "d7_o1",
+        "label": "Déléguer davantage de chirurgie et soins au secteur privé",
+        "axisWeights": {
+          "services": 24,
+          "ecologie": 38,
+          "fiscalite": 86,
+          "economie": 90,
+          "europe": 60,
+          "institutions": 44
+        }
+      },
+      {
+        "id": "d7_o2",
+        "label": "Traiter à égalité tarifs publics et cliniques conventionnées",
+        "axisWeights": {
+          "services": 46,
+          "ecologie": 46,
+          "fiscalite": 68,
+          "economie": 72,
+          "europe": 65,
+          "institutions": 50
+        }
+      },
+      {
+        "id": "d7_o3",
+        "label": "Prioriser le public en encadrant strictement le privé",
+        "axisWeights": {
+          "services": 76,
+          "ecologie": 55,
+          "fiscalite": 40,
+          "economie": 42,
+          "europe": 60,
+          "institutions": 62
+        }
+      },
+      {
+        "id": "d7_o4",
+        "label": "Réserver les financements et urgences à l'hôpital public",
+        "axisWeights": {
+          "services": 96,
+          "ecologie": 60,
+          "fiscalite": 20,
+          "economie": 20,
+          "europe": 45,
+          "institutions": 68
+        }
+      }
+    ]
+  },
+  {
+    "id": "d8",
+    "axisId": "ecologie",
+    "secondaryAxisId": "fiscalite",
+    "themeLabel": "Écologie · Logement",
+    "title": "Interdiction de louer les passoires thermiques",
+    "context": "Le calendrier interdit progressivement de louer les logements classés G puis F. Que faire ?",
+    "framingAngle": "quotidien",
+    "options": [
+      {
+        "id": "d8_o1",
+        "label": "Supprimer l'interdiction et inciter uniquement par crédit d'impôt",
+        "axisWeights": {
+          "services": 30,
+          "ecologie": 24,
+          "fiscalite": 84,
+          "economie": 86,
+          "europe": 48,
+          "institutions": 42
+        }
+      },
+      {
+        "id": "d8_o2",
+        "label": "Reporter les échéances de plusieurs années faute d'artisans",
+        "axisWeights": {
+          "services": 44,
+          "ecologie": 42,
+          "fiscalite": 68,
+          "economie": 72,
+          "europe": 46,
+          "institutions": 48
+        }
+      },
+      {
+        "id": "d8_o3",
+        "label": "Garder l'interdiction avec des délais ciblés en copropriété",
+        "axisWeights": {
+          "services": 62,
+          "ecologie": 70,
+          "fiscalite": 56,
+          "economie": 62,
+          "europe": 74,
+          "institutions": 62
+        }
+      },
+      {
+        "id": "d8_o4",
+        "label": "Maintenir le calendrier strict et financer à 100 % les modestes",
+        "axisWeights": {
+          "services": 90,
+          "ecologie": 94,
+          "fiscalite": 18,
+          "economie": 24,
+          "europe": 58,
+          "institutions": 72
+        }
+      }
+    ]
+  },
+  {
+    "id": "d9",
+    "axisId": "fiscalite",
+    "secondaryAxisId": "economie",
+    "themeLabel": "Fiscalité · Retraites",
+    "title": "Répartition ou capitalisation des retraites",
+    "context": "Comment financer durablement le niveau des pensions face au vieillissement ?",
+    "framingAngle": "fiscal",
+    "options": [
+      {
+        "id": "d9_o1",
+        "label": "Introduire un pilier obligatoire par capitalisation individuelle",
+        "axisWeights": {
+          "services": 22,
+          "ecologie": 36,
+          "fiscalite": 90,
+          "economie": 92,
+          "europe": 72,
+          "institutions": 44
+        }
+      },
+      {
+        "id": "d9_o2",
+        "label": "Répartition majoritaire complétée par épargne volontaire aidée",
+        "axisWeights": {
+          "services": 44,
+          "ecologie": 46,
+          "fiscalite": 72,
+          "economie": 78,
+          "europe": 76,
+          "institutions": 50
+        }
+      },
+      {
+        "id": "d9_o3",
+        "label": "100 % répartition ajustée par la durée de cotisation",
+        "axisWeights": {
+          "services": 62,
+          "ecologie": 48,
+          "fiscalite": 54,
+          "economie": 54,
+          "europe": 40,
+          "institutions": 48
+        }
+      },
+      {
+        "id": "d9_o4",
+        "label": "100 % répartition financée par hausse des cotisations capital",
+        "axisWeights": {
+          "services": 92,
+          "ecologie": 66,
+          "fiscalite": 16,
+          "economie": 20,
+          "europe": 44,
+          "institutions": 72
+        }
+      }
+    ]
+  },
+  {
+    "id": "d10",
+    "axisId": "economie",
+    "secondaryAxisId": "ecologie",
+    "themeLabel": "Économie · Entreprises",
+    "title": "Contreparties aux aides publiques aux entreprises",
+    "context": "L'État verse des milliards d'aides et crédits d'impôt aux entreprises. Quelles règles imposer ?",
+    "framingAngle": "budget",
+    "options": [
+      {
+        "id": "d10_o1",
+        "label": "Remplacer les aides ciblées par une baisse d'impôts générale",
+        "axisWeights": {
+          "services": 24,
+          "ecologie": 30,
+          "fiscalite": 88,
+          "economie": 92,
+          "europe": 62,
+          "institutions": 42
+        }
+      },
+      {
+        "id": "d10_o2",
+        "label": "Fixer des objectifs volontaires sans sanction financière",
+        "axisWeights": {
+          "services": 44,
+          "ecologie": 50,
+          "fiscalite": 70,
+          "economie": 76,
+          "europe": 80,
+          "institutions": 52
+        }
+      },
+      {
+        "id": "d10_o3",
+        "label": "Imposer un remboursement en cas de délocalisation hors UE",
+        "axisWeights": {
+          "services": 68,
+          "ecologie": 64,
+          "fiscalite": 46,
+          "economie": 48,
+          "europe": 54,
+          "institutions": 60
+        }
+      },
+      {
+        "id": "d10_o4",
+        "label": "Exiger emploi, climat et blocage des dividendes sous sanction",
+        "axisWeights": {
+          "services": 90,
+          "ecologie": 82,
+          "fiscalite": 20,
+          "economie": 22,
+          "europe": 46,
+          "institutions": 72
+        }
+      }
+    ]
+  },
+  {
+    "id": "d11",
+    "axisId": "europe",
+    "secondaryAxisId": "institutions",
+    "themeLabel": "Europe · Défense",
+    "title": "Architecture de défense et OTAN",
+    "context": "Comment articuler la défense nationale avec l'Union européenne et l'OTAN ?",
+    "framingAngle": "long-terme",
+    "options": [
+      {
+        "id": "d11_o1",
+        "label": "Sortir de l'OTAN et adopter le non-alignement militaire",
+        "axisWeights": {
+          "services": 78,
+          "ecologie": 64,
+          "fiscalite": 26,
+          "economie": 28,
+          "europe": 18,
+          "institutions": 66
+        }
+      },
+      {
+        "id": "d11_o2",
+        "label": "Quitter le commandement intégré de l'OTAN sans quitter l'alliance",
+        "axisWeights": {
+          "services": 58,
+          "ecologie": 42,
+          "fiscalite": 52,
+          "economie": 48,
+          "europe": 24,
+          "institutions": 34
+        }
+      },
+      {
+        "id": "d11_o3",
+        "label": "Renforcer l'armée nationale tout en restant dans l'OTAN",
+        "axisWeights": {
+          "services": 36,
+          "ecologie": 38,
+          "fiscalite": 72,
+          "economie": 76,
+          "europe": 54,
+          "institutions": 36
+        }
+      },
+      {
+        "id": "d11_o4",
+        "label": "Bâtir un pilier européen intégré au sein de l'OTAN",
+        "axisWeights": {
+          "services": 48,
+          "ecologie": 50,
+          "fiscalite": 64,
+          "economie": 70,
+          "europe": 90,
+          "institutions": 52
+        }
+      }
+    ]
+  },
+  {
+    "id": "d12",
+    "axisId": "institutions",
+    "secondaryAxisId": "services",
+    "themeLabel": "Institutions · Exécutif",
+    "title": "Usage de l'article 49.3",
+    "context": "L'article 49.3 permet au gouvernement d'engager sa responsabilité pour adopter un texte sans vote.",
+    "framingAngle": "reglementation",
+    "options": [
+      {
+        "id": "d12_o1",
+        "label": "Maintenir l'article 49.3 tel qu'inscrit dans la Constitution",
+        "axisWeights": {
+          "services": 36,
+          "ecologie": 40,
+          "fiscalite": 76,
+          "economie": 80,
+          "europe": 66,
+          "institutions": 28
+        }
+      },
+      {
+        "id": "d12_o2",
+        "label": "Restreindre le 49.3 aux seuls textes budgétaires",
+        "axisWeights": {
+          "services": 48,
+          "ecologie": 50,
+          "fiscalite": 68,
+          "economie": 72,
+          "europe": 72,
+          "institutions": 50
+        }
+      },
+      {
+        "id": "d12_o3",
+        "label": "Limiter le 49.3 à un seul texte par session parlementaire",
+        "axisWeights": {
+          "services": 64,
+          "ecologie": 64,
+          "fiscalite": 52,
+          "economie": 56,
+          "europe": 72,
+          "institutions": 74
+        }
+      },
+      {
+        "id": "d12_o4",
+        "label": "Supprimer purement et simplement l'article 49.3",
+        "axisWeights": {
+          "services": 88,
+          "ecologie": 82,
+          "fiscalite": 20,
+          "economie": 22,
+          "europe": 46,
+          "institutions": 92
+        }
+      }
+    ]
+  },
+  {
+    "id": "d13",
+    "axisId": "services",
+    "secondaryAxisId": "institutions",
+    "themeLabel": "Services publics · École",
+    "title": "Financement public de l'école privée sous contrat",
+    "context": "L'État finance les salaires des enseignants du privé sous contrat. Quelle règle adopter ?",
+    "framingAngle": "budget",
+    "options": [
+      {
+        "id": "d13_o1",
+        "label": "Supprimer progressivement les fonds publics versés au privé",
+        "axisWeights": {
+          "services": 94,
+          "ecologie": 66,
+          "fiscalite": 18,
+          "economie": 20,
+          "europe": 44,
+          "institutions": 74
+        }
+      },
+      {
+        "id": "d13_o2",
+        "label": "Conditionner les aides publiques à des critères de mixité sociale",
+        "axisWeights": {
+          "services": 76,
+          "ecologie": 60,
+          "fiscalite": 42,
+          "economie": 44,
+          "europe": 60,
+          "institutions": 66
+        }
+      },
+      {
+        "id": "d13_o3",
+        "label": "Maintenir le financement actuel sans nouvelle condition",
+        "axisWeights": {
+          "services": 46,
+          "ecologie": 45,
+          "fiscalite": 66,
+          "economie": 68,
+          "europe": 62,
+          "institutions": 48
+        }
+      },
+      {
+        "id": "d13_o4",
+        "label": "Étendre les aides et le chèque scolaire vers les écoles privées",
+        "axisWeights": {
+          "services": 24,
+          "ecologie": 38,
+          "fiscalite": 84,
+          "economie": 86,
+          "europe": 52,
+          "institutions": 34
+        }
+      }
+    ]
+  },
+  {
+    "id": "d14",
+    "axisId": "ecologie",
+    "secondaryAxisId": "economie",
+    "themeLabel": "Écologie · Agriculture",
+    "title": "Usage des pesticides en agriculture",
+    "context": "Comment concilier protection de la santé, de l'eau et compétitivité des exploitations ?",
+    "framingAngle": "reglementation",
+    "options": [
+      {
+        "id": "d14_o1",
+        "label": "Interdire rapidement les molécules à risque avant même l'UE",
+        "axisWeights": {
+          "services": 86,
+          "ecologie": 96,
+          "fiscalite": 22,
+          "economie": 24,
+          "europe": 48,
+          "institutions": 74
+        }
+      },
+      {
+        "id": "d14_o2",
+        "label": "Réduire l'usage selon le calendrier commun européen avec aides",
+        "axisWeights": {
+          "services": 58,
+          "ecologie": 74,
+          "fiscalite": 54,
+          "economie": 62,
+          "europe": 80,
+          "institutions": 60
+        }
+      },
+      {
+        "id": "d14_o3",
+        "label": "N'interdire une substance que lorsqu'une alternative rentable existe",
+        "axisWeights": {
+          "services": 44,
+          "ecologie": 46,
+          "fiscalite": 66,
+          "economie": 72,
+          "europe": 64,
+          "institutions": 50
+        }
+      },
+      {
+        "id": "d14_o4",
+        "label": "Supprimer toutes les interdictions françaises dépassant le cadre UE",
+        "axisWeights": {
+          "services": 28,
+          "ecologie": 18,
+          "fiscalite": 82,
+          "economie": 86,
+          "europe": 38,
+          "institutions": 36
+        }
+      }
+    ]
+  },
+  {
+    "id": "d15",
+    "axisId": "fiscalite",
+    "secondaryAxisId": "services",
+    "themeLabel": "Fiscalité · Patrimoine",
+    "title": "Impôt sur les très hauts patrimoines",
+    "context": "L'impôt actuel (IFI) ne vise que l'immobilier. Faut-il modifier l'imposition des grandes fortunes ?",
+    "framingAngle": "fiscal",
+    "options": [
+      {
+        "id": "d15_o1",
+        "label": "Instaurer un impôt plancher progressif sur tous grands patrimoines",
+        "axisWeights": {
+          "services": 92,
+          "ecologie": 74,
+          "fiscalite": 14,
+          "economie": 20,
+          "europe": 48,
+          "institutions": 74
+        }
+      },
+      {
+        "id": "d15_o2",
+        "label": "Rétablir un ISF élargi aux actifs financiers et non productifs",
+        "axisWeights": {
+          "services": 72,
+          "ecologie": 68,
+          "fiscalite": 34,
+          "economie": 40,
+          "europe": 58,
+          "institutions": 64
+        }
+      },
+      {
+        "id": "d15_o3",
+        "label": "Conserver uniquement l'IFI actuel sur l'immobilier",
+        "axisWeights": {
+          "services": 42,
+          "ecologie": 44,
+          "fiscalite": 74,
+          "economie": 78,
+          "europe": 72,
+          "institutions": 48
+        }
+      },
+      {
+        "id": "d15_o4",
+        "label": "Supprimer l'IFI et alléger les droits de succession",
+        "axisWeights": {
+          "services": 20,
+          "ecologie": 34,
+          "fiscalite": 92,
+          "economie": 92,
+          "europe": 62,
+          "institutions": 40
+        }
+      }
+    ]
+  },
+  {
+    "id": "d16",
+    "axisId": "economie",
+    "secondaryAxisId": "services",
+    "themeLabel": "Économie · Emploi",
+    "title": "Durée et règles de l'assurance chômage",
+    "context": "Comment ajuster les conditions d'indemnisation des demandeurs d'emploi ?",
+    "framingAngle": "reglementation",
+    "options": [
+      {
+        "id": "d16_o1",
+        "label": "Raccourcir les durées et renforcer la dégressivité des droits",
+        "axisWeights": {
+          "services": 26,
+          "ecologie": 38,
+          "fiscalite": 86,
+          "economie": 90,
+          "europe": 66,
+          "institutions": 38
+        }
+      },
+      {
+        "id": "d16_o2",
+        "label": "Maintenir les règles actuelles avec suivi intensif dès le 1er mois",
+        "axisWeights": {
+          "services": 48,
+          "ecologie": 52,
+          "fiscalite": 68,
+          "economie": 74,
+          "europe": 76,
+          "institutions": 52
+        }
+      },
+      {
+        "id": "d16_o3",
+        "label": "Assouplir l'accès pour les seniors et les reconversions ciblées",
+        "axisWeights": {
+          "services": 68,
+          "ecologie": 60,
+          "fiscalite": 44,
+          "economie": 48,
+          "europe": 60,
+          "institutions": 62
+        }
+      },
+      {
+        "id": "d16_o4",
+        "label": "Abroger les réformes restrictives et allonger l'indemnisation",
+        "axisWeights": {
+          "services": 90,
+          "ecologie": 68,
+          "fiscalite": 18,
+          "economie": 20,
+          "europe": 46,
+          "institutions": 72
+        }
+      }
+    ]
+  },
+  {
+    "id": "d17",
+    "axisId": "europe",
+    "secondaryAxisId": "fiscalite",
+    "themeLabel": "Europe · Investissement",
+    "title": "Nouvel emprunt commun européen",
+    "context": "Faut-il créer de nouvelles dettes communes européennes pour financer la transition ou la défense ?",
+    "framingAngle": "budget",
+    "options": [
+      {
+        "id": "d17_o1",
+        "label": "Refuser tout nouvel emprunt commun européen",
+        "axisWeights": {
+          "services": 36,
+          "ecologie": 34,
+          "fiscalite": 80,
+          "economie": 74,
+          "europe": 24,
+          "institutions": 32
+        }
+      },
+      {
+        "id": "d17_o2",
+        "label": "Limiter l'emprunt commun aux crises ou à la défense",
+        "axisWeights": {
+          "services": 48,
+          "ecologie": 54,
+          "fiscalite": 68,
+          "economie": 74,
+          "europe": 76,
+          "institutions": 50
+        }
+      },
+      {
+        "id": "d17_o3",
+        "label": "Émettre un emprunt commun pour l'industrie verte et l'IA",
+        "axisWeights": {
+          "services": 62,
+          "ecologie": 76,
+          "fiscalite": 50,
+          "economie": 62,
+          "europe": 88,
+          "institutions": 60
+        }
+      },
+      {
+        "id": "d17_o4",
+        "label": "Créer une capacité d'emprunt budgétaire européenne permanente",
+        "axisWeights": {
+          "services": 76,
+          "ecologie": 84,
+          "fiscalite": 34,
+          "economie": 44,
+          "europe": 92,
+          "institutions": 68
+        }
+      }
+    ]
+  },
+  {
+    "id": "d18",
+    "axisId": "institutions",
+    "secondaryAxisId": "services",
+    "themeLabel": "Institutions · Référendums",
+    "title": "Référendums et participation citoyenne",
+    "context": "Faut-il donner aux citoyens le pouvoir de déclencher des référendums contraignants ?",
+    "framingAngle": "territoire",
+    "options": [
+      {
+        "id": "d18_o1",
+        "label": "Conserver le système représentatif avec conventions consultatives",
+        "axisWeights": {
+          "services": 50,
+          "ecologie": 56,
+          "fiscalite": 62,
+          "economie": 68,
+          "europe": 76,
+          "institutions": 44
+        }
+      },
+      {
+        "id": "d18_o2",
+        "label": "Réserver le référendum à l'initiative présidentielle régalienne",
+        "axisWeights": {
+          "services": 44,
+          "ecologie": 36,
+          "fiscalite": 64,
+          "economie": 60,
+          "europe": 24,
+          "institutions": 24
+        }
+      },
+      {
+        "id": "d18_o3",
+        "label": "Assouplir fortement le seuil du référendum d'initiative partagée",
+        "axisWeights": {
+          "services": 68,
+          "ecologie": 68,
+          "fiscalite": 48,
+          "economie": 50,
+          "europe": 68,
+          "institutions": 74
+        }
+      },
+      {
+        "id": "d18_o4",
+        "label": "Instaurer un Référendum d'Initiative Citoyenne (RIC) contraignant",
+        "axisWeights": {
+          "services": 78,
+          "ecologie": 72,
+          "fiscalite": 28,
+          "economie": 30,
+          "europe": 34,
+          "institutions": 92
+        }
+      }
+    ]
+  },
+  {
+    "id": "d19",
+    "axisId": "services",
+    "secondaryAxisId": "ecologie",
+    "themeLabel": "Services publics · Rail",
+    "title": "Concurrence sur les trains régionaux (TER)",
+    "context": "Les régions peuvent ouvrir l'exploitation des trains TER à d'autres opérateurs que la SNCF.",
+    "framingAngle": "quotidien",
+    "options": [
+      {
+        "id": "d19_o1",
+        "label": "Remplacer les petites lignes déficitaires par des cars privés",
+        "axisWeights": {
+          "services": 20,
+          "ecologie": 30,
+          "fiscalite": 88,
+          "economie": 90,
+          "europe": 66,
+          "institutions": 42
+        }
+      },
+      {
+        "id": "d19_o2",
+        "label": "Poursuivre la mise en concurrence progressive des lignes TER",
+        "axisWeights": {
+          "services": 46,
+          "ecologie": 60,
+          "fiscalite": 70,
+          "economie": 76,
+          "europe": 82,
+          "institutions": 54
+        }
+      },
+      {
+        "id": "d19_o3",
+        "label": "Laisser chaque région choisir entre régie publique et concurrence",
+        "axisWeights": {
+          "services": 68,
+          "ecologie": 66,
+          "fiscalite": 50,
+          "economie": 56,
+          "europe": 62,
+          "institutions": 68
+        }
+      },
+      {
+        "id": "d19_o4",
+        "label": "Rétablir un monopole public unique de la SNCF sur tout le rail",
+        "axisWeights": {
+          "services": 96,
+          "ecologie": 84,
+          "fiscalite": 16,
+          "economie": 18,
+          "europe": 34,
+          "institutions": 70
+        }
+      }
+    ]
+  },
+  {
+    "id": "d20",
+    "axisId": "ecologie",
+    "secondaryAxisId": "services",
+    "themeLabel": "Écologie · ZFE",
+    "title": "Zones à Faibles Émissions (ZFE) en ville",
+    "context": "Les ZFE restreignent l'accès des véhicules anciens aux métropoles. Quelle décision prendre ?",
+    "framingAngle": "territoire",
+    "options": [
+      {
+        "id": "d20_o1",
+        "label": "Supprimer définitivement toutes les ZFE sur le territoire",
+        "axisWeights": {
+          "services": 40,
+          "ecologie": 14,
+          "fiscalite": 68,
+          "economie": 64,
+          "europe": 20,
+          "institutions": 32
+        }
+      },
+      {
+        "id": "d20_o2",
+        "label": "Remplacer les restrictions d'accès par des primes volontaires",
+        "axisWeights": {
+          "services": 48,
+          "ecologie": 42,
+          "fiscalite": 66,
+          "economie": 68,
+          "europe": 46,
+          "institutions": 52
+        }
+      },
+      {
+        "id": "d20_o3",
+        "label": "Laisser chaque métropole fixer ses dérogations et calendrier",
+        "axisWeights": {
+          "services": 58,
+          "ecologie": 62,
+          "fiscalite": 60,
+          "economie": 66,
+          "europe": 72,
+          "institutions": 66
+        }
+      },
+      {
+        "id": "d20_o4",
+        "label": "Maintenir les ZFE avec leasing social et transports déployés",
+        "axisWeights": {
+          "services": 84,
+          "ecologie": 90,
+          "fiscalite": 28,
+          "economie": 34,
+          "europe": 68,
+          "institutions": 74
+        }
+      }
+    ]
+  },
+  {
+    "id": "d21",
+    "axisId": "fiscalite",
+    "secondaryAxisId": "economie",
+    "themeLabel": "Fiscalité · Capital",
+    "title": "Imposition des dividendes et plus-values",
+    "context": "Les revenus du capital sont soumis à un prélèvement forfaitaire unique (flat tax) de 30 %. Quel régime appliquer ?",
+    "framingAngle": "fiscal",
+    "options": [
+      {
+        "id": "d21_o1",
+        "label": "Réduire la fiscalité sur les dividendes réinvestis en PME",
+        "axisWeights": {
+          "services": 28,
+          "ecologie": 40,
+          "fiscalite": 86,
+          "economie": 88,
+          "europe": 66,
+          "institutions": 44
+        }
+      },
+      {
+        "id": "d21_o2",
+        "label": "Maintenir la flat tax à 30 % pour la stabilité fiscale",
+        "axisWeights": {
+          "services": 38,
+          "ecologie": 42,
+          "fiscalite": 78,
+          "economie": 82,
+          "europe": 74,
+          "institutions": 48
+        }
+      },
+      {
+        "id": "d21_o3",
+        "label": "Relever le taux forfaitaire autour de 35 % à 40 %",
+        "axisWeights": {
+          "services": 70,
+          "ecologie": 62,
+          "fiscalite": 38,
+          "economie": 44,
+          "europe": 60,
+          "institutions": 62
+        }
+      },
+      {
+        "id": "d21_o4",
+        "label": "Soumettre tout revenu du capital au barème progressif du travail",
+        "axisWeights": {
+          "services": 90,
+          "ecologie": 68,
+          "fiscalite": 16,
+          "economie": 20,
+          "europe": 46,
+          "institutions": 72
+        }
+      }
+    ]
+  },
+  {
+    "id": "d22",
+    "axisId": "economie",
+    "secondaryAxisId": "services",
+    "themeLabel": "Économie · Logement",
+    "title": "Encadrement des loyers dans les grandes villes",
+    "context": "Certaines agglomérations plafonnent les loyers au mètre carré. Quelle règle nationale fixer ?",
+    "framingAngle": "quotidien",
+    "options": [
+      {
+        "id": "d22_o1",
+        "label": "Libérer totalement les loyers et alléger la fiscalité bailleur",
+        "axisWeights": {
+          "services": 20,
+          "ecologie": 34,
+          "fiscalite": 90,
+          "economie": 94,
+          "europe": 60,
+          "institutions": 38
+        }
+      },
+      {
+        "id": "d22_o2",
+        "label": "Supprimer le plafonnement et soutenir l'offre neuve locative",
+        "axisWeights": {
+          "services": 34,
+          "ecologie": 40,
+          "fiscalite": 78,
+          "economie": 82,
+          "europe": 62,
+          "institutions": 44
+        }
+      },
+      {
+        "id": "d22_o3",
+        "label": "Laisser chaque maire ou intercommunalité décider localement",
+        "axisWeights": {
+          "services": 64,
+          "ecologie": 58,
+          "fiscalite": 54,
+          "economie": 58,
+          "europe": 68,
+          "institutions": 66
+        }
+      },
+      {
+        "id": "d22_o4",
+        "label": "Rendre l'encadrement des loyers obligatoire en zone tendue",
+        "axisWeights": {
+          "services": 92,
+          "ecologie": 72,
+          "fiscalite": 18,
+          "economie": 20,
+          "europe": 48,
+          "institutions": 72
+        }
+      }
+    ]
+  },
+  {
+    "id": "d23",
+    "axisId": "europe",
+    "secondaryAxisId": "ecologie",
+    "themeLabel": "Europe · Électricité",
+    "title": "Marché européen de l'électricité",
+    "context": "Le prix de gros de l'électricité dépend en partie des règles du marché unique européen. Que faire ?",
+    "framingAngle": "reglementation",
+    "options": [
+      {
+        "id": "d23_o1",
+        "label": "Sortir unilatéralement des règles européennes de tarification",
+        "axisWeights": {
+          "services": 62,
+          "ecologie": 40,
+          "fiscalite": 50,
+          "economie": 42,
+          "europe": 12,
+          "institutions": 28
+        }
+      },
+      {
+        "id": "d23_o2",
+        "label": "Négocier une dérogation liant nos tarifs au coût du nucléaire",
+        "axisWeights": {
+          "services": 68,
+          "ecologie": 48,
+          "fiscalite": 50,
+          "economie": 52,
+          "europe": 36,
+          "institutions": 44
+        }
+      },
+      {
+        "id": "d23_o3",
+        "label": "Rester dans le marché UE avec un bouclier tarifaire national",
+        "axisWeights": {
+          "services": 64,
+          "ecologie": 60,
+          "fiscalite": 54,
+          "economie": 58,
+          "europe": 72,
+          "institutions": 60
+        }
+      },
+      {
+        "id": "d23_o4",
+        "label": "Appliquer le marché unique européen tel qu'il a été réformé",
+        "axisWeights": {
+          "services": 44,
+          "ecologie": 58,
+          "fiscalite": 72,
+          "economie": 78,
+          "europe": 90,
+          "institutions": 52
+        }
+      }
+    ]
+  },
+  {
+    "id": "d24",
+    "axisId": "institutions",
+    "secondaryAxisId": "services",
+    "themeLabel": "Institutions · Territoires",
+    "title": "Pouvoirs des régions et départements",
+    "context": "Quelle répartition des compétences entre l'État central et les collectivités locales ?",
+    "framingAngle": "territoire",
+    "options": [
+      {
+        "id": "d24_o1",
+        "label": "Maintenir une loi uniforme appliquée par les préfets",
+        "axisWeights": {
+          "services": 48,
+          "ecologie": 36,
+          "fiscalite": 60,
+          "economie": 56,
+          "europe": 22,
+          "institutions": 22
+        }
+      },
+      {
+        "id": "d24_o2",
+        "label": "Simplifier les normes en gardant le pilotage fiscal à Paris",
+        "axisWeights": {
+          "services": 50,
+          "ecologie": 52,
+          "fiscalite": 64,
+          "economie": 68,
+          "europe": 72,
+          "institutions": 48
+        }
+      },
+      {
+        "id": "d24_o3",
+        "label": "Autoriser l'adaptation locale des lois nationales par les élus",
+        "axisWeights": {
+          "services": 58,
+          "ecologie": 58,
+          "fiscalite": 60,
+          "economie": 64,
+          "europe": 68,
+          "institutions": 70
+        }
+      },
+      {
+        "id": "d24_o4",
+        "label": "Accorder une large autonomie fiscale et normative aux régions",
+        "axisWeights": {
+          "services": 62,
+          "ecologie": 62,
+          "fiscalite": 60,
+          "economie": 64,
+          "europe": 68,
+          "institutions": 82
+        }
+      }
+    ]
+  },
+  {
+    "id": "d25",
+    "axisId": "services",
+    "secondaryAxisId": "institutions",
+    "themeLabel": "Services publics · Justice",
+    "title": "Réponse pénale face aux délits répétés",
+    "context": "Comment sanctionner efficacement les auteurs de délits récidivistes ?",
+    "framingAngle": "territoire",
+    "options": [
+      {
+        "id": "d25_o1",
+        "label": "Privilégier la prévention sociale et éviter les courtes peines",
+        "axisWeights": {
+          "services": 84,
+          "ecologie": 70,
+          "fiscalite": 24,
+          "economie": 28,
+          "europe": 60,
+          "institutions": 84
+        }
+      },
+      {
+        "id": "d25_o2",
+        "label": "Développer travaux d'intérêt général et suivi judiciaire rapide",
+        "axisWeights": {
+          "services": 64,
+          "ecologie": 54,
+          "fiscalite": 56,
+          "economie": 60,
+          "europe": 68,
+          "institutions": 58
+        }
+      },
+      {
+        "id": "d25_o3",
+        "label": "Rétablir des peines minimales automatiques pour les récidivistes",
+        "axisWeights": {
+          "services": 44,
+          "ecologie": 38,
+          "fiscalite": 68,
+          "economie": 68,
+          "europe": 40,
+          "institutions": 24
+        }
+      },
+      {
+        "id": "d25_o4",
+        "label": "Appliquer la prison ferme systématique dès la première récidive",
+        "axisWeights": {
+          "services": 36,
+          "ecologie": 32,
+          "fiscalite": 74,
+          "economie": 70,
+          "europe": 28,
+          "institutions": 14
+        }
+      }
+    ]
+  },
+  {
+    "id": "d26",
+    "axisId": "ecologie",
+    "secondaryAxisId": "europe",
+    "themeLabel": "Écologie · Automobile",
+    "title": "Fin des voitures thermiques neuves en 2035",
+    "context": "L'Union européenne prévoit l'arrêt des ventes de voitures thermiques neuves en 2035.",
+    "framingAngle": "long-terme",
+    "options": [
+      {
+        "id": "d26_o1",
+        "label": "Confirmer 2035 avec aides ciblées pour les petites électriques",
+        "axisWeights": {
+          "services": 80,
+          "ecologie": 94,
+          "fiscalite": 30,
+          "economie": 38,
+          "europe": 76,
+          "institutions": 70
+        }
+      },
+      {
+        "id": "d26_o2",
+        "label": "Maintenir 2035 en autorisant les hybrides et biocarburants",
+        "axisWeights": {
+          "services": 52,
+          "ecologie": 60,
+          "fiscalite": 62,
+          "economie": 72,
+          "europe": 74,
+          "institutions": 54
+        }
+      },
+      {
+        "id": "d26_o3",
+        "label": "Reporter l'échéance à 2040 ou au-delà pour l'industrie",
+        "axisWeights": {
+          "services": 42,
+          "ecologie": 34,
+          "fiscalite": 68,
+          "economie": 74,
+          "europe": 44,
+          "institutions": 44
+        }
+      },
+      {
+        "id": "d26_o4",
+        "label": "Annuler l'interdiction européenne de vente des thermiques",
+        "axisWeights": {
+          "services": 38,
+          "ecologie": 14,
+          "fiscalite": 70,
+          "economie": 64,
+          "europe": 16,
+          "institutions": 30
+        }
+      }
+    ]
+  },
+  {
+    "id": "d27",
+    "axisId": "fiscalite",
+    "secondaryAxisId": "services",
+    "themeLabel": "Fiscalité · Budget",
+    "title": "Priorité pour réduire le déficit public",
+    "context": "La charge de la dette augmente fortement. Quel levier doit porter l'essentiel du redressement ?",
+    "framingAngle": "budget",
+    "options": [
+      {
+        "id": "d27_o1",
+        "label": "Tailler fortement les dépenses publiques sans hausse d'impôt",
+        "axisWeights": {
+          "services": 20,
+          "ecologie": 34,
+          "fiscalite": 92,
+          "economie": 90,
+          "europe": 66,
+          "institutions": 38
+        }
+      },
+      {
+        "id": "d27_o2",
+        "label": "Combiner économies ciblées et stabilité fiscale",
+        "axisWeights": {
+          "services": 46,
+          "ecologie": 52,
+          "fiscalite": 72,
+          "economie": 76,
+          "europe": 80,
+          "institutions": 52
+        }
+      },
+      {
+        "id": "d27_o3",
+        "label": "Équilibrer économies administratives et recettes sur hauts revenus",
+        "axisWeights": {
+          "services": 68,
+          "ecologie": 68,
+          "fiscalite": 40,
+          "economie": 46,
+          "europe": 66,
+          "institutions": 62
+        }
+      },
+      {
+        "id": "d27_o4",
+        "label": "Assumer le déficit pour investir dans la transition et le social",
+        "axisWeights": {
+          "services": 92,
+          "ecologie": 84,
+          "fiscalite": 14,
+          "economie": 22,
+          "europe": 40,
+          "institutions": 72
+        }
+      }
+    ]
+  },
+  {
+    "id": "d28",
+    "axisId": "economie",
+    "secondaryAxisId": "fiscalite",
+    "themeLabel": "Économie · Travail",
+    "title": "Durée hebdomadaire du travail",
+    "context": "La durée légale de référence est fixée à 35 heures. Quelle évolution privilégiez-vous ?",
+    "framingAngle": "quotidien",
+    "options": [
+      {
+        "id": "d28_o1",
+        "label": "Réduire la durée légale vers 32 heures sans baisse de salaire",
+        "axisWeights": {
+          "services": 92,
+          "ecologie": 78,
+          "fiscalite": 16,
+          "economie": 16,
+          "europe": 40,
+          "institutions": 74
+        }
+      },
+      {
+        "id": "d28_o2",
+        "label": "Garder 35 heures en facilitant la semaine en 4 jours par accord",
+        "axisWeights": {
+          "services": 64,
+          "ecologie": 62,
+          "fiscalite": 54,
+          "economie": 60,
+          "europe": 72,
+          "institutions": 62
+        }
+      },
+      {
+        "id": "d28_o3",
+        "label": "Conserver 35 heures avec heures supplémentaires défiscalisées",
+        "axisWeights": {
+          "services": 42,
+          "ecologie": 44,
+          "fiscalite": 72,
+          "economie": 76,
+          "europe": 64,
+          "institutions": 48
+        }
+      },
+      {
+        "id": "d28_o4",
+        "label": "Permettre aux entreprises de négocier au-delà des 35 heures",
+        "axisWeights": {
+          "services": 22,
+          "ecologie": 34,
+          "fiscalite": 88,
+          "economie": 92,
+          "europe": 66,
+          "institutions": 38
+        }
+      }
+    ]
+  },
+  {
+    "id": "d29",
+    "axisId": "europe",
+    "secondaryAxisId": "fiscalite",
+    "themeLabel": "Europe · Déficits",
+    "title": "Règle européenne des 3 % de déficit",
+    "context": "Le Pacte de stabilité encadre les déficits nationaux à 3 % du PIB. Quelle ligne suivre ?",
+    "framingAngle": "budget",
+    "options": [
+      {
+        "id": "d29_o1",
+        "label": "Appliquer strictement la limite des 3 % sans exception",
+        "axisWeights": {
+          "services": 24,
+          "ecologie": 34,
+          "fiscalite": 90,
+          "economie": 88,
+          "europe": 66,
+          "institutions": 40
+        }
+      },
+      {
+        "id": "d29_o2",
+        "label": "Respecter les 3 % mais négocier un calendrier étalé sur 7 ans",
+        "axisWeights": {
+          "services": 46,
+          "ecologie": 54,
+          "fiscalite": 70,
+          "economie": 76,
+          "europe": 86,
+          "institutions": 52
+        }
+      },
+      {
+        "id": "d29_o3",
+        "label": "Exclure les investissements verts et sociaux de la règle des 3 %",
+        "axisWeights": {
+          "services": 76,
+          "ecologie": 86,
+          "fiscalite": 34,
+          "economie": 44,
+          "europe": 82,
+          "institutions": 68
+        }
+      },
+      {
+        "id": "d29_o4",
+        "label": "Refuser tout contrôle de la Commission sur le budget national",
+        "axisWeights": {
+          "services": 58,
+          "ecologie": 36,
+          "fiscalite": 54,
+          "economie": 42,
+          "europe": 12,
+          "institutions": 28
+        }
+      }
+    ]
+  },
+  {
+    "id": "d30",
+    "axisId": "institutions",
+    "secondaryAxisId": "europe",
+    "themeLabel": "Institutions · Immigration",
+    "title": "Régulation de l'immigration et accueil",
+    "context": "Quelle orientation principale adopter pour la politique migratoire et les titres de séjour ?",
+    "framingAngle": "quotidien",
+    "options": [
+      {
+        "id": "d30_o1",
+        "label": "Régulariser les travailleurs sans papiers et ouvrir des voies légales",
+        "axisWeights": {
+          "services": 84,
+          "ecologie": 68,
+          "fiscalite": 26,
+          "economie": 36,
+          "europe": 70,
+          "institutions": 84
+        }
+      },
+      {
+        "id": "d30_o2",
+        "label": "Lier titres au travail/langue et appliquer le Pacte européen",
+        "axisWeights": {
+          "services": 48,
+          "ecologie": 50,
+          "fiscalite": 64,
+          "economie": 70,
+          "europe": 76,
+          "institutions": 44
+        }
+      },
+      {
+        "id": "d30_o3",
+        "label": "Instaurer des quotas annuels votés par le Parlement",
+        "axisWeights": {
+          "services": 34,
+          "ecologie": 36,
+          "fiscalite": 74,
+          "economie": 72,
+          "europe": 42,
+          "institutions": 24
+        }
+      },
+      {
+        "id": "d30_o4",
+        "label": "Instaurer la priorité nationale et rétablir les frontières",
+        "axisWeights": {
+          "services": 50,
+          "ecologie": 34,
+          "fiscalite": 54,
+          "economie": 44,
+          "europe": 12,
+          "institutions": 14
+        }
+      }
+    ]
+  }
+]

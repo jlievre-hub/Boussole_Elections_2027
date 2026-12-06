@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d24",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d24_o3",
+  "optionScores": {
+    "d24_o1": 0,
+    "d24_o2": 54,
+    "d24_o3": 100,
+    "d24_o4": 75
+  },
+  "promises": [
+    {
+      "summary": "Pouvoir d'adaptation locale pour la transition écologique.",
+      "quote": "« Pouvoir d'adaptation locale pour la transition écologique. »",
+      "sourceTitle": "Cahier thématique 2027 · Institutions · Territoires",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Soutien à la différenciation territoriale encadrée.",
+      "quote": "Constat parlementaire : Soutien à la différenciation territoriale encadrée.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

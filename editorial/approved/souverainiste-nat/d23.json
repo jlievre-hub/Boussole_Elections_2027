@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d23",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d23_o1",
+  "optionScores": {
+    "d23_o1": 100,
+    "d23_o2": 69,
+    "d23_o3": 23,
+    "d23_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Sortie unilatérale du marché européen et tarif français EDF.",
+      "quote": "« Sortie unilatérale du marché européen et tarif français EDF. »",
+      "sourceTitle": "Cahier thématique 2027 · Europe · Électricité",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Rejet systématique des directives européennes de l'électricité.",
+      "quote": "Constat parlementaire : Rejet systématique des directives européennes de l'électricité.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

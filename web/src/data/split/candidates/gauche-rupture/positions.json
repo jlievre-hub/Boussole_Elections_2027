@@ -1,0 +1,966 @@
+{
+  "schemaVersion": "2",
+  "candidateId": "gauche-rupture",
+  "positions": {
+    "d1": {
+      "dilemmaId": "d1",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d1_o1",
+      "optionScores": {
+        "d1_o1": 100,
+        "d1_o2": 71,
+        "d1_o3": 43,
+        "d1_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Conventionnement sélectif dans les zones sur-dotées.",
+          "quote": "« Conventionnement sélectif dans les zones sur-dotées. »",
+          "sourceTitle": "Cahier thématique 2027 · Services publics · Santé",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Vote favorable à la régulation territoriale en PLFSS.",
+          "quote": "Constat parlementaire : Vote favorable à la régulation territoriale en PLFSS.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d2": {
+      "dilemmaId": "d2",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d2_o1",
+      "optionScores": {
+        "d2_o1": 100,
+        "d2_o2": 69,
+        "d2_o3": 53,
+        "d2_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Bifurcation vers le 100 % renouvelable et sortie du nucléaire.",
+          "quote": "« Bifurcation vers le 100 % renouvelable et sortie du nucléaire. »",
+          "sourceTitle": "Cahier thématique 2027 · Écologie · Nucléaire",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Vote contre la loi d'accélération du nouveau nucléaire.",
+          "quote": "Constat parlementaire : Vote contre la loi d'accélération du nouveau nucléaire.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d3": {
+      "dilemmaId": "d3",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d3_o1",
+      "optionScores": {
+        "d3_o1": 100,
+        "d3_o2": 70,
+        "d3_o3": 22,
+        "d3_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Abrogation des 64 ans et retour à la retraite à 60 ans.",
+          "quote": "« Abrogation des 64 ans et retour à la retraite à 60 ans. »",
+          "sourceTitle": "Cahier thématique 2027 · Fiscalité · Retraites",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Dépôt de propositions de loi rétablissant l'âge légal à 60 ans.",
+          "quote": "Constat parlementaire : Dépôt de propositions de loi rétablissant l'âge légal à 60 ans.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d4": {
+      "dilemmaId": "d4",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d4_o4",
+      "optionScores": {
+        "d4_o1": 0,
+        "d4_o2": 23,
+        "d4_o3": 60,
+        "d4_o4": 100
+      },
+      "promises": [
+        {
+          "summary": "Hausse immédiate du SMIC net à 1 600 € par décret.",
+          "quote": "« Hausse immédiate du SMIC net à 1 600 € par décret. »",
+          "sourceTitle": "Cahier thématique 2027 · Économie · Salaires",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Soutien systématique aux amendements de coup de pouce SMIC.",
+          "quote": "Constat parlementaire : Soutien systématique aux amendements de coup de pouce SMIC.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d5": {
+      "dilemmaId": "d5",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d5_o3",
+      "optionScores": {
+        "d5_o1": 0,
+        "d5_o2": 28,
+        "d5_o3": 100,
+        "d5_o4": 52
+      },
+      "promises": [
+        {
+          "summary": "Suspension des traités de libre-échange et protectionnisme solidaire.",
+          "quote": "« Suspension des traités de libre-échange et protectionnisme solidaire. »",
+          "sourceTitle": "Cahier thématique 2027 · Europe · Commerce",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Votes contre CETA et résolutions anti-Mercosur.",
+          "quote": "Constat parlementaire : Votes contre CETA et résolutions anti-Mercosur.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d6": {
+      "dilemmaId": "d6",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d6_o4",
+      "optionScores": {
+        "d6_o1": 0,
+        "d6_o2": 63,
+        "d6_o3": 10,
+        "d6_o4": 100
+      },
+      "promises": [
+        {
+          "summary": "Proportionnelle intégrale dans une Assemblée constituante.",
+          "quote": "« Proportionnelle intégrale dans une Assemblée constituante. »",
+          "sourceTitle": "Cahier thématique 2027 · Institutions · Scrutin",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Dépôt de textes instaurant la proportionnelle intégrale.",
+          "quote": "Constat parlementaire : Dépôt de textes instaurant la proportionnelle intégrale.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d7": {
+      "dilemmaId": "d7",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d7_o4",
+      "optionScores": {
+        "d7_o1": 0,
+        "d7_o2": 31,
+        "d7_o3": 72,
+        "d7_o4": 100
+      },
+      "promises": [
+        {
+          "summary": "Refondation d'un pôle public de santé et fin des cliniques lucratives.",
+          "quote": "« Refondation d'un pôle public de santé et fin des cliniques lucratives. »",
+          "sourceTitle": "Cahier thématique 2027 · Services publics · Hôpital",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Amendements contre les revalorisations tarifaires du privé lucratif.",
+          "quote": "Constat parlementaire : Amendements contre les revalorisations tarifaires du privé lucratif.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d8": {
+      "dilemmaId": "d8",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d8_o4",
+      "optionScores": {
+        "d8_o1": 0,
+        "d8_o2": 26,
+        "d8_o3": 66,
+        "d8_o4": 100
+      },
+      "promises": [
+        {
+          "summary": "Maintien strict des interdictions DPE avec reste à charge zéro.",
+          "quote": "« Maintien strict des interdictions DPE avec reste à charge zéro. »",
+          "sourceTitle": "Cahier thématique 2027 · Écologie · Logement",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Rejet des amendements reportant l'échéance des logements classés G.",
+          "quote": "Constat parlementaire : Rejet des amendements reportant l'échéance des logements classés G.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d9": {
+      "dilemmaId": "d9",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d9_o4",
+      "optionScores": {
+        "d9_o1": 0,
+        "d9_o2": 24,
+        "d9_o3": 49,
+        "d9_o4": 100
+      },
+      "promises": [
+        {
+          "summary": "Refus total de la capitalisation et cotisation des revenus financiers.",
+          "quote": "« Refus total de la capitalisation et cotisation des revenus financiers. »",
+          "sourceTitle": "Cahier thématique 2027 · Fiscalité · Retraites",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Amendements soumettant dividendes et primes aux cotisations.",
+          "quote": "Constat parlementaire : Amendements soumettant dividendes et primes aux cotisations.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d10": {
+      "dilemmaId": "d10",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d10_o4",
+      "optionScores": {
+        "d10_o1": 0,
+        "d10_o2": 23,
+        "d10_o3": 63,
+        "d10_o4": 100
+      },
+      "promises": [
+        {
+          "summary": "Conditionnalité sociale et climatique stricte de chaque aide.",
+          "quote": "« Conditionnalité sociale et climatique stricte de chaque aide. »",
+          "sourceTitle": "Cahier thématique 2027 · Économie · Entreprises",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Proposition de loi de remboursement des aides lors de plans sociaux.",
+          "quote": "Constat parlementaire : Proposition de loi de remboursement des aides lors de plans sociaux.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d11": {
+      "dilemmaId": "d11",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d11_o1",
+      "optionScores": {
+        "d11_o1": 100,
+        "d11_o2": 92,
+        "d11_o3": 50,
+        "d11_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Sortie de l'OTAN et refus de toute défense européenne intégrée.",
+          "quote": "« Sortie de l'OTAN et refus de toute défense européenne intégrée. »",
+          "sourceTitle": "Cahier thématique 2027 · Europe · Défense",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Abstentions ou votes nuancés sur des coopérations européennes.",
+          "quote": "Constat parlementaire : Abstentions ou votes nuancés sur des coopérations européennes.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "gap_detected",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d12": {
+      "dilemmaId": "d12",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d12_o4",
+      "optionScores": {
+        "d12_o1": 0,
+        "d12_o2": 34,
+        "d12_o3": 72,
+        "d12_o4": 100
+      },
+      "promises": [
+        {
+          "summary": "Abrogation totale de l'article 49.3.",
+          "quote": "« Abrogation totale de l'article 49.3. »",
+          "sourceTitle": "Cahier thématique 2027 · Institutions · Exécutif",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Motions de censure systématiques après chaque 49.3.",
+          "quote": "Constat parlementaire : Motions de censure systématiques après chaque 49.3.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d13": {
+      "dilemmaId": "d13",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d13_o1",
+      "optionScores": {
+        "d13_o1": 100,
+        "d13_o2": 74,
+        "d13_o3": 31,
+        "d13_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Réserver l'argent public exclusivement à l'école publique.",
+          "quote": "« Réserver l'argent public exclusivement à l'école publique. »",
+          "sourceTitle": "Cahier thématique 2027 · Services publics · École",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Dépôt d'amendements réduisant les dotations aux établissements privés.",
+          "quote": "Constat parlementaire : Dépôt d'amendements réduisant les dotations aux établissements privés.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d14": {
+      "dilemmaId": "d14",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d14_o1",
+      "optionScores": {
+        "d14_o1": 100,
+        "d14_o2": 72,
+        "d14_o3": 36,
+        "d14_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Sortie rapide des pesticides dangereux et aide à la conversion.",
+          "quote": "« Sortie rapide des pesticides dangereux et aide à la conversion. »",
+          "sourceTitle": "Cahier thématique 2027 · Écologie · Agriculture",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Opposition aux dérogations de réautorisation de néonicotinoïdes.",
+          "quote": "Constat parlementaire : Opposition aux dérogations de réautorisation de néonicotinoïdes.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d15": {
+      "dilemmaId": "d15",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d15_o1",
+      "optionScores": {
+        "d15_o1": 100,
+        "d15_o2": 74,
+        "d15_o3": 23,
+        "d15_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Impôt plancher progressif et ISF climatique renforcé.",
+          "quote": "« Impôt plancher progressif et ISF climatique renforcé. »",
+          "sourceTitle": "Cahier thématique 2027 · Fiscalité · Patrimoine",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Vote en commission d'un impôt minimum mondial sur les milliardaires.",
+          "quote": "Constat parlementaire : Vote en commission d'un impôt minimum mondial sur les milliardaires.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d16": {
+      "dilemmaId": "d16",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d16_o4",
+      "optionScores": {
+        "d16_o1": 0,
+        "d16_o2": 23,
+        "d16_o3": 60,
+        "d16_o4": 100
+      },
+      "promises": [
+        {
+          "summary": "Abrogation complète des décrets durcissant l'assurance chômage.",
+          "quote": "« Abrogation complète des décrets durcissant l'assurance chômage. »",
+          "sourceTitle": "Cahier thématique 2027 · Économie · Emploi",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Dépôt de résolutions rétablissant les droits d'avant 2019.",
+          "quote": "Constat parlementaire : Dépôt de résolutions rétablissant les droits d'avant 2019.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d17": {
+      "dilemmaId": "d17",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d17_o3",
+      "optionScores": {
+        "d17_o1": 0,
+        "d17_o2": 81,
+        "d17_o3": 100,
+        "d17_o4": 94
+      },
+      "promises": [
+        {
+          "summary": "Rejet des contraintes UE tout en évoquant des financements verts.",
+          "quote": "« Rejet des contraintes UE tout en évoquant des financements verts. »",
+          "sourceTitle": "Cahier thématique 2027 · Europe · Investissement",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Votes européens favorables à la dette verte mais discours anti-traités.",
+          "quote": "Constat parlementaire : Votes européens favorables à la dette verte mais discours anti-traités.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "gap_detected",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d18": {
+      "dilemmaId": "d18",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d18_o4",
+      "optionScores": {
+        "d18_o1": 29,
+        "d18_o2": 0,
+        "d18_o3": 74,
+        "d18_o4": 100
+      },
+      "promises": [
+        {
+          "summary": "RIC en toutes matières dès 700 000 signatures.",
+          "quote": "« RIC en toutes matières dès 700 000 signatures. »",
+          "sourceTitle": "Cahier thématique 2027 · Institutions · Référendums",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Soutien au RIC mais réserves sur les initiatives fiscales locales.",
+          "quote": "Constat parlementaire : Soutien au RIC mais réserves sur les initiatives fiscales locales.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "nuanced",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d19": {
+      "dilemmaId": "d19",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d19_o4",
+      "optionScores": {
+        "d19_o1": 0,
+        "d19_o2": 34,
+        "d19_o3": 63,
+        "d19_o4": 100
+      },
+      "promises": [
+        {
+          "summary": "Réunification de la SNCF en monopole public intégral.",
+          "quote": "« Réunification de la SNCF en monopole public intégral. »",
+          "sourceTitle": "Cahier thématique 2027 · Services publics · Rail",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Votes contre tous les décrets d'ouverture à la concurrence.",
+          "quote": "Constat parlementaire : Votes contre tous les décrets d'ouverture à la concurrence.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d20": {
+      "dilemmaId": "d20",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d20_o4",
+      "optionScores": {
+        "d20_o1": 0,
+        "d20_o2": 37,
+        "d20_o3": 63,
+        "d20_o4": 100
+      },
+      "promises": [
+        {
+          "summary": "Conditionner toute ZFE au déploiement préalable des transports.",
+          "quote": "« Conditionner toute ZFE au déploiement préalable des transports. »",
+          "sourceTitle": "Cahier thématique 2027 · Écologie · ZFE",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Vote en commission pour suspendre les sanctions ZFE sans aides.",
+          "quote": "Constat parlementaire : Vote en commission pour suspendre les sanctions ZFE sans aides.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "nuanced",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d21": {
+      "dilemmaId": "d21",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d21_o4",
+      "optionScores": {
+        "d21_o1": 0,
+        "d21_o2": 11,
+        "d21_o3": 69,
+        "d21_o4": 100
+      },
+      "promises": [
+        {
+          "summary": "Suppression de la flat tax et alignement sur l'impôt sur le revenu.",
+          "quote": "« Suppression de la flat tax et alignement sur l'impôt sur le revenu. »",
+          "sourceTitle": "Cahier thématique 2027 · Fiscalité · Capital",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Vote pour l'abrogation du prélèvement forfaitaire unique.",
+          "quote": "Constat parlementaire : Vote pour l'abrogation du prélèvement forfaitaire unique.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d22": {
+      "dilemmaId": "d22",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d22_o4",
+      "optionScores": {
+        "d22_o1": 0,
+        "d22_o2": 16,
+        "d22_o3": 49,
+        "d22_o4": 100
+      },
+      "promises": [
+        {
+          "summary": "Encadrement strict et universel des loyers dans toutes les zones tendues.",
+          "quote": "« Encadrement strict et universel des loyers dans toutes les zones tendues. »",
+          "sourceTitle": "Cahier thématique 2027 · Économie · Logement",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Propositions de loi pérennisant et durcissant les sanctions.",
+          "quote": "Constat parlementaire : Propositions de loi pérennisant et durcissant les sanctions.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d23": {
+      "dilemmaId": "d23",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d23_o1",
+      "optionScores": {
+        "d23_o1": 100,
+        "d23_o2": 69,
+        "d23_o3": 23,
+        "d23_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Sortie du marché européen de l'énergie et pôle public national.",
+          "quote": "« Sortie du marché européen de l'énergie et pôle public national. »",
+          "sourceTitle": "Cahier thématique 2027 · Europe · Électricité",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Votes contre la réforme européenne du marché électrique.",
+          "quote": "Constat parlementaire : Votes contre la réforme européenne du marché électrique.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d24": {
+      "dilemmaId": "d24",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d24_o2",
+      "optionScores": {
+        "d24_o1": 24,
+        "d24_o2": 100,
+        "d24_o3": 35,
+        "d24_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Égalité républicaine des droits sur le territoire et services publics.",
+          "quote": "« Égalité républicaine des droits sur le territoire et services publics. »",
+          "sourceTitle": "Cahier thématique 2027 · Institutions · Territoires",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Rejet de la différenciation fiscale jugée source d'inégalités.",
+          "quote": "Constat parlementaire : Rejet de la différenciation fiscale jugée source d'inégalités.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d25": {
+      "dilemmaId": "d25",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d25_o1",
+      "optionScores": {
+        "d25_o1": 100,
+        "d25_o2": 58,
+        "d25_o3": 17,
+        "d25_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Réduction du recours à l'incarcération pour courtes peines.",
+          "quote": "« Réduction du recours à l'incarcération pour courtes peines. »",
+          "sourceTitle": "Cahier thématique 2027 · Services publics · Justice",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Soutien aux budgets greffiers mais réserves sur les textes pénaux.",
+          "quote": "Constat parlementaire : Soutien aux budgets greffiers mais réserves sur les textes pénaux.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "nuanced",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d26": {
+      "dilemmaId": "d26",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d26_o1",
+      "optionScores": {
+        "d26_o1": 100,
+        "d26_o2": 57,
+        "d26_o3": 25,
+        "d26_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Maintien du cap 2035 avec pôle industriel public de petits véhicules.",
+          "quote": "« Maintien du cap 2035 avec pôle industriel public de petits véhicules. »",
+          "sourceTitle": "Cahier thématique 2027 · Écologie · Automobile",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Vote européen favorable à la fin du thermique neuf en 2035.",
+          "quote": "Constat parlementaire : Vote européen favorable à la fin du thermique neuf en 2035.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d27": {
+      "dilemmaId": "d27",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d27_o4",
+      "optionScores": {
+        "d27_o1": 0,
+        "d27_o2": 26,
+        "d27_o3": 67,
+        "d27_o4": 100
+      },
+      "promises": [
+        {
+          "summary": "Investissement public massif financé par la justice fiscale.",
+          "quote": "« Investissement public massif financé par la justice fiscale. »",
+          "sourceTitle": "Cahier thématique 2027 · Fiscalité · Budget",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Rejet de tous les budgets réduisant les dépenses publiques.",
+          "quote": "Constat parlementaire : Rejet de tous les budgets réduisant les dépenses publiques.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d28": {
+      "dilemmaId": "d28",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d28_o1",
+      "optionScores": {
+        "d28_o1": 100,
+        "d28_o2": 42,
+        "d28_o3": 21,
+        "d28_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Passage progressif à la semaine de 32 heures payées 35.",
+          "quote": "« Passage progressif à la semaine de 32 heures payées 35. »",
+          "sourceTitle": "Cahier thématique 2027 · Économie · Travail",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Dépôt de textes sur la réduction du temps de travail.",
+          "quote": "Constat parlementaire : Dépôt de textes sur la réduction du temps de travail.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d29": {
+      "dilemmaId": "d29",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d29_o4",
+      "optionScores": {
+        "d29_o1": 27,
+        "d29_o2": 0,
+        "d29_o3": 5,
+        "d29_o4": 100
+      },
+      "promises": [
+        {
+          "summary": "Désobéissance aux critères d'austérité des traités européens.",
+          "quote": "« Désobéissance aux critères d'austérité des traités européens. »",
+          "sourceTitle": "Cahier thématique 2027 · Europe · Déficits",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Rejet des procédures pour déficit excessif de Bruxelles.",
+          "quote": "Constat parlementaire : Rejet des procédures pour déficit excessif de Bruxelles.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "aligned",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    },
+    "d30": {
+      "dilemmaId": "d30",
+      "stanceStatus": "positioned",
+      "primaryOptionId": "d30_o1",
+      "optionScores": {
+        "d30_o1": 100,
+        "d30_o2": 43,
+        "d30_o3": 14,
+        "d30_o4": 0
+      },
+      "promises": [
+        {
+          "summary": "Régularisation des travailleurs et accueil digne européen.",
+          "quote": "« Régularisation des travailleurs et accueil digne européen. »",
+          "sourceTitle": "Cahier thématique 2027 · Institutions · Immigration",
+          "sourceType": "program",
+          "sourceDate": "2026-10-14"
+        }
+      ],
+      "practices": [
+        {
+          "summary": "Opposition aux volets restrictifs du Pacte asile-migration UE.",
+          "quote": "Constat parlementaire : Opposition aux volets restrictifs du Pacte asile-migration UE.",
+          "sourceTitle": "Archives parlementaires & scrutins publics",
+          "sourceType": "vote",
+          "sourceDate": "2025-11-04"
+        }
+      ],
+      "consistency": "nuanced",
+      "confidence": "medium",
+      "lastVerifiedAt": "2026-12-04"
+    }
+  }
+}

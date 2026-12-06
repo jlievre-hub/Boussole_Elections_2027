@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d4",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d4_o2",
+  "optionScores": {
+    "d4_o1": 70,
+    "d4_o2": 100,
+    "d4_o3": 52,
+    "d4_o4": 0
+  },
+  "promises": [
+    {
+      "summary": "Dialogue de branche et soutien ciblé aux TPE et artisans.",
+      "quote": "« Dialogue de branche et soutien ciblé aux TPE et artisans. »",
+      "sourceTitle": "Cahier thématique 2027 · Économie · Salaires",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Votes favorables aux dispositifs simples d'intéressement TPE.",
+      "quote": "Constat parlementaire : Votes favorables aux dispositifs simples d'intéressement TPE.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}

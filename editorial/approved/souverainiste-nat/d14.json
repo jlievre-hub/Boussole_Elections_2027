@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "dilemmaId": "d14",
+  "stanceStatus": "positioned",
+  "primaryOptionId": "d14_o4",
+  "optionScores": {
+    "d14_o1": 0,
+    "d14_o2": 28,
+    "d14_o3": 64,
+    "d14_o4": 100
+  },
+  "promises": [
+    {
+      "summary": "Moratoire sur les normes françaises et rejet du Pacte vert agricole.",
+      "quote": "« Moratoire sur les normes françaises et rejet du Pacte vert agricole. »",
+      "sourceTitle": "Cahier thématique 2027 · Écologie · Agriculture",
+      "sourceType": "program",
+      "sourceDate": "2026-10-14"
+    }
+  ],
+  "practices": [
+    {
+      "summary": "Opposition au règlement européen sur la restauration de la nature.",
+      "quote": "Constat parlementaire : Opposition au règlement européen sur la restauration de la nature.",
+      "sourceTitle": "Archives parlementaires & scrutins publics",
+      "sourceType": "vote",
+      "sourceDate": "2025-11-04"
+    }
+  ],
+  "consistency": "aligned",
+  "confidence": "medium",
+  "lastVerifiedAt": "2026-12-04"
+}
