@@ -14,6 +14,7 @@ import {
   type KeyboardEvent as ReactKeyboardEvent,
 } from "react";
 import { AxisBadge } from "../../components/ui/AxisBadge";
+import { isDialogBackdropClick } from "../../components/ui/dialogUtils";
 import type { Axis, Dilemma, DilemmaOption, DilemmaWeight } from "../../types/election";
 
 interface QuizScreenProps {
@@ -395,9 +396,10 @@ export function QuizScreen({
         ref={drawerRef}
         className="app-dialog"
         aria-labelledby="quiz-drawer-title"
+        {...({ closedby: "any" } as Record<string, string>)}
         onClose={() => setDrawerOpen(false)}
         onClick={(e) => {
-          if (e.target === e.currentTarget) setDrawerOpen(false);
+          if (isDialogBackdropClick(e)) setDrawerOpen(false);
         }}
       >
         <div style={{ padding: "1.25rem", display: "flex", flexDirection: "column", gap: "1rem" }}>

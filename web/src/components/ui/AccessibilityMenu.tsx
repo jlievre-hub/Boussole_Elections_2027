@@ -8,6 +8,7 @@
  */
 
 import { useEffect, useRef, useState } from "react";
+import { isDialogBackdropClick } from "./dialogUtils";
 import {
   THEMES,
   type ColorMode,
@@ -113,9 +114,10 @@ export function AccessibilityMenu({
         ref={dialogRef}
         className="app-dialog"
         aria-labelledby="a11y-dialog-title"
+        {...({ closedby: "any" } as Record<string, string>)}
         onClose={() => setIsOpen(false)}
         onClick={(e) => {
-          if (e.target === e.currentTarget) setIsOpen(false);
+          if (isDialogBackdropClick(e)) setIsOpen(false);
         }}
       >
         <div style={{ padding: "1.25rem", display: "flex", flexDirection: "column", gap: "1.15rem" }}>

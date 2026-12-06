@@ -21,6 +21,7 @@ import {
 import { getThemeDefinition, type ThemeId } from "../../styles/themes";
 import type { Axis, ScoringReport } from "../../types/election";
 import { AxisRibbon } from "./AxisRibbon";
+import { isDialogBackdropClick } from "./dialogUtils";
 
 interface ShareCardDialogProps {
   open: boolean;
@@ -219,9 +220,10 @@ export function ShareCardDialog({
       ref={dialogRef}
       className="app-dialog"
       aria-labelledby="share-dialog-title"
+      {...({ closedby: "any" } as Record<string, string>)}
       onClose={onClose}
       onClick={(e) => {
-        if (e.target === e.currentTarget) onClose();
+        if (isDialogBackdropClick(e)) onClose();
       }}
     >
       <div className="card" style={{ border: "none" }}>

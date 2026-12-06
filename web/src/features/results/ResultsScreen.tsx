@@ -17,6 +17,7 @@ import { AxisRibbon } from "../../components/ui/AxisRibbon";
 import { BipolarGaugeList } from "../../components/ui/BipolarGaugeList";
 import { ClaimListBox } from "../../components/ui/ClaimBox";
 import { ConsistencyBadge, StanceBadge } from "../../components/ui/ConsistencyBadge";
+import { ProofAccordion } from "../../components/ui/ProofAccordion";
 import { ShareCardDialog } from "../../components/ui/ShareCardDialog";
 import { SolidButton } from "../../components/ui/SolidButton";
 import { buildIssueReportUrl } from "../../config/site";
@@ -542,95 +543,89 @@ export function ResultsScreen({
             });
 
             return (
-              <details key={dilemma.id} className="card proof-accordion" open={idx < 2}>
-                <summary className="proof-accordion-summary">
-                  <div style={{ display: "flex", flexDirection: "column", gap: "0.35rem", flex: 1, minWidth: 0 }}>
-                    <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "0.4rem" }}>
-                      <AxisBadge axis={axis} label={`${dilemma.themeLabel} · #${idx + 1}`} />
-                      {isWeighted && (
-                        <span className="pill pill-solid" style={{ fontSize: "0.7rem" }}>
-                          ★ ×2
-                        </span>
-                      )}
-                      {pos && <ConsistencyBadge status={pos.consistency} />}
-                      {pos && pos.stanceStatus !== "positioned" && (
-                        <StanceBadge status={pos.stanceStatus} />
-                      )}
-                    </div>
-                    <h3 style={{ margin: 0, fontSize: "0.98rem", fontWeight: 800 }}>
-                      {dilemma.title}
-                    </h3>
-                  </div>
-                  <span className="proof-accordion-chevron" aria-hidden="true">
-                    ▾
-                  </span>
-                </summary>
-
-                <div className="proof-accordion-body">
-                  <div
-                    className="card-subtle"
-                    style={{ fontSize: "0.82rem", display: "flex", flexDirection: "column", gap: "0.4rem" }}
-                  >
-                    <div>
-                      <strong>Votre choix : </strong>
-                      <span style={{ color: "var(--text-muted)" }}>
-                        {userOpt ? userOpt.label : "Non renseigné (passé)"}
+              <ProofAccordion
+                key={dilemma.id}
+                title={dilemma.title}
+                headingLevel={3}
+                defaultOpen={idx < 2}
+                badges={
+                  <>
+                    <AxisBadge axis={axis} label={`${dilemma.themeLabel} · #${idx + 1}`} />
+                    {isWeighted && (
+                      <span className="pill pill-solid" style={{ fontSize: "0.7rem" }}>
+                        ★ ×2
                       </span>
-                    </div>
-                    <div>
-                      <strong>Position {candidate.shortName} : </strong>
-                      <span style={{ color: "var(--text-muted)" }}>
-                        {candOpt
-                          ? candOpt.label
-                          : (pos?.absenceNote ?? "Position non encore arrêtée.")}
-                      </span>
-                    </div>
-                  </div>
-
-                  {pos && (
-                    <div className="grid-2">
-                      <ClaimListBox
-                        heading="Promesses & programme"
-                        accentVar="--brand"
-                        claims={pos.promises}
-                        emptyMessage={
-                          pos.absenceNote ?? "Aucune promesse sourcée enregistrée sur ce sujet."
-                        }
-                      />
-                      <ClaimListBox
-                        heading="Pratique & scrutins (2022–2027)"
-                        accentVar="--brand-2"
-                        claims={pos.practices}
-                        emptyMessage="Aucun scrutin ou acte parlementaire recensé sur la période."
-                      />
-                    </div>
-                  )}
-
-                  <div
-                    style={{
-                      display: "flex",
-                      flexWrap: "wrap",
-                      alignItems: "center",
-                      justifyContent: "space-between",
-                      gap: "0.5rem",
-                      fontSize: "0.75rem",
-                      color: "var(--text-muted)",
-                    }}
-                  >
-                    <span>
-                      Vérifié le {pos?.lastVerifiedAt ?? candidate.lastVerifiedAt}
+                    )}
+                    {pos && <ConsistencyBadge status={pos.consistency} />}
+                    {pos && pos.stanceStatus !== "positioned" && (
+                      <StanceBadge status={pos.stanceStatus} />
+                    )}
+                  </>
+                }
+              >
+                <div
+                  className="card-subtle"
+                  style={{ fontSize: "0.82rem", display: "flex", flexDirection: "column", gap: "0.4rem" }}
+                >
+                  <div>
+                    <strong>Votre choix : </strong>
+                    <span style={{ color: "var(--text-muted)" }}>
+                      {userOpt ? userOpt.label : "Non renseigné (passé)"}
                     </span>
-                    <a
-                      href={reportUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="app-footer-link"
-                    >
-                      ⚑ Signaler une erreur<span className="sr-only"> (nouvel onglet)</span>
-                    </a>
+                  </div>
+                  <div>
+                    <strong>Position {candidate.shortName} : </strong>
+                    <span style={{ color: "var(--text-muted)" }}>
+                      {candOpt
+                        ? candOpt.label
+                        : (pos?.absenceNote ?? "Position non encore arrêtée.")}
+                    </span>
                   </div>
                 </div>
-              </details>
+
+                {pos && (
+                  <div className="grid-2">
+                    <ClaimListBox
+                      heading="Promesses & programme"
+                      accentVar="--brand"
+                      claims={pos.promises}
+                      emptyMessage={
+                        pos.absenceNote ?? "Aucune promesse sourcée enregistrée sur ce sujet."
+                      }
+                    />
+                    <ClaimListBox
+                      heading="Pratique & scrutins (2022–2027)"
+                      accentVar="--brand-2"
+                      claims={pos.practices}
+                      emptyMessage="Aucun scrutin ou acte parlementaire recensé sur la période."
+                    />
+                  </div>
+                )}
+
+                <div
+                  style={{
+                    display: "flex",
+                    flexWrap: "wrap",
+                    alignItems: "center",
+                    justifyContent: "space-between",
+                    gap: "0.5rem",
+                    fontSize: "0.75rem",
+                    color: "var(--text-muted)",
+                  }}
+                >
+                  <span>
+                    Vérifié le {pos?.lastVerifiedAt ?? candidate.lastVerifiedAt}
+                  </span>
+                  <a
+                    href={reportUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="app-footer-link"
+                  >
+                    ⚑ Signaler une erreur<span className="sr-only"> (nouvel onglet)</span>
+                  </a>
+                </div>
+              </ProofAccordion>
             );
           })}
         </div>

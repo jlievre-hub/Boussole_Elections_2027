@@ -93,42 +93,62 @@ export function App() {
             </button>
 
             <nav className="topbar-nav" aria-label="Navigation principale">
-              <button
-                type="button"
+              <a
+                href="/"
                 className="nav-link"
                 aria-current={route.name === "home" || route.name === "quiz" ? "page" : undefined}
-                onClick={() => handleNavClick("/")}
+                onClick={(e) => {
+                  if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                    e.preventDefault();
+                    handleNavClick("/");
+                  }
+                }}
               >
                 Boussole
-              </button>
-              <button
-                type="button"
+              </a>
+              <a
+                href="/candidats"
                 className="nav-link"
                 aria-current={
                   route.name === "candidates" || route.name === "candidate-detail"
                     ? "page"
                     : undefined
                 }
-                onClick={() => handleNavClick("/candidats")}
+                onClick={(e) => {
+                  if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                    e.preventDefault();
+                    handleNavClick("/candidats");
+                  }
+                }}
               >
                 Candidats
-              </button>
-              <button
-                type="button"
+              </a>
+              <a
+                href="/programmes/services"
                 className="nav-link"
                 aria-current={route.name === "theme-explorer" ? "page" : undefined}
-                onClick={() => handleNavClick("/programmes/services")}
+                onClick={(e) => {
+                  if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                    e.preventDefault();
+                    handleNavClick("/programmes/services");
+                  }
+                }}
               >
                 Programmes
-              </button>
-              <button
-                type="button"
+              </a>
+              <a
+                href="/methodologie"
                 className="nav-link"
                 aria-current={route.name === "methodology" ? "page" : undefined}
-                onClick={() => handleNavClick("/methodologie")}
+                onClick={(e) => {
+                  if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                    e.preventDefault();
+                    handleNavClick("/methodologie");
+                  }
+                }}
               >
                 Méthodologie
-              </button>
+              </a>
             </nav>
           </div>
 

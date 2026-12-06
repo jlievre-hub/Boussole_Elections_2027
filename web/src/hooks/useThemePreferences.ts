@@ -93,6 +93,17 @@ export function useThemePreferences() {
     }
   }, [preferences]);
 
+  // Synchronize visual preferences when changed in another browser tab.
+  useEffect(() => {
+    function handleStorage(event: StorageEvent) {
+      if (event.key === UI_PREFS_STORAGE_KEY) {
+        setPreferences(readStoredPreferences());
+      }
+    }
+    window.addEventListener("storage", handleStorage);
+    return () => window.removeEventListener("storage", handleStorage);
+  }, []);
+
   const updatePreference = useCallback(
     <K extends keyof UiPreferences>(key: K, value: UiPreferences[K]) => {
       setPreferences((prev) => ({ ...prev, [key]: value }));
