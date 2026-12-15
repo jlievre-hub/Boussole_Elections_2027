@@ -40,7 +40,7 @@ jobs:
 
       - name: Checkout repository
         if: steps.creds.outputs.configured == 'true'
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Node.js 22
         if: steps.creds.outputs.configured == 'true'
@@ -133,7 +133,7 @@ jobs:
 
       - name: Checkout repository
         if: steps.creds.outputs.configured == 'true'
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Node.js 22
         if: steps.creds.outputs.configured == 'true'
