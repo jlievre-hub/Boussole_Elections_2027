@@ -26,7 +26,7 @@ function readAppVersion(): string {
   const pkg = JSON.parse(readFileSync(resolve(__dirname, "package.json"), "utf-8")) as {
     version?: string;
   };
-  return pkg.version ?? "0.2.0-beta.1";
+  return pkg.version ?? "0.2.0";
 }
 
 /**

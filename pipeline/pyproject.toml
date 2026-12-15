@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "boussole-pipeline"
-version = "0.2.0b1"
+version = "0.2.0"
 description = "Offline RAG ingestion, verification, open-data connectors, and static dataset compiler for Boussole Présidentielle 2027."
 readme = "README.md"
 requires-python = ">=3.11"

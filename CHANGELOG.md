@@ -7,7 +7,7 @@ Les mises à jour du jeu de données éditorial sont suivies séparément dans [
 
 ## [Unreleased]
 
-## [0.2.0-rc.1] - 2026-12-06
+## [0.2.0] - 2026-12-15
 
 ### Added
 - Architecture statique 3-tiers sans `fetch()` (`manifest.json`, `core.json`, `scoring-matrix.json`, `candidates/<id>/positions.json` et `program.json`).
@@ -16,10 +16,12 @@ Les mises à jour du jeu de données éditorial sont suivies séparément dans [
 - Export d'image sociale PNG `1080×1350` côté client avec option d'anonymisation de la boussole 6 axes.
 - Pipeline Python v2 avec garde-fou anti-hallucination (`verify.py`), stockage SQLite/FTS5 (`store.py`), recherche stratifiée (`retrieve.py`), connecteurs open-data français (Assemblée nationale, Datan, Sénat, Parlement européen, Conseil constitutionnel, Vie-publique) et espace éditorial `editorial/`.
 - Gouvernance, charte méthodologique (`METHODOLOGY.md`), licences (`LICENSE` MIT + `DATA_LICENSE` CC BY-SA 4.0), templates GitHub et workflows CI/CD (`ci.yml`, `data-guard.yml`, `links-check.yml`).
+- Workflow GitHub Actions de déploiement automatique de Preview Cloudflare Workers par PR (preview.yml).
 
 ### Changed
 - Séparation explicite dans l'UI entre *Promesse* et *Pratique*, avec libellés factuels (« Écart relevé », « Sans bilan parlementaire »).
 - Durcissement sécurité Cloudflare Workers (`_headers` CSP strict avec `connect-src 'none'`, script anti-FOUC externe `theme-init.js`) et accessibilité WCAG AA sur les 5 thèmes.
+- Améliorations d'accessibilité, modales <dialog>, color-scheme et accordéons de preuves conformes à modern-web-guidance.
 
 ## [0.1.0] - 2026-12-04
 

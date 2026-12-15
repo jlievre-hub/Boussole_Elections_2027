@@ -54,7 +54,7 @@ export function App() {
   });
 
   // Fall back safely when running in test environments without Vite's define plugin.
-  const appVersion = typeof __APP_VERSION__ !== "undefined" ? __APP_VERSION__ : "0.2.0-beta.1";
+  const appVersion = typeof __APP_VERSION__ !== "undefined" ? __APP_VERSION__ : "0.2.0";
 
   const handleRetry = useCallback(() => {
     setReloadNonce((n) => n + 1);
