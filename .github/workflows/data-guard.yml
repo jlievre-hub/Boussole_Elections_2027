@@ -176,7 +176,7 @@ jobs:
 
       - name: Post or update editorial diff comment on PR
         if: always() && hashFiles('/tmp/editorial-diff-summary.md') != ''
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             const fs = require('fs');
