@@ -71,7 +71,7 @@ jobs:
 
       - name: Post or update Preview URL comment on PR
         if: steps.creds.outputs.configured == 'true' && steps.deploy.outputs.preview_url != ''
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             const previewUrl = "${{ steps.deploy.outputs.preview_url }}";
